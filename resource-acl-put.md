@@ -150,4 +150,3 @@ Asynchronously inserts new ACL policy into the system.
 - Each object contains ***Links*** array property where each item in the array is a link description object which describes the link relations of the instances. The link relations are described by the ***href*** and ***templated*** properties. For more details on the HAL conventions see: [Hypertext Application Language] (http://stateless.co/hal_specification.html).
 
 -  System supports basic CRUD ACL policies: "Create", "Delete", "Read" and "Update". 
-lete", "Read" and "Update". 

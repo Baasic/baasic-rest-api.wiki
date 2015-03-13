@@ -141,4 +141,3 @@ Asynchronously retrieves previously created dynamic resources from the system.
       examples see: [https://msdn.microsoft.com/en-us/library/ms174986.aspx](https://msdn.microsoft.com/en-us/library/ms174986.aspx). This type of search is case-sensitive.
    2. In contrast to the query string, phrase string should contain expected dynamic resource property. Only
       dynamic resource whose property matches the search keyword will be listed. This type of search is case-insensitive. 
-sitive. 

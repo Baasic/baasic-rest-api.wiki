@@ -1,6 +1,8 @@
 
 # GET : {apiKey}/key-values 
 
+### *Description:* 
+Asynchronously retrieves key value resources that match the specified search criteria. 
 
 
 
@@ -11,19 +13,20 @@
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***embed*** - Optional (string).  
+- ***embed*** - Optional (string). Comma separated list of resources to be contained within the current representation. 
 
 
-- ***sort*** - Optional (string).  
+- ***sort*** - Optional (string). A string used to set the key value property to sort the result collection by. For complete list of available
+             properties, see the JSON representation of key value object under the Response Codes section. 
 
 
-- ***rpp*** - Optional (integer).  
+- ***rpp*** - Optional (integer). A value used to limit the size of result set per page. 
 
 
-- ***page*** - Optional (integer).  
+- ***page*** - Optional (integer). A value used to se the page size, i.e. to retrieve certain key value subset from the storage. 
 
 
-- ***searchQuery*** - Optional (string).  
+- ***searchQuery*** - Optional (string). A string value used to identify key value resources in the system. Only key values that contain search string in at least one of the default search fields will be listed. 
 
 
 * * *
@@ -128,5 +131,7 @@
 ### *Notes:* 
 - Each object contains ***Links*** array property where each item in the array is a link description object which describes the link relations of the instances. The link relations are described by the ***href*** and ***templated*** properties. For more details on the HAL conventions see: [Hypertext Application Language] (http://stateless.co/hal_specification.html).
 
-s. For more details on the HAL conventions see: [Hypertext Application Language] (http://stateless.co/hal_specification.html).
-
+-  *** Search Details***
+  
+   -- See the JSON representation of key value object under the Response Codes section for complete list of key value properties. Note that some properties may not be searchable.
+   -- Search is case-insensitive. 
