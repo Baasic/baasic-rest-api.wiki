@@ -6,12 +6,12 @@ Baasic REST API Documentation provides detailed information for all Baasic [REST
 
 Baasic back-end contains various built-in modules that can be easily consumed through the Baasic REST API. Below you can find detailed information about all the modules supported by the REST API.
 
-* [Core](../../wikis/_sidebar#core)
-* [Membership](../../wikis/_sidebar#membership)
-* [Key Value Module](../../wikis/_sidebar#key-value)
-* [Value Set Module](../../wikis/_sidebar#value-set)
-* [Dynamic Resources Module](../../wikis/_sidebar#dynamic-type)
-* [Article Module](../../wikis/_sidebar#article)
+* [Core](../wikis/_sidebar#core)
+* [Membership](../wikis/_sidebar#membership)
+* [Key Value Module](../wikis/_sidebar#key-value)
+* [Value Set Module](../wikis/_sidebar#value-set)
+* [Dynamic Resources Module](../wikis/_sidebar#dynamic-type)
+* [Article Module](../wikis/_sidebar#article)
 
 ## Supported features
 
