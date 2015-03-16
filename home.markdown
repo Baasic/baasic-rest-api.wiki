@@ -4,7 +4,7 @@ Baasic REST API Documentation provides detailed information for all Baasic [REST
 
 ## Baasic Modules
 
-Baasic back-end contains various built-in modules that can be easily consumed through the Baasic REST API. Below you can find detailed information about all the modules supported by the REST API.
+Baasic back-end contains various built-in modules that can be easily consumed through the Baasic REST API. Below can be found detailed information about all the modules supported by the REST API.
 
 * [Core](../wikis/_sidebar#core)
 * [Membership](../wikis/_sidebar#membership)
@@ -21,7 +21,7 @@ This section will describe what features are supported on all REST API end-point
 - JSON (application/json)
 - HAL JSON (application/hal+json)
 
-It's important to know that Baasic supports and recommends HAL+JSON format as default one. Baasic SDKs will have HAL+JSON set as default http format for the back-end communication. You can find out more about HAL format [here](http://stateless.co/hal_specification.html).  
+It's important to know that Baasic supports and recommends HAL+JSON format as default one. Baasic SDKs will have HAL+JSON set as default http format for the back-end communication. To find out more about HAL format [here](http://stateless.co/hal_specification.html).  
 
 ### HAL 
 
@@ -29,26 +29,26 @@ Resources returned from Baasic in HAL format look similar to this:
 
 ```javascript
 {
-    "key": "your-key",
-    "value": "your-value",
+    "key": "my-key",
+    "value": "my-value",
     "dateCreated": "2015-01-01T14:24:56.795849Z",
     "dateUpdated": "2015-01-01T14:24:56.795849Z",
     "id": "kZyiWLUzz8dqAjHiO1gxXK",
     "_links": {
         "self": {
-            "href": "https://api.baasic.local/v1/your-app-id/key-values/your-key",
+            "href": "https://api.baasic.local/v1/app-id/key-values/my-key",
             "templated": false
         },
         "post": {
-            "href": "http://api.baasic.local/v1/your-app-id/key-values",
+            "href": "http://api.baasic.local/v1/app-id/key-values",
             "templated": false
         },
         "put": {
-            "href": "http://api.baasic.local/v1/your-app-id/key-values/your-key",
+            "href": "http://api.baasic.local/v1/app-id/key-values/my-key",
             "templated": false
         },
         "delete": {
-            "href": "http://api.baasic.local/v1/your-app-id/key-values/your-key",
+            "href": "http://api.baasic.local/v1/app-id/key-values/my-key",
             "templated": false
         }
     },
@@ -65,7 +65,7 @@ _links.delete.href
 
 ### Embeds
 
-To reduce the number of round-trips to back-end you can use embeds, available embeds can be found in the *_embedded* property in case of HAL format or in the object itself and they look similar to this:
+To reduce the number of round-trips to back-end embeds can be used, available embeds can be found in the *_embedded* property in case of HAL+JSON format or in the object itself in case of JSON and they look similar to this:
 
 _HAL+JSON_
 ```javascript
@@ -87,7 +87,7 @@ _JSON_
 }
 ```
 
-**Note:** They are returned as empty objects or arrays until you explicitly request them through the _embed_ query parameter.
+**Note:** They are returned as empty objects or arrays until explicitly requested through the _embed_ query parameter.
 
 ### Fields
 
