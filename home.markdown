@@ -21,7 +21,7 @@ This section will describe what features are supported on all REST API end-point
 - JSON (application/json)
 - HAL JSON (application/hal+json)
 
-It's important to know that Baasic supports and recommends HAL+JSON format as default one. Baasic SDKs will have HAL+JSON set as default http format for the back-end communication. To find out more about HAL format please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html).  
+It's important to know that Baasic supports and recommends HAL+JSON format as default one. Baasic SDKs will have HAL+JSON set as default http format for the back-end communication. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html).  
 
 ### HAL 
 
