@@ -13,7 +13,7 @@ Asynchronously updates previously created application resource.
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***application*** - Required (object). An application object used to update existing application settings. 
+- ***application*** - Required (object). An application object used to update application settings of the specified application resource. 
 
 ```
  {
@@ -82,7 +82,7 @@ Asynchronously updates previously created application resource.
 
 - ***404  Not Found*** 
 
- Required application resource does not exist in the system. 
+ Specified application resource does not exist in the system. 
 
 - ***409  Conflict*** 
 
@@ -104,7 +104,15 @@ Asynchronously updates previously created application resource.
    -H Authorization:"forms token"
    -H Content-Type:application/json  
    -X PUT 
-   -d '{"allowAnyOrigin":true,"allowUserRegistration":true,"applicationTitle":"My application","identifier":"apiKey","isActive":true,"mailFromAddress":"myApp@domain.com","origins":[]}' 
+   -d '{
+  	"allowAnyOrigin": true,
+  	"allowUserRegistration": true,
+  	"applicationTitle": "My application",
+  	"identifier": "apiKey",
+  	"isActive": true,
+  	"mailFromAddress": "myApp@domain.com",
+  	"origins": []
+ }' 
    -v 
    https://api.baasic.com/v1/apiKey/applications/
   ```   

@@ -2,7 +2,7 @@
 ## PUT : {apiKey}/applications/deactivate 
 
 ### *Description:* 
-Asynchronously deactivates previously active application resource. 
+Asynchronously deactivates previously created application resource. 
 
 
 
@@ -35,7 +35,7 @@ Asynchronously deactivates previously active application resource.
 
 - ***404  Not Found*** 
 
- Required application resource does not exist in the system. 
+ Specified application resource does not exist in the system. 
 
 - ***409  Conflict*** 
 

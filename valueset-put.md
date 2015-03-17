@@ -77,6 +77,25 @@ Asynchronously updates previously created value set resource.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"forms token"
+   -H Content-Type:application/json  
+   -X PUT 
+   -d '{
+  	"name": "my-set",
+  	"description": "My Value Set"
+ }' 
+   -v 
+   https://api.baasic.com/v1/apiKey/value-sets/my-set/
+  ```   
 
 * * *
 ### *Notes:* 

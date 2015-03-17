@@ -15,13 +15,6 @@ Asynchronously generates dynamic schema from the specified JSON object.
 
 - ***jsonObject*** - Required (object). Unordered collection of key value pairs used to specify dynamic schema definition. 
 
-```
- {
-  "required": [],
-  "properties": {}
-} 
-
-```
 
 * * *
 ### *Response Codes:*
@@ -29,15 +22,7 @@ Asynchronously generates dynamic schema from the specified JSON object.
 
 - ***201  Created*** 
 
- JSON based dynamic schema has been successfully generated. 
-Response contains result of the action. 
-```
- {
-  "required": [],
-  "properties": {}
-} 
-
-```
+ JSON based dynamic schema has been successfully generated. Response contains result of the action. 
 
 - ***400  Bad Request*** 
 

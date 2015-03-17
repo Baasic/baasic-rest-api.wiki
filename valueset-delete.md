@@ -44,6 +44,21 @@ Asynchronously deletes previously created value set resource from the system.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"forms token"
+   -H Accept:application/json 
+   -X DELETE 
+   -v 
+   https://api.baasic.com/v1/apiKey/value-sets/my-set/
+  ```   
 
 * * *
 ### *Notes:* 

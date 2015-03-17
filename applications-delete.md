@@ -35,7 +35,7 @@ Asynchronously deletes previously created application resource from the system.
 
 - ***404  Not Found*** 
 
- Required application resource does not exist in the system. 
+ Specified application resource does not exist in the system. 
 
 - ***500  Internal Server Error*** 
 

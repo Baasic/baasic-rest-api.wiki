@@ -39,7 +39,7 @@ Asynchronously retrieves previously created dynamic resources from the system.
 
 - ***200  OK*** 
 
- Dynamic entry resources are successfully retrieved from the system. 
+ Dynamic resources are successfully retrieved from the system. 
 Response contains result of the action. 
  ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on expected structure of objects contained in the response!*** 
 ```
@@ -93,7 +93,7 @@ Response contains result of the action.
 
 - ***404  Not Found*** 
 
- Specified dynamic entry resources do not exist in the system. 
+ Specified dynamic schema resource does not exist in the system. 
 
 - ***500  Internal Server Error*** 
 

@@ -22,14 +22,14 @@ Asynchronously subscribes the specified user to a particular segment&#39;s resou
 - ***segment*** - Required (string). Segment is convention based name for parts of the system, modules, cross-cutting modules, etc. This value
             will uniquely identify segment whose resource subscription needs to be updated. Supported values are:
 	- "article"
-	- "article"
 	- "articletag"
 	- "article/archive"
 	- "article"
-	- "articletag"
-	- "articletag"
-	- "article/publish"
 	- "article/publish/tag"
+	- "articletag"
+	- "articletag"
+	- "article"
+	- "article/publish"
 
 
 

@@ -15,13 +15,6 @@ Asynchronously inserts new dynamic resource into the system.
 
 - ***resource*** - Required (object). A dynamic resource object that needs to be inserted into the system. 
 
-```
- {
-  "required": [],
-  "properties": {}
-} 
-
-```
 
 - ***schemaName*** - Required (string). Name of dynamic schema that needs to be updated with new dynamic resource. 
 
@@ -32,7 +25,7 @@ Asynchronously inserts new dynamic resource into the system.
 
 - ***200  OK*** 
 
- Dynamic entry resource is successfully inserted into the system. 
+ Dynamic resource is successfully inserted into the system. 
 Response contains result of the action. 
 ```
  {

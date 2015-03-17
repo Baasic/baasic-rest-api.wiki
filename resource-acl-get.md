@@ -2,7 +2,7 @@
 ## GET : {apiKey}/resources/{schemaName}/{id}/permissions 
 
 ### *Description:* 
-Asynchronously retrieves ACL action resource from the system. 
+Asynchronously retrieves collection of object-level ACL policies established for the specified dynamic resource. 
 
 
 
@@ -13,10 +13,10 @@ Asynchronously retrieves ACL action resource from the system.
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***id*** - Required (string). Specifies dynamic entry resource whose ACL actions need to be retrieved. 
+- ***id*** - Required (string). Specifies dynamic resource whose ACL permissions need to be retrieved. 
 
 
-- ***schemaName*** - Required (string). Name of dynamic schema which provides unique identification of the specified dynamic entry resource. 
+- ***schemaName*** - Required (string). Name of dynamic schema which provides unique identification of the specified dynamic resource. 
 
 
 * * *
@@ -25,7 +25,7 @@ Asynchronously retrieves ACL action resource from the system.
 
 - ***200  OK*** 
 
- ACL action resource subset is successfully retrieved from the system. 
+ ACL policies are successfully retrieved from the system. 
 Response contains result of the action. 
  ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on expected structure of objects contained in the response!*** 
 ```
@@ -74,7 +74,7 @@ Response contains result of the action.
 
 - ***404  Not Found*** 
 
- Specified ACL action resource subset does not exist in the system. 
+ Specified dynamic schema or resource does not exist in the system. 
 
 - ***500  Internal Server Error*** 
 
@@ -133,4 +133,3 @@ Response contains result of the action.
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 
--  System supports basic CRUD ACL policies: "Create", "Delete", "Read" and "Update". 

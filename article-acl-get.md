@@ -71,7 +71,7 @@ Response contains result of the action.
 
 - ***404  Not Found*** 
 
- Specified article resources could not be found. 
+ Specified article resources does not exist in the system. 
 
 - ***500  Internal Server Error*** 
 

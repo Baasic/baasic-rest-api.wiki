@@ -22,14 +22,14 @@ Asynchronously checks if the specified user is subscribed to a particular segmen
 - ***segment*** - Required (string). Segment is convention based name for parts of the system, modules, cross-cutting modules, etc. This value
             will uniquely identify segment whose resource subscription needs to be verified. Supported values are:
 	- "article"
-	- "article"
 	- "articletag"
 	- "article/archive"
 	- "article"
-	- "articletag"
-	- "articletag"
-	- "article/publish"
 	- "article/publish/tag"
+	- "articletag"
+	- "articletag"
+	- "article"
+	- "article/publish"
 
 
 

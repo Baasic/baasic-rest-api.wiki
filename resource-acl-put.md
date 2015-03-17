@@ -2,7 +2,7 @@
 ## PUT : {apiKey}/resources/{schemaName}/{id}/permissions 
 
 ### *Description:* 
-Asynchronously inserts new ACL policy into the system. 
+Asynchronously creates new ACL policy for the specified dynamic resource. 
 
 
 
@@ -14,13 +14,7 @@ Asynchronously inserts new ACL policy into the system.
 
 
 - ***permissions*** - Required (array). An ACL policy object that needs to be inserted into the system. This object specifies parameters necessary
-            for establishing user and/or role set of rights. Allowed parameters are:
-            - &quot;UserId&quot;,
-            - &quot;RoleId&quot;,
-            - &quot;Links&quot;,
-            - &quot;Fields&quot;,
-            - &quot;Embed&quot; and
-            - &quot;ActionId&quot;, 
+            for establishing user and/or role set of rights. 
 
 ```
  {
@@ -41,10 +35,10 @@ Asynchronously inserts new ACL policy into the system.
 
 ```
 
-- ***id*** - Required (string). Specifies dynamic entry resource for which new ACL policy needs to be established. 
+- ***id*** - Required (string). Specifies dynamic resource for which new ACL policy needs to be established. 
 
 
-- ***schemaName*** - Required (string). Name of dynamic schema which provides unique identification of the specified dynamic entry resource. 
+- ***schemaName*** - Required (string). Name of dynamic schema which provides unique identification of the specified dynamic resource. 
 
 
 * * *
@@ -161,4 +155,3 @@ Response contains result of the action.
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 
--  System supports basic CRUD ACL policies: "Create", "Delete", "Read" and "Update". 

@@ -33,10 +33,6 @@ Asynchronously deletes all previously created article resources from the system.
 
  System refuses to fulfill the requested action. 
 
-- ***404  Not Found*** 
-
- Article resources could not be found. 
-
 - ***409  Conflict*** 
 
  Requested action could not be carried out because of a conflict in the system. 

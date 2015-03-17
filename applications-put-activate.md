@@ -2,7 +2,7 @@
 ## PUT : {apiKey}/applications/activate 
 
 ### *Description:* 
-Asynchronously activates previously created application resource. 
+Asynchronously activates specified application resource. 
 
 
 
@@ -35,7 +35,7 @@ Asynchronously activates previously created application resource.
 
 - ***404  Not Found*** 
 
- Required application resource does not exist in the system. 
+ Specified application resource does not exist in the system. 
 
 - ***409  Conflict*** 
 

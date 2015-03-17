@@ -26,7 +26,8 @@ Asynchronously retrieves value set resources that match the specified criteria.
 - ***page*** - Optional (integer). A value used to se the page size, i.e. to retrieve certain value set subset from the storage. 
 
 
-- ***searchQuery*** - Optional (string). A string value used to identify value set resources in the system. Only value set whose property matches the search keyword will be listed. 
+- ***searchQuery*** - Optional (string). A string value used to identify value set resources in the system. Only value set whose property matches the
+             search keyword will be listed. 
 
 
 * * *
@@ -128,6 +129,20 @@ Response contains result of the action.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Accept:application/json 
+   -X GET 
+   -v 
+   https://api.baasic.com/v1/apiKey/value-sets/?searchQuery=my-set&page=1&rpp=10&sort=Name|asc&embed=Values
+  ```   
 
 * * *
 ### *Available Object Definitions:*

@@ -2,7 +2,7 @@
 ## DELETE : {apiKey}/resources/{schemaName}/{id}/permissions/actions/{accessAction}/users/{user} 
 
 ### *Description:* 
-Asynchronously deletes ACL policy assigned to the specified user and dynamic entry resource. 
+Asynchronously deletes ACL policy assigned to the specified user and dynamic resource. 
 
 
 
@@ -16,14 +16,19 @@ Asynchronously deletes ACL policy assigned to the specified user and dynamic ent
 - ***user*** - Required (string). A value that uniquely identifies user for which ACL policy needs to be removed. 
 
 
-- ***accessAction*** - Required (string). Action abbreviation which identifies ACL policy assigned to the specified user and dynamic entry resource.
-            System supports basic CRUD ACL policies: &quot;Create&quot;, &quot;Delete&quot;, &quot;Read&quot; and &quot;Update&quot;. 
+- ***accessAction*** - Required (string). Action abbreviation which identifies ACL policy assigned to the specified user and dynamic resource. Supported values are:
+	- "Update"
+	- "Create"
+	- "Delete"
+	- "Full"
+	- "Read"
 
 
-- ***id*** - Required (string). Specifies dynamic entry resource whose security privileges need to be retrieved and updated. 
+
+- ***id*** - Required (string). Specifies dynamic resource whose security privileges need to be retrieved and updated. 
 
 
-- ***schemaName*** - Required (string). Name of dynamic schema which provides unique identification of the specified dynamic entry resource. 
+- ***schemaName*** - Required (string). Name of dynamic schema which provides unique identification of the specified dynamic resource. 
 
 
 * * *
@@ -48,7 +53,7 @@ Asynchronously deletes ACL policy assigned to the specified user and dynamic ent
 
 - ***404  Not Found*** 
 
- Specified dynamic schema or dynamic type resource does not exist in the system. 
+ Specified dynamic schema or resource does not exist in the system. 
 
 - ***500  Internal Server Error*** 
 

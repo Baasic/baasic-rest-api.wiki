@@ -110,6 +110,25 @@ Response contains result of the action.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"forms token"
+   -H Content-Type:application/json  
+   -X POST 
+   -d '{
+  	"setName": "my-set",
+  	"value": "my-value-3"
+ }' 
+   -v 
+   https://api.baasic.com/v1/apiKey/value-sets/my-set/items/
+  ```   
 
 * * *
 ### *Notes:* 

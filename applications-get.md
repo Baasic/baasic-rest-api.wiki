@@ -20,6 +20,51 @@ Asynchronously retrieves previously created application resource from the system
 - ***200  OK*** 
 
  Application resource is successfully retrieved from the system. 
+Response contains result of the action. 
+```
+ {
+  "required": [
+    "applicationTitle"
+  ],
+  "properties": {
+    "allowAnyOrigin": {
+      "type": "boolean"
+    },
+    "allowUserRegistration": {
+      "type": "boolean"
+    },
+    "applicationTitle": {
+      "type": "string"
+    },
+    "identifier": {
+      "type": "string"
+    },
+    "isActive": {
+      "type": "boolean"
+    },
+    "mailFromAddress": {
+      "type": "string"
+    },
+    "origins": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "dateCreated": {
+      "type": "ISO 8601 Format"
+    },
+    "dateUpdated": {
+      "type": "ISO 8601 Format"
+    },
+    "id": {
+      "type": "UID"
+    },
+    "embed": []
+  }
+} 
+
+```
 
 - ***204  No Content*** 
 
@@ -39,7 +84,7 @@ Asynchronously retrieves previously created application resource from the system
 
 - ***404  Not Found*** 
 
- Required application resource does not exist in the system. 
+ Specified application resource does not exist in the system. 
 
 - ***500  Internal Server Error*** 
 

@@ -28,7 +28,7 @@ Asynchronously retrieves previously created dynamic resource from the system.
 
 - ***200  OK*** 
 
- Dynamic entry resource is successfully retrieved from the system. 
+ Dynamic resource is successfully retrieved from the system. 
 Response contains result of the action. 
 ```
  {
@@ -57,7 +57,7 @@ Response contains result of the action.
 
 - ***404  Not Found*** 
 
- Specified dynamic entry resources do not exist in the system. 
+ Specified dynamic resource does not exist in the system. 
 
 - ***500  Internal Server Error*** 
 

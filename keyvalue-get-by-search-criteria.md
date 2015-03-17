@@ -23,7 +23,7 @@ Asynchronously retrieves key value resources that match the specified search cri
 - ***rpp*** - Optional (integer). A value used to limit the size of result set per page. 
 
 
-- ***page*** - Optional (integer). A value used to se the page size, i.e. to retrieve certain key value subset from the storage. 
+- ***page*** - Optional (integer). A value used to set the page size, i.e. to retrieve certain key value subset from the storage. 
 
 
 - ***searchQuery*** - Optional (string). A string value used to identify key value resources in the system. Only key value whose property matches the search keyword will be listed. 
@@ -120,6 +120,20 @@ Response contains result of the action.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Accept:application/json 
+   -X GET 
+   -v 
+   https://api.baasic.com/v1/apiKey/key-values/?searchQuery=my-key&page=1&rpp=10&sort=Key|asc&embed=Value
+  ```   
 
 * * *
 ### *Notes:* 

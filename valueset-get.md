@@ -16,7 +16,7 @@ Asynchronously retrieves previously created value set resource from the system.
 - ***embed*** - Optional (string). Comma separated list of resources to be contained within the current representation. 
 
 
-- ***id*** - Required (string). Name which uniquely identifies value set resource that needs to be retrieved. 
+- ***id*** - Required (string). Name or id which uniquely identifies value set resource that needs to be retrieved. 
 
 
 * * *
@@ -87,6 +87,20 @@ Response contains result of the action.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Accept:application/json 
+   -X GET 
+   -v 
+   https://api.baasic.com/v1/apiKey/value-sets/my-set/?embed=Values
+  ```   
 
 * * *
 ### *Available Object Definitions:*
