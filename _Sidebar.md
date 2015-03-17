@@ -141,11 +141,11 @@
     * [POST] (article-tag-post-by-article-entry)
   * **ratings**
     * [DELETE] (article-rating-delete-by-article)
-    * [GET] (article-rating-get-by-article)
+    * [GET] (article-rating-get-by-article-search-criteria)
     * [POST] (article-rating-post)
     * [PUT] (article-rating-put)
   * **users-ratings**
-    * [GET] (article-rating-get-by-article-search-criteria)
+    * [GET] (article-rating-get-by-article)
   * **archive**
     * [PUT] (article-put-archive)
   * **publish**

@@ -1,8 +1,8 @@
 
-# GET : {apiKey}/articles/{articleId}/ratings 
+## GET : {apiKey}/articles/{articleId}/users/{username}/ratings 
 
 ### *Description:* 
-Asynchronously retrieves article rating resources by specified article identifier. 
+Asynchronously retrieves article rating resources by specified article identifier and rating&#39;s author. 
 
 
 
@@ -16,17 +16,10 @@ Asynchronously retrieves article rating resources by specified article identifie
 - ***embed*** - Optional (string). Comma separated list of resources to be contained within the current representation. 
 
 
-- ***sort*** - Optional (string). A string used to set the article rating property to sort the result collection by. For complete list of
-            available properties, see the JSON representation of article rating object under the Response Codes section. 
+- ***username*** - Required (string). Author of the article rating resources to be retrieved. 
 
 
-- ***rpp*** - Optional (integer). A value used to limit the size of result set per page. 
-
-
-- ***page*** - Optional (integer). A value used to se the page size, i.e. to retrieve certain article rating subset from the storage. 
-
-
-- ***articleId*** - Required (string). Value which uniquely identifies article whose rating resources need to be retrieved. 
+- ***articleId*** - Required (string). A value that identifies article whose rating resources need to be retrieved. 
 
 
 * * *
@@ -36,8 +29,8 @@ Asynchronously retrieves article rating resources by specified article identifie
 - ***200  OK*** 
 
  Article rating resource subset is successfully retrieved from the system. 
- ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on the available embeds!*** 
-
+Response contains result of the action. 
+ ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on expected structure of objects contained in the response!*** 
 ```
  {
   "required": [],
@@ -117,26 +110,21 @@ Asynchronously retrieves article rating resources by specified article identifie
 
  Requested action could not be understood by the system. 
 
-
 - ***401  Unauthorized*** 
 
  Requested action requires authentication. 
-
 
 - ***403  Forbidden*** 
 
  System refuses to fulfill the requested action. 
 
-
 - ***404  Not Found*** 
 
- Specified article resource does not exist in the system. 
-
+ Specified article and/or user resource do not exist in the system. 
 
 - ***500  Internal Server Error*** 
 
  A generic error has occurred on the system. 
-
 
 
 * * *
@@ -242,5 +230,5 @@ Asynchronously retrieves article rating resources by specified article identifie
 ```
 * * *
 ### *Notes:* 
-- Each object contains ***Links*** array property where each item in the array is a link description object which describes the link relations of the instances. The link relations are described by the ***href*** and ***templated*** properties. For more details on the HAL conventions see: [Hypertext Application Language] (http://stateless.co/hal_specification.html).
+- JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 

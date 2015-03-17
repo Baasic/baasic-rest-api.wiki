@@ -1,5 +1,5 @@
 
-# GET : {apiKey}/value-sets 
+## GET : {apiKey}/value-sets 
 
 ### *Description:* 
 Asynchronously retrieves value set resources that match the specified criteria. 
@@ -36,8 +36,8 @@ Asynchronously retrieves value set resources that match the specified criteria.
 - ***200  OK*** 
 
  Value set resource subset is successfully retrieved from the system. 
- ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on the available embeds!*** 
-
+Response contains result of the action. 
+ ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on expected structure of objects contained in the response!*** 
 ```
  {
   "required": [],
@@ -108,31 +108,25 @@ Asynchronously retrieves value set resources that match the specified criteria.
 
  Requested action has been successfully processed, but the response is intentionally blank. 
 
-
 - ***400  Bad Request*** 
 
  Requested action could not be understood by the system. 
-
 
 - ***401  Unauthorized*** 
 
  Requested action requires authentication. 
 
-
 - ***403  Forbidden*** 
 
  System refuses to fulfill the requested action. 
-
 
 - ***404  Not Found*** 
 
  Specified value set resource subset does not exist in the system. 
 
-
 - ***500  Internal Server Error*** 
 
  A generic error has occurred on the system. 
-
 
 
 * * *
@@ -175,9 +169,9 @@ Asynchronously retrieves value set resources that match the specified criteria.
 ```
 * * *
 ### *Notes:* 
-- Each object contains ***Links*** array property where each item in the array is a link description object which describes the link relations of the instances. The link relations are described by the ***href*** and ***templated*** properties. For more details on the HAL conventions see: [Hypertext Application Language] (http://stateless.co/hal_specification.html).
+- JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 
--  *** Search Details***
+-  ***Search Details***
   
-   -- See the JSON representation of value set object under the Response Codes section for complete list of value set properties. Note that some properties may not be searchable.
-   -- Search is case-insensitive. 
+   - See the JSON representation of value set object under the Response Codes section for complete list of value set properties. Note that some properties may not be searchable.
+   - Search is case-insensitive. 

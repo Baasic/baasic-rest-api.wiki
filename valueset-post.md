@@ -1,5 +1,5 @@
 
-# POST : {apiKey}/value-sets 
+## POST : {apiKey}/value-sets 
 
 ### *Description:* 
 Asynchronously inserts new value set resource into the system. 
@@ -57,9 +57,9 @@ Asynchronously inserts new value set resource into the system.
 
 - ***201  Created*** 
 
- New value set resource has been successfully saved into the system. The response contains the result of the action. 
- ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on the available embeds!*** 
-
+ New value set resource has been successfully saved into the system. 
+Response contains result of the action. 
+ ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on expected structure of objects contained in the response!*** 
 ```
  {
   "required": [
@@ -99,26 +99,21 @@ Asynchronously inserts new value set resource into the system.
 
  Requested action could not be understood by the system. 
 
-
 - ***401  Unauthorized*** 
 
  Requested action requires authentication. 
-
 
 - ***403  Forbidden*** 
 
  System refuses to fulfill the requested action. 
 
-
 - ***409  Conflict*** 
 
  Requested action could not be carried out because of a conflict in the system. 
 
-
 - ***500  Internal Server Error*** 
 
  A generic error has occurred on the system. 
-
 
 
 * * *
@@ -161,5 +156,5 @@ Asynchronously inserts new value set resource into the system.
 ```
 * * *
 ### *Notes:* 
-- Each object contains ***Links*** array property where each item in the array is a link description object which describes the link relations of the instances. The link relations are described by the ***href*** and ***templated*** properties. For more details on the HAL conventions see: [Hypertext Application Language] (http://stateless.co/hal_specification.html).
+- JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 

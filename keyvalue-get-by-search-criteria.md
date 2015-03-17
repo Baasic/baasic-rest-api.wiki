@@ -1,5 +1,5 @@
 
-# GET : {apiKey}/key-values 
+## GET : {apiKey}/key-values 
 
 ### *Description:* 
 Asynchronously retrieves key value resources that match the specified search criteria. 
@@ -26,7 +26,7 @@ Asynchronously retrieves key value resources that match the specified search cri
 - ***page*** - Optional (integer). A value used to se the page size, i.e. to retrieve certain key value subset from the storage. 
 
 
-- ***searchQuery*** - Optional (string). A string value used to identify key value resources in the system. Only key values that contain search string in at least one of the default search fields will be listed. 
+- ***searchQuery*** - Optional (string). A string value used to identify key value resources in the system. Only key value whose property matches the search keyword will be listed. 
 
 
 * * *
@@ -36,7 +36,7 @@ Asynchronously retrieves key value resources that match the specified search cri
 - ***200  OK*** 
 
  Key value resource subset is successfully retrieved from the system. 
-
+Response contains result of the action. 
 ```
  {
   "required": [],
@@ -100,38 +100,32 @@ Asynchronously retrieves key value resources that match the specified search cri
 
  Requested action has been successfully processed, but the response is intentionally blank. 
 
-
 - ***400  Bad Request*** 
 
  Requested action could not be understood by the system. 
-
 
 - ***401  Unauthorized*** 
 
  Requested action requires authentication. 
 
-
 - ***403  Forbidden*** 
 
  System refuses to fulfill the requested action. 
 
-
 - ***404  Not Found*** 
 
  Requested key value resource subset does not exist in the system. 
-
 
 - ***500  Internal Server Error*** 
 
  A generic error has occurred on the system. 
 
 
-
 * * *
 ### *Notes:* 
-- Each object contains ***Links*** array property where each item in the array is a link description object which describes the link relations of the instances. The link relations are described by the ***href*** and ***templated*** properties. For more details on the HAL conventions see: [Hypertext Application Language] (http://stateless.co/hal_specification.html).
+- JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 
--  *** Search Details***
+-  ***Search Details***
   
-   -- See the JSON representation of key value object under the Response Codes section for complete list of key value properties. Note that some properties may not be searchable.
-   -- Search is case-insensitive. 
+   - See the JSON representation of key value object under the Response Codes section for complete list of key value properties. Note that some properties may not be searchable.
+   - Search is case-insensitive. 

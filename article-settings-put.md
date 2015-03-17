@@ -1,5 +1,5 @@
 
-# PUT : {apiKey}/article-settings/{id} 
+## PUT : {apiKey}/article-settings/{id} 
 
 ### *Description:* 
 Asynchronously updates previously established article settings. 
@@ -13,7 +13,7 @@ Asynchronously updates previously established article settings.
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***articleSettings*** - Required (object). An article settings object that needs to be synced with the specified article settings. 
+- ***articleSettings*** - Required (object). An article settings object used to update specified article settings. 
 
 ```
  {
@@ -103,7 +103,7 @@ Asynchronously updates previously established article settings.
 
 ```
 
-- ***id*** - Required (string). The article settings id or application id which uniquely identify article settings that need to be updated. 
+- ***id*** - Required (string). A value that uniquely identifies article settings that need to be updated. 
 
 
 * * *
@@ -114,44 +114,36 @@ Asynchronously updates previously established article settings.
 
  Article settings have been successfully updated. 
 
-
 - ***204  No Content*** 
 
  Requested action has been successfully processed, but the response is intentionally blank. 
-
 
 - ***400  Bad Request*** 
 
  Requested action could not be understood by the system. 
 
-
 - ***401  Unauthorized*** 
 
  Requested action requires authentication. 
 
-
 - ***403  Forbidden*** 
 
  System refuses to fulfill the requested action. 
 
-
 - ***403  Forbidden*** 
 
  System refuses to fulfill the requested action. 
-
 
 - ***404  Not Found*** 
 
  Specified article settings do not exist in the system. 
-
 
 - ***500  Internal Server Error*** 
 
  A generic error has occurred on the system. 
 
 
-
 * * *
 ### *Notes:* 
-- Each object contains ***Links*** array property where each item in the array is a link description object which describes the link relations of the instances. The link relations are described by the ***href*** and ***templated*** properties. For more details on the HAL conventions see: [Hypertext Application Language] (http://stateless.co/hal_specification.html).
+- JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 

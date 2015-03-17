@@ -1,8 +1,8 @@
 
-# GET : {apiKey}/articles/{articleId}/permissions 
+## GET : {apiKey}/articles/{articleId}/permissions 
 
 ### *Description:* 
-Asynchronously retrieves previously created resourceName resource from the system. 
+Asynchronously retrieves collection of object-level ACL policies established for the specified article resource. 
 
 
 
@@ -13,7 +13,7 @@ Asynchronously retrieves previously created resourceName resource from the syste
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***articleId*** - Required (UID). Value which uniquely identifies article resource whose security privileges need to be retrieved. 
+- ***articleId*** - Required (UID). A value that uniquely identifies article resource whose ACL permissions need to be retrieved. 
 
 
 * * *
@@ -23,20 +23,20 @@ Asynchronously retrieves previously created resourceName resource from the syste
 - ***200  OK*** 
 
  ACL action resource subset is successfully retrieved from the system. 
- ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on the available embeds!*** 
-
+Response contains result of the action. 
+ ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on expected structure of objects contained in the response!*** 
 ```
  {
   "type": "array",
   "items": {
     "action": {
-      "type": "Available Object Definitions / aCLAction"
+      "type": "Available Object Definitions / ACLAction"
     },
     "role": {
-      "type": "Available Object Definitions / aCLRole"
+      "type": "Available Object Definitions / ACLRole"
     },
     "user": {
-      "type": "Available Object Definitions / aCLUser"
+      "type": "Available Object Definitions / ACLUser"
     },
     "actionId": {
       "type": "UID"
@@ -57,37 +57,31 @@ Asynchronously retrieves previously created resourceName resource from the syste
 
  Requested action has been successfully processed, but the response is intentionally blank. 
 
-
 - ***400  Bad Request*** 
 
  Requested action could not be understood by the system. 
-
 
 - ***401  Unauthorized*** 
 
  Requested action requires authentication. 
 
-
 - ***403  Forbidden*** 
 
  System refuses to fulfill the requested action because of insufficient privileges. 
 
-
 - ***404  Not Found*** 
 
- Specified ACL action resource subset does not exist in the system. 
-
+ Specified article resources could not be found. 
 
 - ***500  Internal Server Error*** 
 
  A generic error has occurred on the system. 
 
 
-
 * * *
 ### *Available Object Definitions:*
 
-***aCLAction***
+***ACLAction***
 
 ```
  {
@@ -102,7 +96,7 @@ Asynchronously retrieves previously created resourceName resource from the syste
     }
  }
 ```
-***aCLRole***
+***ACLRole***
 
 ```
  {
@@ -117,7 +111,7 @@ Asynchronously retrieves previously created resourceName resource from the syste
     }
  }
 ```
-***aCLUser***
+***ACLUser***
 
 ```
  {
@@ -134,6 +128,5 @@ Asynchronously retrieves previously created resourceName resource from the syste
 ```
 * * *
 ### *Notes:* 
-- Each object contains ***Links*** array property where each item in the array is a link description object which describes the link relations of the instances. The link relations are described by the ***href*** and ***templated*** properties. For more details on the HAL conventions see: [Hypertext Application Language] (http://stateless.co/hal_specification.html).
+- JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 
--  System supports basic CRUD ACL policies: "Create", "Delete", "Read" and "Update". 

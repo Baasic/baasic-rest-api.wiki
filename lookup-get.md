@@ -1,5 +1,5 @@
 
-# GET : {apiKey}/lookups 
+## GET : {apiKey}/lookups 
 
 ### *Description:* 
 Asynchronously retrieves previously created lookup schema resource from the system. 
@@ -23,8 +23,8 @@ Asynchronously retrieves previously created lookup schema resource from the syst
 - ***200  OK*** 
 
  Lookup schema resource is successfully retrieved from the system. 
- ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on the available embeds!*** 
-
+Response contains result of the action. 
+ ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on expected structure of objects contained in the response!*** 
 ```
  {
   "required": [],
@@ -41,12 +41,6 @@ Asynchronously retrieves previously created lookup schema resource from the syst
         "$ref": "Available Object Definitions / accessSection"
       }
     },
-    "role": {
-      "type": "array",
-      "items": {
-        "$ref": "Available Object Definitions / role"
-      }
-    },
     "dateCreated": {
       "type": "ISO 8601 Format"
     },
@@ -55,6 +49,12 @@ Asynchronously retrieves previously created lookup schema resource from the syst
     },
     "id": {
       "type": "UID"
+    },
+    "role": {
+      "type": "array",
+      "items": {
+        "$ref": "Available Object Definitions / role"
+      }
     },
     "embed": [
       "accessAction",
@@ -70,22 +70,32 @@ Asynchronously retrieves previously created lookup schema resource from the syst
 
  Requested action could not be understood by the system. 
 
-
 - ***401  Unauthorized*** 
 
  Requested action requires authentication. 
-
 
 - ***403  Forbidden*** 
 
  System refuses to fulfill the requested action. 
 
-
 - ***500  Internal Server Error*** 
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
 
+
+
+***CURL***
+  
+ ```
+  curl 
+    -H Accept:application/json 
+    -X GET 
+    -v 
+    https://api.baasic.com/v1/apiKey/lookups/?embed=accessAction,role,accessSection
+  ```   
 
 * * *
 ### *Available Object Definitions:*
@@ -188,5 +198,5 @@ Asynchronously retrieves previously created lookup schema resource from the syst
 ```
 * * *
 ### *Notes:* 
-- Each object contains ***Links*** array property where each item in the array is a link description object which describes the link relations of the instances. The link relations are described by the ***href*** and ***templated*** properties. For more details on the HAL conventions see: [Hypertext Application Language] (http://stateless.co/hal_specification.html).
+- JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 

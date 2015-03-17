@@ -1,5 +1,5 @@
 
-# GET : {apiKey}/value-sets/{setId}/items 
+## GET : {apiKey}/value-sets/{setId}/items 
 
 ### *Description:* 
 Asynchronously retrieves previously created value set item resources that match the specified criteria. 
@@ -39,7 +39,7 @@ Asynchronously retrieves previously created value set item resources that match 
 - ***200  OK*** 
 
  Value set item subset is successfully retrieved from the system. 
-
+Response contains result of the action. 
 ```
  {
   "required": [],
@@ -105,33 +105,28 @@ Asynchronously retrieves previously created value set item resources that match 
 
  Requested action could not be understood by the system. 
 
-
 - ***401  Unauthorized*** 
 
  Requested action requires authentication. 
-
 
 - ***403  Forbidden*** 
 
  System refuses to fulfill the requested action. 
 
-
 - ***404  Not Found*** 
 
  Specified value set item subset does not exist in the system. 
-
 
 - ***500  Internal Server Error*** 
 
  A generic error has occurred on the system. 
 
 
-
 * * *
 ### *Notes:* 
-- Each object contains ***Links*** array property where each item in the array is a link description object which describes the link relations of the instances. The link relations are described by the ***href*** and ***templated*** properties. For more details on the HAL conventions see: [Hypertext Application Language] (http://stateless.co/hal_specification.html).
+- JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 
--  *** Search Details***
+-  ***Search Details***
   
    -- See the JSON representation of value set item object under the Response Codes section for complete list of value set item properties. Note that some properties may not be searchable.
    -- Search is case-insensitive. 

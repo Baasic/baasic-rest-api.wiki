@@ -1,5 +1,5 @@
 
-# GET : {apiKey}/resources/{schemaName}/{id}/permissions 
+## GET : {apiKey}/resources/{schemaName}/{id}/permissions 
 
 ### *Description:* 
 Asynchronously retrieves ACL action resource from the system. 
@@ -26,20 +26,20 @@ Asynchronously retrieves ACL action resource from the system.
 - ***200  OK*** 
 
  ACL action resource subset is successfully retrieved from the system. 
- ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on the available embeds!*** 
-
+Response contains result of the action. 
+ ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on expected structure of objects contained in the response!*** 
 ```
  {
   "type": "array",
   "items": {
     "action": {
-      "type": "Available Object Definitions / aCLAction"
+      "type": "Available Object Definitions / ACLAction"
     },
     "role": {
-      "type": "Available Object Definitions / aCLRole"
+      "type": "Available Object Definitions / ACLRole"
     },
     "user": {
-      "type": "Available Object Definitions / aCLUser"
+      "type": "Available Object Definitions / ACLUser"
     },
     "actionId": {
       "type": "UID"
@@ -60,37 +60,31 @@ Asynchronously retrieves ACL action resource from the system.
 
  Requested action has been successfully processed, but the response is intentionally blank. 
 
-
 - ***400  Bad Request*** 
 
  Requested action could not be understood by the system. 
-
 
 - ***401  Unauthorized*** 
 
  Requested action requires authentication. 
 
-
 - ***403  Forbidden*** 
 
  System refuses to fulfill the requested action because of insufficient privileges. 
 
-
 - ***404  Not Found*** 
 
  Specified ACL action resource subset does not exist in the system. 
-
 
 - ***500  Internal Server Error*** 
 
  A generic error has occurred on the system. 
 
 
-
 * * *
 ### *Available Object Definitions:*
 
-***aCLAction***
+***ACLAction***
 
 ```
  {
@@ -105,7 +99,7 @@ Asynchronously retrieves ACL action resource from the system.
     }
  }
 ```
-***aCLRole***
+***ACLRole***
 
 ```
  {
@@ -120,7 +114,7 @@ Asynchronously retrieves ACL action resource from the system.
     }
  }
 ```
-***aCLUser***
+***ACLUser***
 
 ```
  {
@@ -137,6 +131,6 @@ Asynchronously retrieves ACL action resource from the system.
 ```
 * * *
 ### *Notes:* 
-- Each object contains ***Links*** array property where each item in the array is a link description object which describes the link relations of the instances. The link relations are described by the ***href*** and ***templated*** properties. For more details on the HAL conventions see: [Hypertext Application Language] (http://stateless.co/hal_specification.html).
+- JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 
 -  System supports basic CRUD ACL policies: "Create", "Delete", "Read" and "Update". 

@@ -1,5 +1,5 @@
 
-# GET : {apiKey}/article-settings 
+## GET : {apiKey}/article-settings 
 
 ### *Description:* 
 Asynchronously retrieves article settings from the system. 
@@ -20,7 +20,7 @@ Asynchronously retrieves article settings from the system.
 - ***200  OK*** 
 
  Article settings are successfully retrieved from the system. 
-
+Response contains result of the action. 
 ```
  {
   "required": [],
@@ -113,34 +113,28 @@ Asynchronously retrieves article settings from the system.
 
  Requested action has been successfully processed, but the response is intentionally blank. 
 
-
 - ***400  Bad Request*** 
 
  Requested action could not be understood by the system. 
-
 
 - ***401  Unauthorized*** 
 
  Requested action requires authentication. 
 
-
 - ***403  Forbidden*** 
 
  System refuses to fulfill the requested action. 
 
-
 - ***404  Not Found*** 
 
  Requested article settings do not exist in the system. 
-
 
 - ***500  Internal Server Error*** 
 
  A generic error has occurred on the system. 
 
 
-
 * * *
 ### *Notes:* 
-- Each object contains ***Links*** array property where each item in the array is a link description object which describes the link relations of the instances. The link relations are described by the ***href*** and ***templated*** properties. For more details on the HAL conventions see: [Hypertext Application Language] (http://stateless.co/hal_specification.html).
+- JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 

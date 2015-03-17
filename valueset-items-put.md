@@ -1,5 +1,5 @@
 
-# PUT : {apiKey}/value-sets/{setId}/items/{id} 
+## PUT : {apiKey}/value-sets/{setId}/items/{id} 
 
 ### *Description:* 
 Asynchronously updates previously created value set item resource. 
@@ -45,7 +45,7 @@ Asynchronously updates previously created value set item resource.
 
 ```
 
-- ***id*** - Required (string). Value which uniquely identifies value set item resource that needs to be updated. 
+- ***id*** - Required (string). A value that uniquely identifies value set item resource that needs to be updated. 
 
 
 - ***setId*** - Required (string). Name of value set whose item needs to be updated. 
@@ -59,39 +59,32 @@ Asynchronously updates previously created value set item resource.
 
  Existing value set item resource has been successfully updated. 
 
-
 - ***400  Bad Request*** 
 
  Requested action could not be understood by the system. 
-
 
 - ***401  Unauthorized*** 
 
  Requested action requires authentication. 
 
-
 - ***403  Forbidden*** 
 
  System refuses to fulfill the requested action. 
-
 
 - ***404  Not Found*** 
 
  Specified value set resource does not exist in the system. 
 
-
 - ***409  Conflict*** 
 
  Requested action could not be carried out because of a conflict in the system. 
-
 
 - ***500  Internal Server Error*** 
 
  A generic error has occurred on the system. 
 
 
-
 * * *
 ### *Notes:* 
-- Each object contains ***Links*** array property where each item in the array is a link description object which describes the link relations of the instances. The link relations are described by the ***href*** and ***templated*** properties. For more details on the HAL conventions see: [Hypertext Application Language] (http://stateless.co/hal_specification.html).
+- JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 

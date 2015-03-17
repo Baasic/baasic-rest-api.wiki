@@ -1,5 +1,5 @@
 
-# POST : {apiKey}/login 
+## POST : {apiKey}/login 
 
 ### *Description:* 
 Asynchronously handles authentication request according to the specified login type and options. 
@@ -27,7 +27,7 @@ Asynchronously handles authentication request according to the specified login t
 - ***201  Created*** 
 
  Authentication token has been successfully created, i.e user has been successfully logged into the system. Response contains authentication token and timeout information. 
-
+Response contains result of the action. 
 ```
  {
   "required": [],
@@ -40,31 +40,26 @@ Asynchronously handles authentication request according to the specified login t
 
  Requested action could not be understood by the system. 
 
-
 - ***401  Unauthorized*** 
 
  Requested action requires valid credentials. 
-
 
 - ***403  Forbidden*** 
 
  System refuses to fulfill the requested action. 
 
-
 - ***409  Conflict*** 
 
  Requested action could not be carried out because of a conflict in the system. 
-
 
 - ***500  Internal Server Error*** 
 
  A generic error has occurred on the system. 
 
 
-
 * * *
 ### *Notes:* 
-- Each object contains ***Links*** array property where each item in the array is a link description object which describes the link relations of the instances. The link relations are described by the ***href*** and ***templated*** properties. For more details on the HAL conventions see: [Hypertext Application Language] (http://stateless.co/hal_specification.html).
+- JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 
 -  Login Types: OAuth - allows third-party access to the Baasic resources without sharing login credentials and
    Forms - requires login credentials for access to the Baasic resources.

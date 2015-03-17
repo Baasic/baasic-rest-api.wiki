@@ -1,5 +1,5 @@
 
-# GET : {apiKey}/login 
+## GET : {apiKey}/login 
 
 ### *Description:* 
 Asynchronously retrieves the account information of the user who is currently logged in. 
@@ -23,7 +23,7 @@ Asynchronously retrieves the account information of the user who is currently lo
 - ***200  OK*** 
 
  User account information is successfully retrieved from the system. 
-
+Response contains result of the action. 
 ```
  {
   "required": [],
@@ -68,29 +68,24 @@ Asynchronously retrieves the account information of the user who is currently lo
 
  Requested action could not be understood by the system. 
 
-
 - ***401  Unauthorized*** 
 
  Requested action requires authentication. 
-
 
 - ***403  Forbidden*** 
 
  System refuses to fulfill the requested action. 
 
-
 - ***404  Not Found*** 
 
  Required account information cannot be found in the system. 
-
 
 - ***500  Internal Server Error*** 
 
  A generic error has occurred on the system. 
 
 
-
 * * *
 ### *Notes:* 
-- Each object contains ***Links*** array property where each item in the array is a link description object which describes the link relations of the instances. The link relations are described by the ***href*** and ***templated*** properties. For more details on the HAL conventions see: [Hypertext Application Language] (http://stateless.co/hal_specification.html).
+- JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 
