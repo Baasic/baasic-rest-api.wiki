@@ -23,7 +23,7 @@ Asynchronously retrieves article rating resources that match the specified crite
 - ***rpp*** - Optional (integer). A value used to limit the size of result set per page. 
 
 
-- ***page*** - Optional (integer). A value used to se the page size, i.e. to retrieve certain article rating subset from the storage. 
+- ***page*** - Optional (integer). A value used to set the page size, i.e. to retrieve certain article rating subset from the storage. 
 
 
 - ***searchQuery*** - Optional (string). A string referencing article rating properties using the phrase or query search. 
@@ -137,6 +137,20 @@ Response contains result of the action.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Accept:application/json 
+   -X GET 
+   -v 
+   https://api.baasic.com/v1/<api-key>/article-ratings/?page=1&rpp=10&sort=rating|asc%embed=user
+  ```   
 
 * * *
 ### *Available Object Definitions:*
@@ -243,13 +257,14 @@ Response contains result of the action.
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 
--  ***Search Details***
+-  *** Search Details***
   
-   -- See the JSON representation of article rating object under the Response Codes section for
-      complete list of article rating properties. Note that some properties may not be searchable.
+   -- See the JSON representation of article rating object under the Response Codes section for complete list
+      of article rating properties. Note that some properties may not be searchable.
    -- Allowed Search Types:
    1. Query string can be specified using the BQL (Baasic Query Language) which searches through available
-      article rating resources by using the basic SQL syntax. For more information on available SQL operators and
-      examples see: [https://msdn.microsoft.com/en-us/library/ms174986.aspx](https://msdn.microsoft.com/en-us/library/ms174986.aspx). This type of search is case-sensitive.
-   2. In contrast to the query string, phrase string should contain expected article rating resource property. Only
-      article rating resource whose property matches the search keyword will be listed. This type of search is case-insensitive. 
+      article rating resources by using the basic SQL syntax. For more information on available SQL operators
+      and examples see: [https://msdn.microsoft.com/en-us/library/ms174986.aspx](https://msdn.microsoft.com/en-us/library/ms174986.aspx). This type of search is case-sensitive.
+   2. In contrast to the query string, phrase string should contain expected article rating resource property.
+      Only article rating resource whose property matches the search keyword will be listed. This type of
+      search is case-insensitive. 

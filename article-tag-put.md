@@ -45,7 +45,7 @@ Asynchronously updates previously created article tag resource.
 
 ```
 
-- ***id*** - Required (string). A slug or id which uniquely identifies article tag resource that needs to be updated. 
+- ***id*** - Required (string). Article tag id or slug that uniquely identifies article tag resource that needs to be updated. 
 
 
 * * *
@@ -110,6 +110,25 @@ Response contains result of the action.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"forms <token>"
+   -H Content-Type:application/json  
+   -X PUT 
+   -d '{
+  	"tag": "my-new-tag",	
+      "slug": "my-new-tag"
+ }' 
+   -v 
+   https://api.baasic.com/v1/<api-key>/article-tags/<tag-id>/
+  ```   
 
 * * *
 ### *Notes:* 

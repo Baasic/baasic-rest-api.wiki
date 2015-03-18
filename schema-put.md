@@ -2,7 +2,7 @@
 ## PUT : {apiKey}/schemas/{schemaName} 
 
 ### *Description:* 
-Asynchronously updates previously created dynamic schema resource. 
+Asynchronously updates previously created dynamic resource schema. 
 
 
 
@@ -13,7 +13,7 @@ Asynchronously updates previously created dynamic schema resource.
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***schema*** - Required (object). A dynamic schema object used to update specified dynamic schema resource. 
+- ***schema*** - Required (object). A dynamic schema object used to update specified dynamic resource schema. 
 ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on expected structure of objects referred by the current parameter!***
 
 ```
@@ -58,7 +58,7 @@ Asynchronously updates previously created dynamic schema resource.
 
 ```
 
-- ***schemaName*** - Required (string). Name which uniquely identifies dynamic schema resource that needs to be updated. 
+- ***schemaName*** - Required (string). Name which uniquely identifies dynamic resource schema that needs to be updated. 
 
 
 * * *
@@ -83,7 +83,7 @@ Asynchronously updates previously created dynamic schema resource.
 
 - ***404  Not Found*** 
 
- Specified dynamic schema resource does not exist in the system. 
+ Specified dynamic resource schema does not exist in the system. 
 
 - ***409  Conflict*** 
 

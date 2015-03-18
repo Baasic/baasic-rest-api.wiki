@@ -108,7 +108,7 @@ Response contains result of the action.
   
  ```
   curl 
-   -H Authorization:"forms token"
+   -H Authorization:"forms <token>"
    -H Content-Type:application/json  
    -X POST 
    -d '{
@@ -116,7 +116,7 @@ Response contains result of the action.
   	"value": "my-value"
  }' 
    -v 
-   https://api.baasic.com/v1/apiKey/key-values/
+   https://api.baasic.com/v1/<api-key>/key-values/
   ```   
 
 * * *

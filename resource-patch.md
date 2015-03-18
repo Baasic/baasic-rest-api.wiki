@@ -16,10 +16,10 @@ Asynchronously updates previously created dynamic resource with partial content.
 - ***resource*** - Required (object). Partial dynamic resource object used to update specified dynamic resource. 
 
 
-- ***id*** - Required (string). Id value that uniquely identifies dynamic resource that needs to be partially updated. 
+- ***id*** - Required (string). Id which uniquely identifies dynamic resource that needs to be partially updated. 
 
 
-- ***schemaName*** - Required (string). Name of dynamic schema whose dynamic resource needs to be partially updated. 
+- ***schemaName*** - Required (string). Name of dynamic resource schema whose dynamic resource needs to be partially updated. 
 
 
 * * *
@@ -40,7 +40,7 @@ Asynchronously updates previously created dynamic resource with partial content.
 
 - ***404  Not Found*** 
 
- Specified dynamic schema or resource does not exist in the system. 
+ Specified dynamic resource schema or dynamic resource does not exist in the system. 
 
 - ***409  Conflict*** 
 

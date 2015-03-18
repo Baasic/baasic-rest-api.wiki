@@ -63,7 +63,7 @@ Asynchronously updates previously created article rating resource.
 - ***id*** - Required (UID). Id value which identifies article rating that needs to be updated. 
 
 
-- ***articleId*** - Required (string). A slug or id which uniquely identifies article whose rating resource needs to be updated. 
+- ***articleId*** - Required (string). Article slug or id which uniquely identifies article whose rating resource needs to be updated. 
 
 
 * * *
@@ -98,6 +98,25 @@ Asynchronously updates previously created article rating resource.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"forms <token>"
+   -H Content-Type:application/json  
+   -X PUT 
+   -d '{
+    "userId": "<user-id>",
+    "rating": "15"
+ }' 
+   -v 
+   https://api.baasic.com/v1/<api-key>/articles/<article-id>/ratings/<rating-id>/
+  ```   
 
 * * *
 ### *Available Object Definitions:*

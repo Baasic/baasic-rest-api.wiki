@@ -35,10 +35,10 @@ Asynchronously creates new ACL policy for the specified dynamic resource.
 
 ```
 
-- ***id*** - Required (string). Specifies dynamic resource for which new ACL policy needs to be established. 
+- ***id*** - Required (string). Id which uniquely identifies dynamic resource for which new ACL policy needs to be established. 
 
 
-- ***schemaName*** - Required (string). Name of dynamic schema which provides unique identification of the specified dynamic resource. 
+- ***schemaName*** - Required (string). Name of dynamic resource schema which provides unique identification of the specified dynamic resource. 
 
 
 * * *

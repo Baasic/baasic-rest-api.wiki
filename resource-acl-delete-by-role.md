@@ -13,7 +13,7 @@ Asynchronously deletes ACL policy assigned to the specified role and dynamic res
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***role*** - Required (string). A value that uniquely identifies role for which ACL policy needs to be removed. 
+- ***role*** - Required (string). Role&#39;s name which uniquely identifies role for which ACL policy needs to be removed. 
 
 
 - ***accessAction*** - Required (string). Action abbreviation which identifies ACL policy assigned to the specified role and dynamic resource. Supported values are:
@@ -24,10 +24,10 @@ Asynchronously deletes ACL policy assigned to the specified role and dynamic res
 
 
 
-- ***id*** - Required (string). Specifies dynamic resource whose security privileges need to be retrieved and updated. 
+- ***id*** - Required (string). Id which uniquely identifies dynamic resource whose security privileges need to be retrieved and updated. 
 
 
-- ***schemaName*** - Required (string). Name of dynamic schema which provides unique identification of the specified dynamic resource. 
+- ***schemaName*** - Required (string). Name of dynamic resource schema which provides unique identification of the specified dynamic resource. 
 
 
 * * *
@@ -52,7 +52,7 @@ Asynchronously deletes ACL policy assigned to the specified role and dynamic res
 
 - ***404  Not Found*** 
 
- Specified dynamic schema or resource does not exist in the system. 
+ Specified dynamic resource schema or dynamic resource does not exist in the system. 
 
 - ***500  Internal Server Error*** 
 

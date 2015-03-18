@@ -14,16 +14,17 @@ Asynchronously retrieves role resources that match the specified criteria.
 
 
 - ***sort*** - Optional (string). A string used to set the role property to sort the result collection by. For complete list of available
-             properties, see the JSON representation of role object under the Response Codes section. 
+            properties, see the JSON representation of role object under the Response Codes section. 
 
 
 - ***rpp*** - Optional (integer). A value used to limit the size of result set per page. 
 
 
-- ***page*** - Optional (integer). A value used to se the page size, i.e. to retrieve certain role subset from the storage. 
+- ***page*** - Optional (integer). A value used to set the page size, i.e. to retrieve certain role subset from the storage. 
 
 
-- ***searchQuery*** - Optional (string). A string value used to identify role resources in the system. Only role whose property matches the search keyword will be listed. 
+- ***searchQuery*** - Optional (string). A string value used to identify role resources in the system. Only role whose property matches the search
+            keyword will be listed. 
 
 
 * * *
@@ -117,7 +118,8 @@ Response contains result of the action.
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 
--  ***Search Details***
+-  *** Search Details***
   
-   -- See the JSON representation of role object under the Response Codes section for complete list of role properties. Note that some properties may not be searchable.
-   -- Search is case-insensitive. 
+  -- See the JSON representation of role object under the Response Codes section for complete list of role
+     properties. Note that some properties may not be searchable.
+  -- Search is case-insensitive. 

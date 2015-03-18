@@ -132,7 +132,7 @@ Response contains result of the action.
    -H Accept:application/json 
    -X GET 
    -v 
-   https://api.baasic.com/v1/apiKey/key-values/?searchQuery=my-key&page=1&rpp=10&sort=Key|asc&embed=Value
+   https://api.baasic.com/v1/<api-key>/key-values/?searchQuery=<search-phrase>&page=1&rpp=10&sort=Key|asc&embed=Value
   ```   
 
 * * *

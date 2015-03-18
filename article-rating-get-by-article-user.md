@@ -19,7 +19,7 @@ Asynchronously retrieves article rating resources by specified article identifie
 - ***username*** - Required (string). Author of the article rating resources to be retrieved. 
 
 
-- ***articleId*** - Required (string). A slug or id which uniquely identifies article whose rating resources need to be retrieved. 
+- ***articleId*** - Required (string). Article slug or id which uniquely identifies article whose rating resources need to be retrieved. 
 
 
 * * *
@@ -28,79 +28,48 @@ Asynchronously retrieves article rating resources by specified article identifie
 
 - ***200  OK*** 
 
- Article rating resource subset is successfully retrieved from the system. 
+ Article rating resource is successfully retrieved from the system. 
 Response contains result of the action. 
  ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on expected structure of objects contained in the response!*** 
 ```
  {
-  "required": [],
+  "required": [
+    "articleId",
+    "rating",
+    "userId"
+  ],
   "properties": {
-    "embed": {
-      "type": "string"
+    "article": {
+      "type": "Available Object Definitions / article"
     },
-    "item": {
-      "type": "array",
-      "items": {
-        "$ref": "#/definitions/articleRating"
-      }
+    "articleId": {
+      "type": "UID"
     },
-    "page": {
+    "ratedOn": {
+      "type": "ISO 8601 Format"
+    },
+    "rating": {
       "type": "integer"
     },
-    "recordsPerPage": {
-      "type": "integer"
+    "user": {
+      "type": "Available Object Definitions / author"
     },
-    "searchQuery": {
-      "type": "string"
+    "userId": {
+      "type": "UID"
     },
-    "sort": {
-      "type": "string"
+    "dateCreated": {
+      "type": "ISO 8601 Format"
     },
-    "totalRecords": {
-      "type": "integer"
-    }
-  },
-  "definitions": {
-    "articleRating": {
-      "required": [
-        "articleId",
-        "rating",
-        "userId"
-      ],
-      "properties": {
-        "article": {
-          "type": "Available Object Definitions / article"
-        },
-        "articleId": {
-          "type": "UID"
-        },
-        "ratedOn": {
-          "type": "ISO 8601 Format"
-        },
-        "rating": {
-          "type": "integer"
-        },
-        "user": {
-          "type": "Available Object Definitions / author"
-        },
-        "userId": {
-          "type": "UID"
-        },
-        "dateCreated": {
-          "type": "ISO 8601 Format"
-        },
-        "dateUpdated": {
-          "type": "ISO 8601 Format"
-        },
-        "id": {
-          "type": "UID"
-        },
-        "embed": [
-          "article",
-          "user"
-        ]
-      }
-    }
+    "dateUpdated": {
+      "type": "ISO 8601 Format"
+    },
+    "id": {
+      "type": "UID"
+    },
+    "embed": [
+      "article",
+      "user"
+    ]
   }
 } 
 
@@ -126,6 +95,20 @@ Response contains result of the action.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Accept:application/json 
+   -X GET 
+   -v 
+   https://api.baasic.com/v1/<api-key>/articles/<article-id>/users/<user-name>/ratings/?page=1&rpp=10&sort=dateUpdated|asc
+  ```   
 
 * * *
 ### *Available Object Definitions:*

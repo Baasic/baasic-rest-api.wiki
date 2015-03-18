@@ -17,17 +17,17 @@ Asynchronously retrieves value set resources that match the specified criteria.
 
 
 - ***sort*** - Optional (string). A string used to set the value set property to sort the result collection by. For complete list of available
-             properties, see the JSON representation of value set object under the Response Codes section. 
+            properties, see the JSON representation of value set object under the Response Codes section. 
 
 
 - ***rpp*** - Optional (integer). A value used to limit the size of result set per page. 
 
 
-- ***page*** - Optional (integer). A value used to se the page size, i.e. to retrieve certain value set subset from the storage. 
+- ***page*** - Optional (integer). A value used to set the page size, i.e. to retrieve certain value set subset from the storage. 
 
 
 - ***searchQuery*** - Optional (string). A string value used to identify value set resources in the system. Only value set whose property matches the
-             search keyword will be listed. 
+            search keyword will be listed. 
 
 
 * * *
@@ -141,7 +141,7 @@ Response contains result of the action.
    -H Accept:application/json 
    -X GET 
    -v 
-   https://api.baasic.com/v1/apiKey/value-sets/?searchQuery=my-set&page=1&rpp=10&sort=Name|asc&embed=Values
+   https://api.baasic.com/v1/<api-key>/value-sets/?searchQuery=<search-phrase>&page=1&rpp=10&sort=Name|asc&embed=Values
   ```   
 
 * * *
@@ -186,7 +186,8 @@ Response contains result of the action.
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 
--  ***Search Details***
+-  *** Search Details***
   
-   - See the JSON representation of value set object under the Response Codes section for complete list of value set properties. Note that some properties may not be searchable.
-   - Search is case-insensitive. 
+  - See the JSON representation of value set object under the Response Codes section for complete list of
+    value set properties. Note that some properties may not be searchable.
+  - Search is case-insensitive. 

@@ -2,7 +2,7 @@
 ## DELETE : {apiKey}/schemas/{schemaName} 
 
 ### *Description:* 
-Asynchronously deletes previously created dynamic schema resource from the system. 
+Asynchronously deletes previously created dynamic resource schema from the system. 
 
 
 
@@ -13,7 +13,7 @@ Asynchronously deletes previously created dynamic schema resource from the syste
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***schemaName*** - Required (string). Name which uniquely identifies dynamic schema resource that needs to be deleted. 
+- ***schemaName*** - Required (string). Name which uniquely identifies dynamic resource schema that needs to be deleted. 
 
 
 * * *
@@ -22,7 +22,7 @@ Asynchronously deletes previously created dynamic schema resource from the syste
 
 - ***204  No Content*** 
 
- Dynamic schema resource is successfully deleted from the system. 
+ Dynamic resource schema is successfully deleted from the system. 
 
 - ***400  Bad Request*** 
 
@@ -38,7 +38,7 @@ Asynchronously deletes previously created dynamic schema resource from the syste
 
 - ***404  Not Found*** 
 
- Specified dynamic schema resource does not exist in the system. 
+ Specified dynamic resource schema does not exist in the system. 
 
 - ***500  Internal Server Error*** 
 

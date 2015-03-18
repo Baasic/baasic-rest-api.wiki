@@ -13,7 +13,7 @@ Asynchronously unsubscribes the current user from a particular segment&#39;s res
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***id*** - Required (string). A value that uniquely identifies resource from which the current user needs to be unsubscribed. 
+- ***id*** - Required (string). Id which uniquely identifies resource from which the current user needs to be unsubscribed. 
 
 
 - ***segment*** - Required (string). Segment is convention based name for parts of the system, modules, cross-cutting modules, etc. This value

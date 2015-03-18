@@ -24,7 +24,7 @@ Asynchronously deletes ACL policy assigned to the specified role and article res
 
 
 
-- ***articleId*** - Required (UID). A value that uniquely identifies article resource whose security privileges need to be retrieved and updated. 
+- ***articleId*** - Required (UID). Article id which uniquely identifies article resource whose security privileges need to be retrieved and updated. 
 
 
 * * *
@@ -55,6 +55,21 @@ Asynchronously deletes ACL policy assigned to the specified role and article res
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"forms <token>"
+   -H Accept:application/json 
+   -X DELETE 
+   -v 
+   https://api.baasic.com/v1/<api-key>/articles/<article-id>/permissions/actions/<access-action>/roles/<role>
+  ```   
 
 * * *
 ### *Notes:* 

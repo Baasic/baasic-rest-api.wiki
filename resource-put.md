@@ -16,10 +16,10 @@ Asynchronously updates previously created dynamic resource.
 - ***resource*** - Required (object). A dynamic resource object used to update specified dynamic resource. 
 
 
-- ***id*** - Required (string). Id value which uniquely identifies dynamic resource that needs to be updated. 
+- ***id*** - Required (string). Id which uniquely identifies dynamic resource that needs to be updated. 
 
 
-- ***schemaName*** - Required (string). Name of dynamic schema whose dynamic resource needs to be updated. 
+- ***schemaName*** - Required (string). Name of dynamic resource schema whose dynamic resource needs to be updated. 
 
 
 * * *
@@ -44,7 +44,7 @@ Asynchronously updates previously created dynamic resource.
 
 - ***404  Not Found*** 
 
- Specified dynamic schema or resource does not exist in the system. 
+ Specified dynamic resource schema or dynamic resource does not exist in the system. 
 
 - ***409  Conflict*** 
 

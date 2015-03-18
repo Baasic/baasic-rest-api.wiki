@@ -92,7 +92,7 @@ Asynchronously updates previously created value set item resource.
   
  ```
   curl 
-   -H Authorization:"forms token"
+   -H Authorization:"forms <token>"
    -H Content-Type:application/json  
    -X PUT 
    -d '{
@@ -100,7 +100,7 @@ Asynchronously updates previously created value set item resource.
   	"value": "my-new-value-3"
  }' 
    -v 
-   https://api.baasic.com/v1/apiKey/value-sets/my-set/items/my-value-3/
+   https://api.baasic.com/v1/<api-key>/value-sets/<set-id>/items/<value>/
   ```   
 
 * * *

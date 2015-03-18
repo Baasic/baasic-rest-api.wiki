@@ -2,7 +2,7 @@
 ## POST : {apiKey}/schemas 
 
 ### *Description:* 
-Asynchronously inserts new dynamic schema resource into the system. 
+Asynchronously inserts new dynamic resource schema into the system. 
 
 
 
@@ -64,7 +64,7 @@ Asynchronously inserts new dynamic schema resource into the system.
 
 - ***200  OK*** 
 
- New dynamic schema resource has been successfully saved into the system. 
+ New dynamic resource schema has been successfully saved into the system. 
 Response contains result of the action. 
  ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on expected structure of objects contained in the response!*** 
 ```

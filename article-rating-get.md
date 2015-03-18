@@ -96,6 +96,20 @@ Response contains result of the action.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Accept:application/json 
+   -X GET 
+   -v 
+   https://api.baasic.com/v1/<api-key>/article-ratings/<article-id>/
+  ```   
 
 * * *
 ### *Available Object Definitions:*

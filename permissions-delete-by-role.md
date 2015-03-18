@@ -13,7 +13,7 @@ Asynchronously deletes an access policy assigned to the specified role and secti
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***role*** - Required (string). A value that uniquely identifies role for which access policy needs to be removed. 
+- ***role*** - Required (string). Role&#39;s name which uniquely identifies role for which access policy needs to be removed. 
 
 
 - ***actionAbrv*** - Required (string). An action abbreviation which identifies access policy assigned to the specified role and section. Supported values are:

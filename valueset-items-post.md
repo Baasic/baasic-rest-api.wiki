@@ -119,7 +119,7 @@ Response contains result of the action.
   
  ```
   curl 
-   -H Authorization:"forms token"
+   -H Authorization:"forms <token>"
    -H Content-Type:application/json  
    -X POST 
    -d '{
@@ -127,7 +127,7 @@ Response contains result of the action.
   	"value": "my-value-3"
  }' 
    -v 
-   https://api.baasic.com/v1/apiKey/value-sets/my-set/items/
+   https://api.baasic.com/v1/<api-key>/value-sets/<set-id>/items/
   ```   
 
 * * *

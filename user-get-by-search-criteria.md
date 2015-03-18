@@ -17,13 +17,13 @@ Asynchronously retrieves user resources that match the specified criteria.
 
 
 - ***sort*** - Optional (string). A string used to set the user property to sort the result collection by. For complete list of available
-             properties, see the JSON representation of user object under the Response Codes section. 
+            properties, see the JSON representation of user object under the Response Codes section. 
 
 
 - ***rpp*** - Optional (integer). A value used to limit the size of result set per page. 
 
 
-- ***page*** - Optional (integer). A value used to se the page size, i.e. to retrieve certain user subset from the storage. 
+- ***page*** - Optional (integer). A value used to set the page size, i.e. to retrieve certain user subset from the storage. 
 
 
 - ***searchQuery*** - Optional (string). A string referencing user properties using the phrase or query search. 
@@ -174,13 +174,13 @@ Response contains result of the action.
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 
--  ***Search Details***
+-  *** Search Details***
   
-   -- See the JSON representation of user object under the Response Codes section for
-      complete list of user properties. Note that some properties may not be searchable.
-   -- Allowed Search Types:
-   1. Query string can be specified using the BQL (Baasic Query Language) which searches through available
-      user resources by using the basic SQL syntax. For more information on available SQL operators and
-      examples see: [https://msdn.microsoft.com/en-us/library/ms174986.aspx](https://msdn.microsoft.com/en-us/library/ms174986.aspx). This type of search is case-sensitive.
-   2. In contrast to the query string, phrase string should contain expected user resource property. Only
-      user resource whose property matches the search keyword will be listed. This type of search is case-insensitive. 
+  -- See the JSON representation of user object under the Response Codes section for complete list of user
+     properties. Note that some properties may not be searchable.
+  -- Allowed Search Types:
+  1. Query string can be specified using the BQL (Baasic Query Language) which searches through available user
+     resources by using the basic SQL syntax. For more information on available SQL operators and examples
+     see: [https://msdn.microsoft.com/en-us/library/ms174986.aspx](https://msdn.microsoft.com/en-us/library/ms174986.aspx). This type of search is case-sensitive.
+  2. In contrast to the query string, phrase string should contain expected user resource property. Only user
+     resource whose property matches the search keyword will be listed. This type of search is case-insensitive. 

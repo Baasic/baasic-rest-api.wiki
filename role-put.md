@@ -42,7 +42,7 @@ Asynchronously updates previously created role resource.
 
 ```
 
-- ***id*** - Required (UID). A value that uniquely identifies role resource that needs to be updated. 
+- ***id*** - Required (UID). Id which uniquely identifies role resource that needs to be updated. 
 
 
 * * *

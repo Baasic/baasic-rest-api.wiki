@@ -13,10 +13,10 @@ Asynchronously deletes previously created dynamic resource from the system.
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***id*** - Required (string). A value that uniquely identifies dynamic resource that needs to be deleted. 
+- ***id*** - Required (string). Id which uniquely identifies dynamic resource that needs to be deleted. 
 
 
-- ***schemaName*** - Required (string). Name of dynamic schema whose dynamic resource needs to be deleted. 
+- ***schemaName*** - Required (string). Name of dynamic resource schema whose dynamic resource needs to be deleted. 
 
 
 * * *
@@ -41,7 +41,7 @@ Asynchronously deletes previously created dynamic resource from the system.
 
 - ***404  Not Found*** 
 
- Specified dynamic schema or resource does not exist in the system. 
+ Specified dynamic resource schema or dynamic resource does not exist in the system. 
 
 - ***500  Internal Server Error*** 
 

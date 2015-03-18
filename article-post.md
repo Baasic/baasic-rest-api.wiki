@@ -183,6 +183,37 @@ Response contains result of the action.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"forms <token>"
+   -H Content-Type:application/json  
+   -X POST 
+   -d '{
+  	"publishDate": "2015-01-20T10:14:41.567Z",
+  	"title": "my-article",
+  	"slug": "my-article",
+  	"status": 1,
+  	"allowComments": "true",
+      "content": "my article content",
+  	"tags": [{
+  		"tag": "my-tag-1",
+  		"slug": "my-tag-1"
+  	},
+  	{
+  		"tag": "my-tag-2",
+  		"slug": "my-tag-2"
+  	}]
+ }' 
+   -v 
+   https://api.baasic.com/v1/<api-key>/articles/
+  ```   
 
 * * *
 ### *Available Object Definitions:*

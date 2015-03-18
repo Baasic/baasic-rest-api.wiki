@@ -23,13 +23,14 @@ Asynchronously retrieves article tag resources by specified search criteria.
 - ***rpp*** - Optional (integer). A value used to limit the size of result set per page. 
 
 
-- ***page*** - Optional (integer). A value used to se the page size, i.e. to retrieve certain article tag subset from the storage. 
+- ***page*** - Optional (integer). A value used to set the page size, i.e. to retrieve certain article tag subset from the storage. 
 
 
-- ***searchQuery*** - Optional (string). A string value used to identify article tag resources in the system. Only article tag resource whose property matches the search keyword will be listed. 
+- ***searchQuery*** - Optional (string). A string value used to identify article tag resources in the system. Only article tag resource whose
+             property matches the search keyword will be listed. 
 
 
-- ***articleId*** - Required (string). A slug or id which uniquely identifies article whose tag resources need to be retrieved. 
+- ***articleId*** - Required (string).  
 
 
 * * *
@@ -122,6 +123,20 @@ Response contains result of the action.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Accept:application/json 
+   -X GET 
+   -v 
+   https://api.baasic.com/v1/<api-key>/articles/<article-id>/tags/?searchQuery=my-tag&page=1&rpp=10&sort=dateUpdated|asc&embed=tag
+  ```   
 
 * * *
 ### *Available Object Definitions:*
@@ -163,7 +178,8 @@ Response contains result of the action.
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 
--  ***Search Details***
+-  *** Search Details***
   
-   -- See the JSON representation of article tag object under the Response Codes section for complete list of article tag properties. Note that some properties may not be searchable.
+   -- See the JSON representation of article tag object under the Response Codes section for complete list of
+      article tag properties. Note that some properties may not be searchable.
    -- Search is case-insensitive. 

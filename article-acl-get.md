@@ -13,7 +13,7 @@ Asynchronously retrieves collection of object-level ACL policies established for
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***articleId*** - Required (UID). Id which uniquely identifies article resource whose ACL permissions need to be retrieved. 
+- ***articleId*** - Required (UID). Article id which uniquely identifies article resource whose ACL permissions need to be retrieved. 
 
 
 * * *
@@ -77,6 +77,20 @@ Response contains result of the action.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Accept:application/json 
+   -X GET
+   -v 
+   https://api.baasic.com/v1/<api-key>/articles/<article-id>/permissions/
+  ```   
 
 * * *
 ### *Available Object Definitions:*

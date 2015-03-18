@@ -13,7 +13,7 @@ Asynchronously subscribes the current user to a particular segment&#39;s resourc
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***id*** - Required (string). A value that uniquely identifies resource to which the current user needs to be subscribed. 
+- ***id*** - Required (string). Id which uniquely identifies resource to which the current user needs to be subscribed. 
 
 
 - ***segment*** - Required (string). Segment is convention based name for parts of the system, modules, cross-cutting modules, etc. This value

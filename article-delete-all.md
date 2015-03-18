@@ -41,6 +41,21 @@ Asynchronously deletes all previously created article resources from the system.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"forms <token>"
+   -H Accept:application/json 
+   -X DELETE 
+   -v 
+   https://api.baasic.com/v1/<api-key>/articles/purge/
+  ```   
 
 * * *
 ### *Notes:* 

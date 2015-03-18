@@ -13,10 +13,10 @@ Asynchronously retrieves collection of object-level ACL policies established for
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***id*** - Required (string). Specifies dynamic resource whose ACL permissions need to be retrieved. 
+- ***id*** - Required (string). Id which uniquely identifies dynamic resource whose ACL permissions need to be retrieved. 
 
 
-- ***schemaName*** - Required (string). Name of dynamic schema which provides unique identification of the specified dynamic resource. 
+- ***schemaName*** - Required (string). Name of dynamic resource schema which provides unique identification of the specified dynamic resource. 
 
 
 * * *
@@ -74,7 +74,7 @@ Response contains result of the action.
 
 - ***404  Not Found*** 
 
- Specified dynamic schema or resource does not exist in the system. 
+ Specified dynamic resource schema or dynamic resource does not exist in the system. 
 
 - ***500  Internal Server Error*** 
 

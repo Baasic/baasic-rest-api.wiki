@@ -16,7 +16,7 @@ Asynchronously deletes an article tag resource that has been established for the
 - ***id*** - Required (string). A slug or id which uniquely identifies article tag resource that needs to be deleted. 
 
 
-- ***articleId*** - Required (string). A slug or id which uniquely identifies article whose tag resource needs to be deleted. 
+- ***articleId*** - Required (string). Article slug or id which uniquely identifies article whose tag resource needs to be deleted. 
 
 
 * * *
@@ -47,6 +47,21 @@ Asynchronously deletes an article tag resource that has been established for the
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"forms <token>"
+   -H Accept:application/json 
+   -X DELETE 
+   -v 
+   https://api.baasic.com/v1/<api-key>/articles/<article-id>/tags/<tag-id>/
+  ```   
 
 * * *
 ### *Notes:* 

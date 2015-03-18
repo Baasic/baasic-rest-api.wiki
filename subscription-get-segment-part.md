@@ -13,7 +13,7 @@ Asynchronously checks if the current user is subscribed to a particular segment&
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***id*** - Required (string). A value that uniquely identifies resource whose subscription status needs to be verified. 
+- ***id*** - Required (string). Id which uniquely identifies resource whose subscription status needs to be verified. 
 
 
 - ***segment*** - Required (string). Segment is convention based name for parts of the system, modules, cross-cutting modules, etc. This value

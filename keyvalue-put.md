@@ -87,7 +87,7 @@ Asynchronously updates previously created key value resource.
   
  ```
   curl 
-   -H Authorization:"forms token"
+   -H Authorization:"forms <token>"
    -H Content-Type:application/json  
    -X PUT 
    -d '{
@@ -95,7 +95,7 @@ Asynchronously updates previously created key value resource.
   	"value": "my-value"
  }' 
    -v 
-   https://api.baasic.com/v1/apiKey/key-values/my-key/
+   https://api.baasic.com/v1/<api-key>/key-values/<key>/
   ```   
 
 * * *

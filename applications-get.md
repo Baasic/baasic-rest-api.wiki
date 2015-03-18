@@ -99,11 +99,11 @@ Response contains result of the action.
   
  ```
   curl 
-   -H Authorization:"forms token"
+   -H Authorization:"forms <token>"
    -H Accept:application/json 
    -X GET 
    -v 
-   https://api.baasic.com/v1/apiKey/applications/
+   https://api.baasic.com/v1/<api-key>/applications/
   ```   
 
 * * *

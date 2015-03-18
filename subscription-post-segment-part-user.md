@@ -16,7 +16,7 @@ Asynchronously subscribes the specified user to a particular segment&#39;s resou
 - ***user*** - Required (string). Username or e-mail of the user that needs to be subscribed to a segment&#39;s resource. 
 
 
-- ***id*** - Required (string). A value that uniquely identifies resource that specified user needs to be subscribed to. 
+- ***id*** - Required (string). Id which uniquely identifies resource that specified user needs to be subscribed to. 
 
 
 - ***segment*** - Required (string). Segment is convention based name for parts of the system, modules, cross-cutting modules, etc. This value

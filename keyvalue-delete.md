@@ -53,11 +53,11 @@ Asynchronously deletes previously created key value resource from the system.
   
  ```
   curl 
-   -H Authorization:"forms token"
+   -H Authorization:"forms <token>"
    -H Accept:application/json 
    -X DELETE 
    -v 
-   https://api.baasic.com/v1/apiKey/key-values/my-key/
+   https://api.baasic.com/v1/<api-key>/key-values/<key>/
   ```   
 
 * * *

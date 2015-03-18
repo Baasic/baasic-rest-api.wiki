@@ -13,7 +13,7 @@ Asynchronously archives previously created article resource.
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***id*** - Required (string). A slug or id which uniquely identifies article resource that needs to be archived. 
+- ***id*** - Required (string). Article slug or id which uniquely identifies article resource that needs to be archived. 
 
 
 * * *
@@ -48,6 +48,22 @@ Asynchronously archives previously created article resource.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"forms <token>"
+   -H Content-Type:application/json  
+   -H Content-Length:0
+   -X PUT  
+   -v 
+   https://api.baasic.com/v1/<api-key>/articles/<article-id>/archive/
+  ```   
 
 * * *
 ### *Notes:* 

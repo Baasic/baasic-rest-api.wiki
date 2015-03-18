@@ -94,7 +94,7 @@ Response contains result of the action.
     -H Accept:application/json 
     -X GET 
     -v 
-    https://api.baasic.com/v1/apiKey/lookups/?embed=accessAction,role,accessSection
+    https://api.baasic.com/v1/<api-key>/lookups/?embed=accessAction,role,accessSection
   ```   
 
 * * *

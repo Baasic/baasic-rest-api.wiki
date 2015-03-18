@@ -19,7 +19,7 @@ Asynchronously retrieves previously created article tag resource from the system
 - ***id*** - Required (string). A slug or id which uniquely identifies article tag resource that needs to be retrieved. 
 
 
-- ***articleId*** - Required (string). A slug or id which uniquely identifies article whose tag resource needs to be retrieved. 
+- ***articleId*** - Required (string). Article slug or id which uniquely identifies article whose tag resource needs to be retrieved. 
 
 
 * * *
@@ -81,6 +81,20 @@ Response contains result of the action.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Accept:application/json 
+   -X GET 
+   -v 
+   https://api.baasic.com/v1/<api-key>/articles/<article-id>/tags/<tag-id>/?embed=tag
+  ```   
 
 * * *
 ### *Available Object Definitions:*

@@ -10,10 +10,11 @@ Asynchronously deletes ACL policy assigned to the specified user and article res
 ### *Parameters:*
 
 
+
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***user*** - Required (string). A value that uniquely identifies user for which ACL policy needs to be removed. 
+- ***userName*** - Required (string). A value that uniquely identifies user for which ACL policy needs to be removed. 
 
 
 - ***accessAction*** - Required (string). Action abbreviation which identifies ACL policy assigned to the specified user and article resource. Supported values are:
@@ -24,7 +25,7 @@ Asynchronously deletes ACL policy assigned to the specified user and article res
 
 
 
-- ***articleId*** - Required (UID). Id which uniquely identifies article resource whose security privileges need to be retrieved and updated. 
+- ***articleId*** - Required (UID). Article id which uniquely identifies article resource whose security privileges need to be retrieved and updated. 
 
 
 * * *
@@ -55,6 +56,21 @@ Asynchronously deletes ACL policy assigned to the specified user and article res
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"forms <token>"
+   -H Accept:application/json 
+   -X DELETE 
+   -v 
+   https://api.baasic.com/v1/<api-key>/articles/<article-id>/permissions/actions/<access-action>/users/<user-name>
+  ```   
 
 * * *
 ### *Notes:* 

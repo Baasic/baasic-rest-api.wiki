@@ -13,7 +13,7 @@ Asynchronously deletes previously created article tag resource.
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***id*** - Required (string). A slug or id which uniquely identifies article tag resource that needs to be deleted. 
+- ***id*** - Required (string). Article tag id or slug that uniquely identifies article tag resource that needs to be deleted. 
 
 
 * * *
@@ -44,6 +44,21 @@ Asynchronously deletes previously created article tag resource.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"forms <token>"
+   -H Accept:application/json 
+   -X DELETE 
+   -v 
+   https://api.baasic.com/v1/<api-key>/article-tags/<tag-id>/
+  ```   
 
 * * *
 ### *Notes:* 

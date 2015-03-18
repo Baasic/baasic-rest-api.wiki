@@ -13,7 +13,7 @@ Asynchronously retrieves previously created role resource from the system.
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***id*** - Required (UID). A value that uniquely identifies role resource that needs to be retrieved. 
+- ***id*** - Required (UID). Id which uniquely identifies role resource that needs to be retrieved. 
 
 
 * * *

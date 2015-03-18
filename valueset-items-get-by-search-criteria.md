@@ -1,8 +1,6 @@
 
 ## GET : {apiKey}/value-sets/{setId}/items 
 
-### *Description:* 
-Asynchronously retrieves previously created value set item resources that match the specified criteria. 
 
 
 
@@ -13,23 +11,22 @@ Asynchronously retrieves previously created value set item resources that match 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***embed*** - Optional (string). Comma separated list of resources to be contained within the current representation. 
+- ***embed*** - Optional (string).  
 
 
-- ***sort*** - Optional (string). A string used to set the value set item property to sort the result collection by. For complete list of
-             available properties, see the JSON representation of value set item object under the Response Codes section. 
+- ***sort*** - Optional (string).  
 
 
-- ***rpp*** - Optional (integer). A value used to limit the size of result set per page. 
+- ***rpp*** - Optional (integer).  
 
 
-- ***page*** - Optional (integer). A value used to se the page size, i.e. to retrieve certain value set item subset from the storage. 
+- ***page*** - Optional (integer).  
 
 
-- ***searchQuery*** - Optional (string). A string value used to identify value set items in the system. Only value set item whose property matches the search keyword will be listed. 
+- ***searchQuery*** - Optional (string).  
 
 
-- ***setId*** - Required (string). Value Set&#39;s name or id which uniquely identifies value set whose items need to be retrieved. 
+- ***setId*** - Required (string).  
 
 
 * * *
@@ -133,14 +130,10 @@ Response contains result of the action.
    -H Accept:application/json 
    -X GET 
    -v 
-   https://api.baasic.com/v1/apiKey/value-sets/my-set/items/?searchQuery=my-value-1&page=1&rpp=10&sort=Value|asc
+   https://api.baasic.com/v1/<api-key>/value-sets/<set-id>/items/?searchQuery=<search-phrase>&page=1&rpp=10&sort=Value|asc
   ```   
 
 * * *
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 
--  ***Search Details***
-  
-   -- See the JSON representation of value set item object under the Response Codes section for complete list of value set item properties. Note that some properties may not be searchable.
-   -- Search is case-insensitive. 

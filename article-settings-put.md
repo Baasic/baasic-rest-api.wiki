@@ -103,7 +103,7 @@ Asynchronously updates previously established article settings.
 
 ```
 
-- ***id*** - Required (string). A slug or id which uniquely identifies article settings that need to be updated. 
+- ***id*** - Required (string). Article slug or id which uniquely identifies article settings that need to be updated. 
 
 
 * * *
@@ -142,6 +142,46 @@ Asynchronously updates previously established article settings.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"forms <token>"
+   -H Content-Type:application/json  
+   -X PUT 
+   -d '{
+  	"allowArchive": true,
+  	"allowComments": true,
+  	"allowRating": true,
+  	"allowSubscription": true,
+  	"allowTags": true,
+  	"allowUploads": true,
+  	"autoSaveDraft": true,
+  	"autoSaveDraftPeriod": 60,
+  	"commentAllowSubscription": true,
+  	"commentEnableSPAMDetection": false,
+  	"commentNotifyPostAuthor": true,
+  	"commentNotifyPostAuthorCC": "",
+  	"commentNotifyRequireModeration": true,
+  	"commentRequireModeration": false,
+  	"defaultContentFormat": "Markdown",
+  	"logSubscriptionNotifications": false,
+  	"notifyAuthorOnNewSubscriptions": false,
+  	"notifyAuthorOnNewSubscriptionsCC": "",
+  	"uploadAllowedExtensions": ".bmp,.gif,.jpg,.jpeg,.tif,.tiff,.png,.rtf,.doc,.docx,.pdf,.txt,.xml,.xls,.xlsx,.ppt,.avi,.flv,.swf,.wmv,.mpeg,.mpg,.mp4,.mp3,.mov,.m4a,.3gp,.rm,.ogv,.webm,.mpe,.zip",
+  	"uploadLogNotifications": false,
+  	"uploadNotifyRequireModeration": false,
+  	"uploadNotifyRequireModerationCC": "",
+  	"uploadRequireModeration": false
+ }' 
+   -v 
+   https://api.baasic.com/v1/<api-key>/article-settings/<api-key>/
+  ```   
 
 * * *
 ### *Notes:* 

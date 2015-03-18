@@ -16,10 +16,10 @@ Asynchronously retrieves previously created dynamic resource from the system.
 - ***embed*** - Optional (string). Comma separated list of resources to be contained within the current representation. 
 
 
-- ***id*** - Required (string). A value that uniquely identifies dynamic resource that needs to be retrieved. 
+- ***id*** - Required (string). Id which uniquely identifies dynamic resource that needs to be retrieved. 
 
 
-- ***schemaName*** - Required (string). Name of dynamic schema whose dynamic resource needs to be retrieved. 
+- ***schemaName*** - Required (string). Name of dynamic resource schema whose dynamic resource needs to be retrieved. 
 
 
 * * *
@@ -57,7 +57,7 @@ Response contains result of the action.
 
 - ***404  Not Found*** 
 
- Specified dynamic schema or resource does not exist in the system. 
+ Specified dynamic resource schema or dynamic resource does not exist in the system. 
 
 - ***500  Internal Server Error*** 
 

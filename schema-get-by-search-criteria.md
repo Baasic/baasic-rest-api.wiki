@@ -2,7 +2,7 @@
 ## GET : {apiKey}/schemas 
 
 ### *Description:* 
-Asynchronously retrieves dynamic schema resources that match the specified criteria. 
+Asynchronously retrieves dynamic resource schema that match the specified criteria. 
 
 
 
@@ -17,13 +17,13 @@ Asynchronously retrieves dynamic schema resources that match the specified crite
 
 
 - ***sort*** - Optional (string). A string used to set the dynamic schema property to sort the result collection by. For complete list of
-             available properties, see the JSON representation of dynamic schema object under the Response Codes section. 
+            available properties, see the JSON representation of dynamic schema object under the Response Codes section. 
 
 
 - ***rpp*** - Optional (integer). A value used to limit the size of result set per page. 
 
 
-- ***page*** - Optional (integer). A value used to se the page size, i.e. to retrieve certain dynamic schema subset from the storage. 
+- ***page*** - Optional (integer). A value used to set the page size, i.e. to retrieve certain dynamic schema subset from the storage. 
 
 
 - ***searchQuery*** - Optional (string). A string referencing dynamic schema properties using the phrase or query search. 
@@ -35,7 +35,7 @@ Asynchronously retrieves dynamic schema resources that match the specified crite
 
 - ***200  OK*** 
 
- Dynamic schema resource subset is successfully retrieved from the system. 
+ Dynamic resource schema subset is successfully retrieved from the system. 
 Response contains result of the action. 
  ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on expected structure of objects contained in the response!*** 
 ```
@@ -129,7 +129,7 @@ Response contains result of the action.
 
 - ***404  Not Found*** 
 
- Specified dynamic schema resource subset does not exist in the system. 
+ Specified dynamic resource schema subset does not exist in the system. 
 
 - ***500  Internal Server Error*** 
 
@@ -172,13 +172,13 @@ Response contains result of the action.
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 
--  ***Search Details***
+-  *** Search Details***
   
-   -- See the JSON representation of dynamic schema object under the Response Codes section for
-      complete list of dynamic schema properties. Note that some properties may not be searchable.
-   -- Allowed Search Types:
-   1. Query string can be specified using the BQL (Baasic Query Language) which searches through available
-      dynamic schemas by using the basic SQL syntax. For more information on available SQL operators and
-      examples see: [https://msdn.microsoft.com/en-us/library/ms174986.aspx](https://msdn.microsoft.com/en-us/library/ms174986.aspx). This type of search is case-sensitive.
-   2. In contrast to the query string, phrase string should contain expected dynamic schema property. Only
-      dynamic schema whose property matches the search keyword will be listed. This type of search is case-insensitive. 
+  -- See the JSON representation of dynamic schema object under the Response Codes section for complete list
+     of dynamic schema properties. Note that some properties may not be searchable.
+  -- Allowed Search Types:
+  1. Query string can be specified using the BQL (Baasic Query Language) which searches through available
+     dynamic schemas by using the basic SQL syntax. For more information on available SQL operators and
+     examples see: [https://msdn.microsoft.com/en-us/library/ms174986.aspx](https://msdn.microsoft.com/en-us/library/ms174986.aspx). This type of search is case-sensitive.
+  2. In contrast to the query string, phrase string should contain expected dynamic schema property. Only
+     dynamic schema whose property matches the search keyword will be listed. This type of search is case-insensitive. 

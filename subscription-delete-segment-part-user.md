@@ -16,7 +16,7 @@ Asynchronously unsubscribes the specified user from a particular segment&#39;s r
 - ***user*** - Required (string). Username or e-mail of the user that needs to be unsubscribed from a segment&#39;s resource. 
 
 
-- ***id*** - Required (string). A value that uniquely identifies resource from which the specified user needs to be unsubscribed. 
+- ***id*** - Required (string). Id which uniquely identifies resource from which the specified user needs to be unsubscribed. 
 
 
 - ***segment*** - Required (string). Segment is convention based name for parts of the system, modules, cross-cutting modules, etc. This value

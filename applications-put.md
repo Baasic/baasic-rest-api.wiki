@@ -101,20 +101,20 @@ Asynchronously updates previously created application resource.
   
  ```
   curl 
-   -H Authorization:"forms token"
+   -H Authorization:"forms <token>"
    -H Content-Type:application/json  
    -X PUT 
    -d '{
   	"allowAnyOrigin": true,
   	"allowUserRegistration": true,
   	"applicationTitle": "My application",
-  	"identifier": "apiKey",
+  	"identifier": "<api-key>",
   	"isActive": true,
   	"mailFromAddress": "myApp@domain.com",
   	"origins": []
  }' 
    -v 
-   https://api.baasic.com/v1/apiKey/applications/
+   https://api.baasic.com/v1/<api-key>/applications/
   ```   
 
 * * *

@@ -53,11 +53,11 @@ Asynchronously deletes previously created value set resource from the system.
   
  ```
   curl 
-   -H Authorization:"forms token"
+   -H Authorization:"forms <token>"
    -H Accept:application/json 
    -X DELETE 
    -v 
-   https://api.baasic.com/v1/apiKey/value-sets/my-set/
+   https://api.baasic.com/v1/<api-key>/value-sets/<set-id>/
   ```   
 
 * * *

@@ -54,12 +54,12 @@ Asynchronously deactivates previously created application resource.
   
  ```
   curl 
-   -H Authorization:"forms token"
+   -H Authorization:"forms <token>"
    -H Content-Type:application/json 
    -H Content-Length:0
    -X PUT 
    -v 
-   https://api.baasic.com/v1/apiKey/applications/deactivate
+   https://api.baasic.com/v1/<api-key>/applications/deactivate/
   ```   
 
 * * *

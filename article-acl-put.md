@@ -2,7 +2,7 @@
 ## PUT : {apiKey}/articles/{articleId}/permissions 
 
 ### *Description:* 
-Asynchronously creates new ACL policy for the specified article resource. 
+Asynchronously updates or creates new ACL policy for the specified article resource. 
 
 
 
@@ -35,7 +35,7 @@ Asynchronously creates new ACL policy for the specified article resource.
 
 ```
 
-- ***articleId*** - Required (UID). Id which uniquely identifies article resource for which new ACL policy needs to be established. 
+- ***articleId*** - Required (UID). Article id which uniquely identifies article resource for which new ACL policy needs to be established. 
 
 
 * * *
@@ -103,6 +103,27 @@ Response contains result of the action.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"forms <token>"
+   -H Accept:application/json 
+   -X PUT
+   -d '[
+    {
+      actionId: '<action-id>',
+      roleId: '<role-id>'
+    }
+  ]' 
+  -v 
+   https://api.baasic.com/v1/<api-key>/articles/<article-id>/permissions/
+  ```   
 
 * * *
 ### *Available Object Definitions:*

@@ -50,11 +50,11 @@ Asynchronously deletes previously created application resource from the system.
   
  ```
   curl 
-   -H Authorization:"forms token"
+   -H Authorization:"forms <token>"
    -H Accept:application/json 
    -X DELETE 
    -v 
-   https://api.baasic.com/v1/apiKey/applications/
+   https://api.baasic.com/v1/<api-key>/applications/
   ```   
 
 * * *

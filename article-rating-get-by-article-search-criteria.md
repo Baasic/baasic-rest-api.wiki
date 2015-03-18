@@ -23,10 +23,10 @@ Asynchronously retrieves article rating resources by specified search criteria.
 - ***rpp*** - Optional (integer). A value used to limit the size of result set per page. 
 
 
-- ***page*** - Optional (integer). A value used to se the page size, i.e. to retrieve certain article rating subset from the storage. 
+- ***page*** - Optional (integer). A value used to set the page size, i.e. to retrieve certain article rating subset from the storage. 
 
 
-- ***articleId*** - Required (string). A slug or id which uniquely identifies article whose rating resources need to be retrieved. 
+- ***articleId*** - Required (string). Article slug or id which uniquely identifies article whose rating resources need to be retrieved. 
 
 
 * * *
@@ -133,6 +133,20 @@ Response contains result of the action.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Accept:application/json 
+   -X GET 
+   -v 
+   https://api.baasic.com/v1/<api-key>/articles/<article-id>/ratings/?page=1&rpp=10&sort=dateUpdated|asc
+  ```   
 
 * * *
 ### *Available Object Definitions:*

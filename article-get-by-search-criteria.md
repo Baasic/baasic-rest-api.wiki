@@ -23,7 +23,7 @@ Asynchronously retrieves article resources that match the specified criteria.
 - ***rpp*** - Optional (integer). A value used to limit the size of result set per page. 
 
 
-- ***page*** - Optional (integer). A value used to se the page size, i.e. to retrieve certain article subset from the storage. 
+- ***page*** - Optional (integer). A value used to set the page size, i.e. to retrieve certain article subset from the storage. 
 
 
 - ***tags*** - Optional (string). A value used to restrict the search to article resources with these tags. Multiple tags should be comma separated. 
@@ -177,6 +177,20 @@ Response contains result of the action.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Accept:application/json 
+   -X GET 
+   -v 
+   https://api.baasic.com/v1/<api-key>/articles/?searchQuery=<search-phrase>&statuses=draft,archive,published&page=1&rpp=10&sort=dateUpdated|desc&embed=Author,Tags,Comments,Ratings
+  ```   
 
 * * *
 ### *Available Object Definitions:*
@@ -328,10 +342,10 @@ Response contains result of the action.
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 
--  ***Search Details***
+-  *** Search Details***
   
-   -- See the JSON representation of article object under the Response Codes section for
-      complete list of article properties. Note that some properties may not be searchable.
+   -- See the JSON representation of article object under the Response Codes section for complete list of
+      article properties. Note that some properties may not be searchable.
    -- Allowed Search Types:
    1. Query string can be specified using the BQL (Baasic Query Language) which searches through available
       article resources by using the basic SQL syntax. For more information on available SQL operators and

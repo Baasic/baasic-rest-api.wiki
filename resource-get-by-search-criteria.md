@@ -30,7 +30,7 @@ Asynchronously retrieves previously created dynamic resources from the system.
 - ***searchQuery*** - Optional (string). A string referencing dynamic resource properties using the phrase or query search. 
 
 
-- ***schemaName*** - Required (string). Name of dynamic schema whose dynamic resources need to be retrieved. 
+- ***schemaName*** - Required (string). Name of dynamic resource schema whose dynamic resources need to be retrieved. 
 
 
 * * *
@@ -93,7 +93,7 @@ Response contains result of the action.
 
 - ***404  Not Found*** 
 
- Specified dynamic schema does not exist in the system. 
+ Specified dynamic resource schema does not exist in the system. 
 
 - ***500  Internal Server Error*** 
 

@@ -23,10 +23,10 @@ Asynchronously retrieves previously created article rating resource by specified
 - ***rpp*** - Optional (integer). A value used to limit the size of result set per page. 
 
 
-- ***page*** - Optional (integer). A value used to se the page size, i.e. to retrieve certain article rating subset from the storage. 
+- ***page*** - Optional (integer). A value used to set the page size, i.e. to retrieve certain article rating subset from the storage. 
 
 
-- ***username*** - Required (string). A value that uniquely identifies a user which has created an article rating. 
+- ***username*** - Required (string). Username which uniquely identifies a user which has created an article rating. 
 
 
 * * *
@@ -137,6 +137,20 @@ Response contains result of the action.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Accept:application/json 
+   -X GET 
+   -v 
+   https://api.baasic.com/v1/<api-key>/article-ratings/?username=my-user&embed=user
+  ```   
 
 * * *
 ### *Available Object Definitions:*

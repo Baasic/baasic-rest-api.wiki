@@ -2,7 +2,7 @@
 ## POST : {apiKey}/schemas/generate 
 
 ### *Description:* 
-Asynchronously generates dynamic schema from the specified JSON object. 
+Asynchronously generates dynamic resource schema from the specified JSON object. 
 
 
 
@@ -22,7 +22,7 @@ Asynchronously generates dynamic schema from the specified JSON object.
 
 - ***201  Created*** 
 
- JSON based dynamic schema has been successfully generated. Response contains result of the action. 
+ JSON based dynamic resource schema has been successfully generated. Response contains result of the action. 
 
 - ***400  Bad Request*** 
 

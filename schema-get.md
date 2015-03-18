@@ -2,7 +2,7 @@
 ## GET : {apiKey}/schemas/{schemaName} 
 
 ### *Description:* 
-Asynchronously retrieves previously created dynamic schema resource from the system. 
+Asynchronously retrieves previously created dynamic resource schema from the system. 
 
 
 
@@ -16,7 +16,7 @@ Asynchronously retrieves previously created dynamic schema resource from the sys
 - ***embed*** - Optional (string). Comma separated list of resources to be contained within the current representation. 
 
 
-- ***schemaName*** - Required (string). Name which uniquely identifies dynamic schema resource that needs to be retrieved. 
+- ***schemaName*** - Required (string). Name which uniquely identifies dynamic resource schema that needs to be retrieved. 
 
 
 * * *
@@ -25,7 +25,7 @@ Asynchronously retrieves previously created dynamic schema resource from the sys
 
 - ***200  OK*** 
 
- Dynamic schema resource is successfully retrieved from the system. 
+ Dynamic resource schema is successfully retrieved from the system. 
 Response contains result of the action. 
  ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on expected structure of objects contained in the response!*** 
 ```
@@ -88,7 +88,7 @@ Response contains result of the action.
 
 - ***404  Not Found*** 
 
- Specified dynamic schema resource does not exist in the system. 
+ Specified dynamic resource schema does not exist in the system. 
 
 - ***500  Internal Server Error*** 
 

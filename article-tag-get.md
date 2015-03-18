@@ -16,7 +16,7 @@ Asynchronously retrieves previously created article tag resource.
 - ***embed*** - Optional (string). Comma separated list of resources to be contained within the current representation. 
 
 
-- ***id*** - Required (string). A slug or id which uniquely identifies article tag resource that needs to be retrieved. 
+- ***id*** - Required (string). Article tag id or slug that uniquely identifies article tag resource that needs to be retrieved. 
 
 
 * * *
@@ -81,6 +81,20 @@ Response contains result of the action.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Accept:application/json 
+   -X GET 
+   -v 
+   https://api.baasic.com/v1/<api-key>/article-tags/<tag-id>/
+  ```   
 
 * * *
 ### *Notes:* 

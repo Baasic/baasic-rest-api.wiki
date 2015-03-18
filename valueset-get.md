@@ -99,7 +99,7 @@ Response contains result of the action.
    -H Accept:application/json 
    -X GET 
    -v 
-   https://api.baasic.com/v1/apiKey/value-sets/my-set/?embed=Values
+   https://api.baasic.com/v1/<api-key>/value-sets/<set-id>/?embed=Values
   ```   
 
 * * *

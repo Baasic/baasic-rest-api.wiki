@@ -16,7 +16,7 @@ Asynchronously inserts new dynamic resource into the system.
 - ***resource*** - Required (object). A dynamic resource object that needs to be inserted into the system. 
 
 
-- ***schemaName*** - Required (string). Name of dynamic schema that needs to be updated with new dynamic resource. 
+- ***schemaName*** - Required (string). Name of dynamic resource schema that needs to be updated with new dynamic resource. 
 
 
 * * *
@@ -54,7 +54,7 @@ Response contains result of the action.
 
 - ***404  Not Found*** 
 
- Specified dynamic schema does not exist in the system. 
+ Specified dynamic resource schema does not exist in the system. 
 
 - ***409  Conflict*** 
 
