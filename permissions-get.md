@@ -13,7 +13,13 @@ Asynchronously retrieves access action resource from the system.
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***id*** - Required (string). A value that uniquely identifies access action resource that needs to be retrieved. 
+- ***id*** - Required (string). An access action abbreviation which uniquely identifies access action resource that needs to be retrieved. Supported values are:
+	- "Update"
+	- "Create"
+	- "Delete"
+	- "Full"
+	- "Read"
+
 
 
 * * *
@@ -77,4 +83,3 @@ Response contains result of the action.
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 
--  System supports basic CRUD access policies: "Create", "Delete", "Read" and "Update". 

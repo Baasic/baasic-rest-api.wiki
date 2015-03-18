@@ -13,8 +13,7 @@ Asynchronously initiates a password recovery process for the specified user.
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***passwordRecoveryParams*** - Required (object). A password recovery object which contains parameters required for the password retrieval request: challenge
-            identifier, challenge response, username and recovery url. 
+- ***passwordRecoveryParams*** - Required (object). A password recovery object which contains parameters required for the password retrieval request. 
 
 ```
  {

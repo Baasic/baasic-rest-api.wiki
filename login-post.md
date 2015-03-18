@@ -17,7 +17,7 @@ Asynchronously handles authentication request according to the specified login t
              are: &quot;session&quot; and &quot;sliding&quot;. 
 
 
-- ***type*** - Optional (string). A Login Type which defines how the user authenticates into the system. Supported values are: &quot;oauth&quot; and &quot;forms&quot;. 
+- ***type*** - Optional (string). A login type which defines how the user authenticates into the system. Supported values are: &quot;oauth&quot; and &quot;forms&quot;. 
 
 
 * * *
@@ -27,14 +27,6 @@ Asynchronously handles authentication request according to the specified login t
 - ***201  Created*** 
 
  Authentication token has been successfully created, i.e user has been successfully logged into the system. Response contains authentication token and timeout information. 
-Response contains result of the action. 
-```
- {
-  "required": [],
-  "properties": {}
-} 
-
-```
 
 - ***400  Bad Request*** 
 
@@ -61,8 +53,12 @@ Response contains result of the action.
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 
--  Login Types: OAuth - allows third-party access to the Baasic resources without sharing login credentials and
-   Forms - requires login credentials for access to the Baasic resources.
+-  ***Login Types:***
   
-   Login Options: Session - user gets non session cookie with a timeout and Sliding - user gets session cookie
-   with a timeout and sliding expiration renewal. 
+   1. Oauth - allows third-party access to the Baasic resources without sharing login credentials and
+   2. Forms - requires login credentials for access to the Baasic resources.
+  
+   ***Login Options:***
+  
+   1. Session - user gets non session cookie with a timeout and
+   2. Sliding - user gets session cookie with a timeout and sliding expiration renewal. 

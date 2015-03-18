@@ -16,7 +16,7 @@ Asynchronously unsubscribes the specified user from a particular segment&#39;s r
 - ***user*** - Required (string). Username or e-mail of the user that needs to be unsubscribed from a segment&#39;s resource. 
 
 
-- ***id*** - Required (string). A value that uniquely identifies resource from which the current user needs to be unsubscribed. 
+- ***id*** - Required (string). A value that uniquely identifies resource from which the specified user needs to be unsubscribed. 
 
 
 - ***segment*** - Required (string). Segment is convention based name for parts of the system, modules, cross-cutting modules, etc. This value
@@ -52,6 +52,10 @@ Asynchronously unsubscribes the specified user from a particular segment&#39;s r
 - ***403  Forbidden*** 
 
  System refuses to fulfill the requested action. 
+
+- ***404  Not Found*** 
+
+ Specified segment&#39;s resource and/or user does not exist in the system. 
 
 - ***500  Internal Server Error*** 
 

@@ -13,7 +13,7 @@ Asynchronously updates previously created role resource.
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***roleModel*** - Required (object). A role object used to update specified role resource. 
+- ***role*** - Required (object). A role object used to update specified role resource. 
 
 ```
  {

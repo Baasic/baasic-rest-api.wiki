@@ -130,7 +130,7 @@ Response contains result of the action.
 
 - ***403  Forbidden*** 
 
- System refuses to fulfill the requested action. If User Registration is not enabled for the current application, requested action will be refused. 
+ System refuses to fulfill the requested action. Note that if User Registration is not enabled for the current application, requested action will be refused. 
 
 - ***409  Conflict*** 
 

@@ -40,7 +40,7 @@ Asynchronously updates previously created dynamic resource with partial content.
 
 - ***404  Not Found*** 
 
- Specified dynamic resource does not exist in the system. 
+ Specified dynamic schema or resource does not exist in the system. 
 
 - ***409  Conflict*** 
 

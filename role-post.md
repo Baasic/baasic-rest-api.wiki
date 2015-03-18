@@ -13,7 +13,7 @@ Asynchronously inserts new role resource into the system.
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***roleModel*** - Required (object). A role object that needs to be inserted into the system. 
+- ***role*** - Required (object). A role object that needs to be inserted into the system. 
 
 ```
  {

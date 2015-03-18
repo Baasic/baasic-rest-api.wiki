@@ -50,6 +50,10 @@ Asynchronously unsubscribes the current user from a particular segment&#39;s res
 
  System refuses to fulfill the requested action. 
 
+- ***404  Not Found*** 
+
+ Specified segment&#39;s resource does not exist in the system. 
+
 - ***500  Internal Server Error*** 
 
  A generic error has occurred on the system. 

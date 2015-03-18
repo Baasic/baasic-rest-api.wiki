@@ -50,6 +50,10 @@ Asynchronously subscribes the current user to a particular segment&#39;s resourc
 
  System refuses to fulfill the requested action. 
 
+- ***404  Not Found*** 
+
+ Specified segment&#39;s resource does not exist in the system. 
+
 - ***409  Conflict*** 
 
  Requested action could not be carried out because of a conflict in the system. 

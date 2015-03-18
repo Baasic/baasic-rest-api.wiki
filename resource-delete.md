@@ -41,7 +41,7 @@ Asynchronously deletes previously created dynamic resource from the system.
 
 - ***404  Not Found*** 
 
- Specified dynamic resource does not exist in the system. 
+ Specified dynamic schema or resource does not exist in the system. 
 
 - ***500  Internal Server Error*** 
 

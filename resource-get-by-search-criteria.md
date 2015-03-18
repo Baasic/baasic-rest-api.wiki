@@ -93,7 +93,7 @@ Response contains result of the action.
 
 - ***404  Not Found*** 
 
- Specified dynamic schema resource does not exist in the system. 
+ Specified dynamic schema does not exist in the system. 
 
 - ***500  Internal Server Error*** 
 

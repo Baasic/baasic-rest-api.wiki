@@ -50,6 +50,10 @@ Asynchronously unsubscribes the specified user from a whole segment.
 
  System refuses to fulfill the requested action. 
 
+- ***404  Not Found*** 
+
+ Specified user does not exist in the system. 
+
 - ***500  Internal Server Error*** 
 
  A generic error has occurred on the system. 
