@@ -101,13 +101,14 @@ To define what fields are returned from the REST API _fields_ query parameter sh
  WHERE Field = 'Value'
  ```
 
+
 	**Note:** This type of search is case-sensitive.
 
 2. In contrast to the BQL search, *Phrase Search* should contain expected resource property. Only
 resource whose property matches the search keyword will be listed. 
 
 	**Notes:** 
-    - This type of search is case-sensitive;
+    - This type of search is case-insensitive;
     - Some resource properties may not be searchable.
 
 ## Issue reporting
