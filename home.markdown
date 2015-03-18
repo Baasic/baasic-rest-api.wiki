@@ -93,6 +93,23 @@ _JSON_
 
 To define what fields are returned from the REST API _fields_ query parameter should be used. Comma separate the field names that should be returned and note that dot notation is supported for embedded resources. 
 
+### Allowed Search Types
+
+1. *BQL or Baasic Query Language* can be used through the _searchQuery_ query parameter in order to filter through available resources. BQL uses standard SQL syntax, e.g. WHERE clause: 
+
+ ```
+ WHERE Field = 'Value'
+ ```
+
+	**Note:** This type of search is case-sensitive.
+
+2. In contrast to the BQL search, *Phrase Search* should contain expected resource property. Only
+resource whose property matches the search keyword will be listed. 
+
+	**Notes:** 
+    - This type of search is case-sensitive;
+    - Some resource properties may not be searchable.
+
 ## Issue reporting
 
 Before you create a new issue, please make sure it hasn't already been reported. In case it already exists simply add a quick _"+1"_ or _"I have the same problem"_ to the existing issue thread.
