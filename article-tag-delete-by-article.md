@@ -13,10 +13,10 @@ Asynchronously deletes an article tag resource that has been established for the
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***id*** - Required (string). A value that uniquely identifies article tag resource that needs to be deleted. 
+- ***id*** - Required (string). A slug or id which uniquely identifies article tag resource that needs to be deleted. 
 
 
-- ***articleId*** - Required (string). A value that uniquely identifies article whose tag resource needs to be deleted. 
+- ***articleId*** - Required (string). A slug or id which uniquely identifies article whose tag resource needs to be deleted. 
 
 
 * * *

@@ -19,7 +19,7 @@ Asynchronously retrieves article rating resources by specified article identifie
 - ***username*** - Required (string). Author of the article rating resources to be retrieved. 
 
 
-- ***articleId*** - Required (string). A value that identifies article whose rating resources need to be retrieved. 
+- ***articleId*** - Required (string). A slug or id which uniquely identifies article whose rating resources need to be retrieved. 
 
 
 * * *

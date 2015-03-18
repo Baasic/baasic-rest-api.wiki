@@ -16,7 +16,7 @@ Asynchronously retrieves previously created article tag resource.
 - ***embed*** - Optional (string). Comma separated list of resources to be contained within the current representation. 
 
 
-- ***id*** - Required (string). A value that uniquely identifies article tag resource that needs to be retrieved. 
+- ***id*** - Required (string). A slug or id which uniquely identifies article tag resource that needs to be retrieved. 
 
 
 * * *

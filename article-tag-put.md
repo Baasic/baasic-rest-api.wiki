@@ -13,7 +13,7 @@ Asynchronously updates previously created article tag resource.
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***tag*** - Required (object). Aa article tag object used to update specified article tag resource. 
+- ***tag*** - Required (object). An article tag object used to update specified article tag resource. 
 
 ```
  {
@@ -45,7 +45,7 @@ Asynchronously updates previously created article tag resource.
 
 ```
 
-- ***id*** - Required (string). A value that uniquely identifies article tag resource that needs to be updated. 
+- ***id*** - Required (string). A slug or id which uniquely identifies article tag resource that needs to be updated. 
 
 
 * * *

@@ -16,7 +16,7 @@ Asynchronously inserts new article tag resource into the system.
 - ***tag*** - Required (string). An article tag value that needs to be inserted as new article tag resource into the system. 
 
 
-- ***articleId*** - Required (string). A value that uniquely identifies article that needs to be updated with new article tag resource. 
+- ***articleId*** - Required (string). A slug or id which uniquely identifies article that needs to be updated with new article tag resource. 
 
 
 * * *

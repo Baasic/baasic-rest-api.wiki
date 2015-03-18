@@ -13,7 +13,7 @@ Asynchronously retrieves previously created key value resource from the system.
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***id*** - Required (string). Key which uniquely identifies key value resource that needs to be retrieved. 
+- ***id*** - Required (string). Key or id which uniquely identifies key value resource that needs to be retrieved. 
 
 
 * * *

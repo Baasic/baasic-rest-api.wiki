@@ -35,7 +35,7 @@ Asynchronously creates new ACL policy for the specified article resource.
 
 ```
 
-- ***articleId*** - Required (UID). A value that uniquely identifies article resource for which new ACL policy needs to be established. 
+- ***articleId*** - Required (UID). Id which uniquely identifies article resource for which new ACL policy needs to be established. 
 
 
 * * *

@@ -13,7 +13,7 @@ Asynchronously deletes previously created article rating resource from the syste
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***id*** - Required (UID). A value that uniquely identifies article rating resource that needs to be deleted. 
+- ***id*** - Required (UID). Id which uniquely identifies article rating resource that needs to be deleted. 
 
 
 * * *

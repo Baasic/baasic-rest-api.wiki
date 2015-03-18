@@ -16,7 +16,7 @@ Asynchronously retrieves previously created article rating resource by specified
 - ***embed*** - Optional (string). Comma separated list of resources to be contained within the current representation. 
 
 
-- ***id*** - Required (UID). A value that uniquely identifies article rating resource that needs to be retrieved. 
+- ***id*** - Required (UID). Id which uniquely identifies article rating resource that needs to be retrieved. 
 
 
 * * *

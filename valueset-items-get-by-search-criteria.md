@@ -29,7 +29,7 @@ Asynchronously retrieves previously created value set item resources that match 
 - ***searchQuery*** - Optional (string). A string value used to identify value set items in the system. Only value set item whose property matches the search keyword will be listed. 
 
 
-- ***setId*** - Required (string). Value set name whose items need to be retrieved. 
+- ***setId*** - Required (string). Value Set&#39;s name or id which uniquely identifies value set whose items need to be retrieved. 
 
 
 * * *

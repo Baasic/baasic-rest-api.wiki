@@ -42,7 +42,7 @@ Asynchronously updates previously created value set resource.
 
 ```
 
-- ***id*** - Required (string). Value set&#39;s name which uniquely identifies value set resource that needs to be updated. 
+- ***id*** - Required (string). Value Set&#39;s name or id which which uniquely identifies value set resource that needs to be updated. 
 
 
 * * *

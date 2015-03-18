@@ -85,7 +85,7 @@ Asynchronously updates previously created article resource.
 
 ```
 
-- ***id*** - Required (string). A value that uniquely identifies article resource that needs to be updated. 
+- ***id*** - Required (string). A slug or id which uniquely identifies article resource that needs to be updated. 
 
 
 * * *

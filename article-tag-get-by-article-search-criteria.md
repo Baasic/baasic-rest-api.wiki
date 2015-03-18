@@ -29,7 +29,7 @@ Asynchronously retrieves article tag resources by specified search criteria.
 - ***searchQuery*** - Optional (string). A string value used to identify article tag resources in the system. Only article tag resource whose property matches the search keyword will be listed. 
 
 
-- ***articleId*** - Required (string). A value that uniquely identifies article whose tag resources need to be retrieved. 
+- ***articleId*** - Required (string). A slug or id which uniquely identifies article whose tag resources need to be retrieved. 
 
 
 * * *

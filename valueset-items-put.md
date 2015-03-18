@@ -45,10 +45,10 @@ Asynchronously updates previously created value set item resource.
 
 ```
 
-- ***id*** - Required (string). A value that uniquely identifies value set item resource that needs to be updated. 
+- ***id*** - Required (string). Item&#39;s value or id which uniquely identifies value set item resource that needs to be updated. 
 
 
-- ***setId*** - Required (string). Name of value set whose item needs to be updated. 
+- ***setId*** - Required (string). Name or id of value set whose item needs to be updated. 
 
 
 * * *

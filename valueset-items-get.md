@@ -13,10 +13,10 @@ Asynchronously retrieves previously created value set item resource from the sys
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***id*** - Required (string). A value that uniquely identifies value set item resource that needs to be retrieved. 
+- ***id*** - Required (string). Item&#39;s value or id which uniquely identifies value set item resource that needs to be retrieved. 
 
 
-- ***setId*** - Required (string). Value set name whose item needs to be retrieved. 
+- ***setId*** - Required (string). Value Set&#39;s name or id which uniquely identifies value set whose item needs to be retrieved. 
 
 
 * * *

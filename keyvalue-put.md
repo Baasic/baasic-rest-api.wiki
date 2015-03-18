@@ -43,7 +43,7 @@ Asynchronously updates previously created key value resource.
 
 ```
 
-- ***id*** - Required (string). Key which uniquely identifies key value resource that needs to be updated. 
+- ***id*** - Required (string). Key or id which uniquely identifies key value resource that needs to be updated. 
 
 
 * * *

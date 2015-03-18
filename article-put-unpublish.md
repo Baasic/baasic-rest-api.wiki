@@ -13,7 +13,7 @@ Asynchronously unpublishes specified article resource.
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***id*** - Required (string). A value that uniquely identifies article resource that needs to be unpublished. 
+- ***id*** - Required (string). A slug or id which uniquely identifies article resource that needs to be unpublished. 
 
 
 * * *

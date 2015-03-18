@@ -60,10 +60,10 @@ Asynchronously updates previously created article rating resource.
 
 ```
 
-- ***id*** - Required (UID). A value that identifies article rating that needs to be updated. 
+- ***id*** - Required (UID). Id value which identifies article rating that needs to be updated. 
 
 
-- ***articleId*** - Required (string). Id of article whose rating resource needs to be updated. 
+- ***articleId*** - Required (string). A slug or id which uniquely identifies article whose rating resource needs to be updated. 
 
 
 * * *

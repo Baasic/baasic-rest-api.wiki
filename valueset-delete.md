@@ -13,7 +13,7 @@ Asynchronously deletes previously created value set resource from the system.
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***id*** - Required (string). A value that uniquely identifies value set resource that needs to be deleted. 
+- ***id*** - Required (string). Value Set&#39;s name or id which uniquely identifies value set resource that needs to be deleted. 
 
 
 * * *

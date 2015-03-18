@@ -20,7 +20,6 @@ Asynchronously deletes ACL policy assigned to the specified role and dynamic res
 	- "Update"
 	- "Create"
 	- "Delete"
-	- "Full"
 	- "Read"
 
 

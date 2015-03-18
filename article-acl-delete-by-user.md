@@ -20,12 +20,11 @@ Asynchronously deletes ACL policy assigned to the specified user and article res
 	- "Update"
 	- "Create"
 	- "Delete"
-	- "Full"
 	- "Read"
 
 
 
-- ***articleId*** - Required (UID). A value that uniquely identifies article resource whose security privileges need to be retrieved and updated. 
+- ***articleId*** - Required (UID). Id which uniquely identifies article resource whose security privileges need to be retrieved and updated. 
 
 
 * * *

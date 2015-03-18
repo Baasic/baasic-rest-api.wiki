@@ -13,7 +13,7 @@ Asynchronously deletes all article rating resources that have been created for t
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***articleId*** - Required (string). A value that uniquely identifies article whose rating resources need to be deleted. 
+- ***articleId*** - Required (string). A slug or id which uniquely identifies article whose rating resources need to be deleted. 
 
 
 * * *

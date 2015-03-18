@@ -103,7 +103,7 @@ Asynchronously updates previously established article settings.
 
 ```
 
-- ***id*** - Required (string). A value that uniquely identifies article settings that need to be updated. 
+- ***id*** - Required (string). A slug or id which uniquely identifies article settings that need to be updated. 
 
 
 * * *

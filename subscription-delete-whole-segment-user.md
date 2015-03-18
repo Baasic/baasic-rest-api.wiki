@@ -19,14 +19,14 @@ Asynchronously unsubscribes the specified user from a whole segment.
 - ***segment*** - Required (string). Segment is convention based name for parts of the system, modules, cross-cutting modules, etc. This value
             will uniquely identify segment from which the specified user needs to be unsubscribed. Supported values are:
 	- "article"
+	- "article"
 	- "articletag"
 	- "article/archive"
 	- "article"
-	- "article/publish/tag"
 	- "articletag"
 	- "articletag"
-	- "article"
 	- "article/publish"
+	- "article/publish/tag"
 
 
 

@@ -26,7 +26,7 @@ Asynchronously retrieves article rating resources by specified search criteria.
 - ***page*** - Optional (integer). A value used to se the page size, i.e. to retrieve certain article rating subset from the storage. 
 
 
-- ***articleId*** - Required (string). A value that uniquely identifies article whose rating resources need to be retrieved. 
+- ***articleId*** - Required (string). A slug or id which uniquely identifies article whose rating resources need to be retrieved. 
 
 
 * * *

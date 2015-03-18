@@ -45,7 +45,7 @@ Asynchronously inserts new value set item resource into the system.
 
 ```
 
-- ***setId*** - Required (string). Name of value set that needs to be updated with new item. 
+- ***setId*** - Required (string). Name or id of value set that needs to be updated with new item. 
 
 
 * * *

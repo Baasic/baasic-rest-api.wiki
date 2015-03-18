@@ -60,7 +60,7 @@ Asynchronously inserts new article rating resource into the system.
 
 ```
 
-- ***articleId*** - Required (string). A value that uniquely identifies article that needs to be updated with new article rating resource. 
+- ***articleId*** - Required (string). A slug or id which uniquely identifies article that needs to be updated with new article rating resource. 
 
 
 * * *

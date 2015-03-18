@@ -16,7 +16,7 @@ Asynchronously retrieves previously created value set resource from the system.
 - ***embed*** - Optional (string). Comma separated list of resources to be contained within the current representation. 
 
 
-- ***id*** - Required (string). Name or id which uniquely identifies value set resource that needs to be retrieved. 
+- ***id*** - Required (string). Value Set&#39;s name or id which uniquely identifies value set resource that needs to be retrieved. 
 
 
 * * *

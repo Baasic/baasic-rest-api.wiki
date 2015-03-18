@@ -30,7 +30,6 @@ Asynchronously retrieves article resources that match the specified criteria.
 
 
 - ***statuses*** - Optional (string). Comma separated list of article statuses that specify where search should be done. Supported values are:
-	- "None"
 	- "Draft"
 	- "Published"
 	- "Archive"
