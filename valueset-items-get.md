@@ -71,7 +71,7 @@ Response contains result of the action.
 
 - ***404  Not Found*** 
 
- Specified value set item resource does not exist in the system. 
+ Specified value set or item resource does not exist in the system. 
 
 - ***500  Internal Server Error*** 
 

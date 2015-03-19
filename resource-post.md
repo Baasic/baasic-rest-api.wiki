@@ -52,10 +52,6 @@ Response contains result of the action.
 
  System refuses to fulfill the requested action. 
 
-- ***404  Not Found*** 
-
- Specified dynamic resource schema does not exist in the system. 
-
 - ***409  Conflict*** 
 
  Requested action could not be carried out because of a conflict in the system. 
@@ -64,8 +60,28 @@ Response contains result of the action.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"forms <token>"
+   -H Content-Type:application/json  
+   -X POST 
+   -d '{
+  	"schema": {
+  	    "description": "value"
+ }' 
+   -v 
+   https://api.baasic.com/v1/<api-key>/resources/<schema-name>/
+  ```   
 
 * * *
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 
+-  Dynamic resource schema will automatically be created if it does not exist in the system. 

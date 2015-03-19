@@ -13,7 +13,7 @@ Asynchronously unsubscribes the specified user from a whole segment.
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***user*** - Required (string). Username or e-mail of the user that needs to be unsubscribed from a whole segment. 
+- ***user*** - Required (string). Login name or e-mail of the user that needs to be unsubscribed from a whole segment. 
 
 
 - ***segment*** - Required (string). Segment is convention based name for parts of the system, modules, cross-cutting modules, etc. This value

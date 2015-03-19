@@ -131,7 +131,7 @@ Response contains result of the action.
 
 - ***404  Not Found*** 
 
- Requested article rating resources do not exist in the system. 
+ Specified author does not exist in the system. 
 
 - ***500  Internal Server Error*** 
 

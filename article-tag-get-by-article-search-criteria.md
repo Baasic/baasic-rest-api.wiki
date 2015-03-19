@@ -17,7 +17,7 @@ Asynchronously retrieves article tag resources by specified search criteria.
 
 
 - ***sort*** - Optional (string). A string used to set the article tag property to sort the result collection by. For complete list of
-             available properties, see the JSON representation of tag entry object under the Response Codes section. 
+            available properties, see the JSON representation of tag entry object under the Response Codes section. 
 
 
 - ***rpp*** - Optional (integer). A value used to limit the size of result set per page. 
@@ -26,11 +26,10 @@ Asynchronously retrieves article tag resources by specified search criteria.
 - ***page*** - Optional (integer). A value used to set the page size, i.e. to retrieve certain article tag subset from the storage. 
 
 
-- ***searchQuery*** - Optional (string). A string value used to identify article tag resources in the system. Only article tag resource whose
-             property matches the search keyword will be listed. 
+- ***searchQuery*** - Optional (string). A string value used to identify article tag resources using the phrase search. 
 
 
-- ***articleId*** - Required (string).  
+- ***articleId*** - Required (string). Article slug or id which uniquely identifies article whose tag resources need to be retrieved. 
 
 
 * * *
@@ -178,8 +177,3 @@ Response contains result of the action.
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 
--  *** Search Details***
-  
-   -- See the JSON representation of article tag object under the Response Codes section for complete list of
-      article tag properties. Note that some properties may not be searchable.
-   -- Search is case-insensitive. 

@@ -17,7 +17,7 @@ Asynchronously retrieves key value resources that match the specified search cri
 
 
 - ***sort*** - Optional (string). A string used to set the key value property to sort the result collection by. For complete list of available
-             properties, see the JSON representation of key value object under the Response Codes section. 
+            properties, see the JSON representation of key value object under the Response Codes section. 
 
 
 - ***rpp*** - Optional (integer). A value used to limit the size of result set per page. 
@@ -26,7 +26,7 @@ Asynchronously retrieves key value resources that match the specified search cri
 - ***page*** - Optional (integer). A value used to set the page size, i.e. to retrieve certain key value subset from the storage. 
 
 
-- ***searchQuery*** - Optional (string). A string value used to identify key value resources in the system. Only key value whose property matches the search keyword will be listed. 
+- ***searchQuery*** - Optional (string). A string value used to identify key value resources using the phrase search. 
 
 
 * * *
@@ -112,10 +112,6 @@ Response contains result of the action.
 
  System refuses to fulfill the requested action. 
 
-- ***404  Not Found*** 
-
- Requested key value resource subset does not exist in the system. 
-
 - ***500  Internal Server Error*** 
 
  A generic error has occurred on the system. 
@@ -139,7 +135,3 @@ Response contains result of the action.
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 
--  ***Search Details***
-  
-   - See the JSON representation of key value object under the Response Codes section for complete list of key value properties. Note that some properties may not be searchable.
-   - Search is case-insensitive. 

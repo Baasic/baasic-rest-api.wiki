@@ -13,7 +13,7 @@ Asynchronously checks if the specified user is subscribed to a particular segmen
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***user*** - Required (string). Username or e-mail of the user whose subscription status needs to be verified. 
+- ***user*** - Required (string). Login name or e-mail of the user whose subscription status needs to be verified. 
 
 
 - ***id*** - Required (string). Id which uniquely identifies resource whose subscription status needs to be verified. 

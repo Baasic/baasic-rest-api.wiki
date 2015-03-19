@@ -100,7 +100,7 @@ Response contains result of the action.
 
 - ***404  Not Found*** 
 
- Requested article tag resource does not exist in the system. 
+ Specified article tag resource does not exist in the system. 
 
 - ***409  Conflict*** 
 

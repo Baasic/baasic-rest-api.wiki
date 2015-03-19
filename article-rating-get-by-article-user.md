@@ -89,7 +89,7 @@ Response contains result of the action.
 
 - ***404  Not Found*** 
 
- Specified article and/or user resource do not exist in the system. 
+ Specified article or user resource does not exist in the system. 
 
 - ***500  Internal Server Error*** 
 

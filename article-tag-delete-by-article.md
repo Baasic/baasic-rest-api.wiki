@@ -41,7 +41,7 @@ Asynchronously deletes an article tag resource that has been established for the
 
 - ***404  Not Found*** 
 
- Specified article tag and/or article resource do not exist in the system. 
+ Specified article tag or article resource does not exist in the system. 
 
 - ***500  Internal Server Error*** 
 

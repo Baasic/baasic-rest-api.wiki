@@ -47,6 +47,21 @@ Asynchronously deletes previously created dynamic resource from the system.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"forms <token>"
+   -H Accept:application/json 
+   -X DELETE 
+   -v 
+   https://api.baasic.com/v1/<api-key>/resources/<schema-name>/<resource-id>/
+  ```   
 
 * * *
 ### *Notes:* 

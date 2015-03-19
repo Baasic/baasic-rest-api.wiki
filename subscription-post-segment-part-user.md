@@ -13,7 +13,7 @@ Asynchronously subscribes the specified user to a particular segment&#39;s resou
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***user*** - Required (string). Username or e-mail of the user that needs to be subscribed to a segment&#39;s resource. 
+- ***user*** - Required (string). Login name or e-mail of the user that needs to be subscribed to a segment&#39;s resource. 
 
 
 - ***id*** - Required (string). Id which uniquely identifies resource that specified user needs to be subscribed to. 
@@ -55,7 +55,7 @@ Asynchronously subscribes the specified user to a particular segment&#39;s resou
 
 - ***404  Not Found*** 
 
- Specified segment&#39;s resource and/or user does not exist in the system. 
+ Specified segment&#39;s resource or user does not exist in the system. 
 
 - ***409  Conflict*** 
 

@@ -58,6 +58,21 @@ Asynchronously deletes ACL policy assigned to the specified role and dynamic res
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"forms <token>"
+   -H Accept:application/json 
+   -X DELETE 
+   -v 
+   https://api.baasic.com/v1/<api-key>/resources/<schema-name>/<resource-id>/permissions/actions/<access-action>/roles/<role>/
+  ```   
 
 * * *
 ### *Notes:* 

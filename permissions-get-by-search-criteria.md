@@ -20,8 +20,7 @@ Asynchronously retrieves access action resources that match the specified search
             available properties, see the JSON representation of access action object under the Response Codes section. 
 
 
-- ***searchQuery*** - Optional (string). A string value used to identify access action resources in the system. Only access actions whose name
-            abbreviation matches a search string will be listed (search is case-insensitive). 
+- ***searchQuery*** - Optional (string). A string value used to identify access action resources using the phrase search. 
 
 
 - ***sectionAbrv*** - Required (string). Section abbreviation which identifies part of the application for which security privileges can be retrieved

@@ -13,7 +13,7 @@ Asynchronously subscribes the specified user to a whole segment.
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***user*** - Required (string). Username or e-mail of the user that needs to be subscribed to a whole segment. 
+- ***user*** - Required (string). Login name or e-mail of the user that needs to be subscribed to a whole segment. 
 
 
 - ***segment*** - Required (string). Segment is convention based name for parts of the system, modules, cross-cutting modules, etc. This value
@@ -52,7 +52,7 @@ Asynchronously subscribes the specified user to a whole segment.
 
 - ***404  Not Found*** 
 
- Specified segment&#39;s resource and/or user does not exist in the system. 
+ Specified segment&#39;s resource or user does not exist in the system. 
 
 - ***409  Conflict*** 
 

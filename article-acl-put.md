@@ -93,7 +93,7 @@ Response contains result of the action.
 
 - ***404  Not Found*** 
 
- Specified and/or role resource do not exist in the system. 
+ Specified article resource does not exist in the system. 
 
 - ***409  Conflict*** 
 
@@ -119,6 +119,10 @@ Response contains result of the action.
     {
       actionId: '<action-id>',
       roleId: '<role-id>'
+    },
+    {
+      actionId: '<action-id>',
+      userId: '<user-id>'
     }
   ]' 
   -v 

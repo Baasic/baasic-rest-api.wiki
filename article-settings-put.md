@@ -136,7 +136,7 @@ Asynchronously updates previously established article settings.
 
 - ***404  Not Found*** 
 
- Specified article settings do not exist in the system. 
+ Specified article resource does not exist in the system. 
 
 - ***500  Internal Server Error*** 
 

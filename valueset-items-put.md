@@ -73,7 +73,7 @@ Asynchronously updates previously created value set item resource.
 
 - ***404  Not Found*** 
 
- Specified value set resource does not exist in the system. 
+ Specified value set or item resource does not exist in the system. 
 
 - ***409  Conflict*** 
 

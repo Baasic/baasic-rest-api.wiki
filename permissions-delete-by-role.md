@@ -62,10 +62,6 @@ Asynchronously deletes an access policy assigned to the specified role and secti
 
  System refuses to fulfill the requested action. 
 
-- ***404  Not Found*** 
-
- Specified access policy does not exist in the system. 
-
 - ***500  Internal Server Error*** 
 
  A generic error has occurred on the system. 

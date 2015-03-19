@@ -26,8 +26,7 @@ Asynchronously retrieves value set resources that match the specified criteria.
 - ***page*** - Optional (integer). A value used to set the page size, i.e. to retrieve certain value set subset from the storage. 
 
 
-- ***searchQuery*** - Optional (string). A string value used to identify value set resources in the system. Only value set whose property matches the
-            search keyword will be listed. 
+- ***searchQuery*** - Optional (string). A string value used to identify value set resources using the phrase search. 
 
 
 * * *
@@ -121,10 +120,6 @@ Response contains result of the action.
 
  System refuses to fulfill the requested action. 
 
-- ***404  Not Found*** 
-
- Specified value set resource subset does not exist in the system. 
-
 - ***500  Internal Server Error*** 
 
  A generic error has occurred on the system. 
@@ -186,8 +181,3 @@ Response contains result of the action.
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 
--  *** Search Details***
-  
-  - See the JSON representation of value set object under the Response Codes section for complete list of
-    value set properties. Note that some properties may not be searchable.
-  - Search is case-insensitive. 

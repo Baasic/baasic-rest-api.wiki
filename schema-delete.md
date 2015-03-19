@@ -44,6 +44,21 @@ Asynchronously deletes previously created dynamic resource schema from the syste
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"forms <token>"
+   -H Accept:application/json 
+   -X DELETE 
+   -v 
+   https://api.baasic.com/v1/<api-key>/schemas/<schema-name>/
+  ```   
 
 * * *
 ### *Notes:* 

@@ -88,7 +88,7 @@ Asynchronously updates previously created article rating resource.
 
 - ***404  Not Found*** 
 
- Specified article and/or article rating resource do not exist in the system. 
+ Specified article or article rating resource does not exist in the system. 
 
 - ***409  Conflict*** 
 

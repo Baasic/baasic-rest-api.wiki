@@ -128,6 +128,10 @@ Response contains result of the action.
 
  System refuses to fulfill the requested action. 
 
+- ***404  Not Found*** 
+
+ Specified article resource does not exist in the system. 
+
 - ***409  Conflict*** 
 
  Requested action could not be carried out because of a conflict in the system. 

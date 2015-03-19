@@ -69,7 +69,7 @@ Asynchronously deletes ACL policy assigned to the specified user and article res
    -H Accept:application/json 
    -X DELETE 
    -v 
-   https://api.baasic.com/v1/<api-key>/articles/<article-id>/permissions/actions/<access-action>/users/<user-name>
+   https://api.baasic.com/v1/<api-key>/articles/<article-id>/permissions/actions/<access-action>/users/<user-name>/
   ```   
 
 * * *

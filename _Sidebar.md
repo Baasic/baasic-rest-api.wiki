@@ -76,7 +76,7 @@
 
 
 
-### Key Value
+### Key Value Module
 
 * **key-values**
   * [DELETE] (keyvalue-delete)
@@ -87,7 +87,7 @@
 
 
 
-### Value Set
+### Value Set Module
 
 * **value-sets**
   * [DELETE] (valueset-delete)
@@ -104,7 +104,7 @@
 
 
 
-### Article
+### Article Module
 
 * **article**
   * **settings**
@@ -163,7 +163,7 @@
 
 
 
-### Dynamic Type
+### Dynamic Resources Module
 
 * **resources**
   * [DELETE] (resource-delete)

@@ -93,6 +93,40 @@ Asynchronously updates previously created dynamic resource schema.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"forms <token>"
+   -H Content-Type:application/json  
+   -X PUT 
+   -d '{
+  	"schema": {
+  		"type": "object",
+  		"properties": {
+  			"id": {
+  				"title": "Unique Identifier",
+  				"readonly": true,
+  				"hidden": true,
+  				"type": "string"
+  			},
+  			"description": {
+  				"type": "string"
+  			}
+  		}
+  	},
+  	"name": "myschema",
+  	"description": "My Schema",
+  	"enforceSchemaValidation": true
+ }' 
+   -v 
+   https://api.baasic.com/v1/<api-key>/schemas/<schema-name>/
+  ```   
 
 * * *
 ### *Available Object Definitions:*

@@ -13,7 +13,7 @@ Asynchronously unsubscribes the specified user from a particular segment&#39;s r
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***user*** - Required (string). Username or e-mail of the user that needs to be unsubscribed from a segment&#39;s resource. 
+- ***user*** - Required (string). Login name or e-mail of the user that needs to be unsubscribed from a segment&#39;s resource. 
 
 
 - ***id*** - Required (string). Id which uniquely identifies resource from which the specified user needs to be unsubscribed. 
@@ -55,7 +55,7 @@ Asynchronously unsubscribes the specified user from a particular segment&#39;s r
 
 - ***404  Not Found*** 
 
- Specified segment&#39;s resource and/or user does not exist in the system. 
+ Specified segment&#39;s resource or user does not exist in the system. 
 
 - ***500  Internal Server Error*** 
 

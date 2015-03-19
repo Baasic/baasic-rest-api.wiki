@@ -94,6 +94,10 @@ Response contains result of the action.
 
  System refuses to fulfill the requested action because of insufficient privileges. 
 
+- ***404  Not Found*** 
+
+ Specified dynamic resource schema or dynamic resource does not exist in the system. 
+
 - ***409  Conflict*** 
 
  Requested action could not be carried out because of a conflict in the system. 
@@ -102,6 +106,31 @@ Response contains result of the action.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"forms <token>"
+   -H Accept:application/json 
+   -X PUT
+   -d '[
+    {
+      actionId: '<action-id>',
+      roleId: '<role-id>'
+    },
+    {
+      actionId: '<action-id>',
+      userId: '<user-id>'
+    }
+  ]' 
+  -v 
+   https://api.baasic.com/v1/<api-key>/resources/<schema-name>/<resource-id>/permissions/
+  ```   
 
 * * *
 ### *Available Object Definitions:*

@@ -17,7 +17,7 @@ Asynchronously retrieves article resources that match the specified criteria.
 
 
 - ***sort*** - Optional (string). A string used to set the article property to sort the result collection by. For complete list of available
-             properties, see the JSON representation of article object under the Response Codes section. 
+            properties, see the JSON representation of article object under the Response Codes section. 
 
 
 - ***rpp*** - Optional (integer). A value used to limit the size of result set per page. 
@@ -37,13 +37,13 @@ Asynchronously retrieves article resources that match the specified criteria.
 
 
 - ***endDate*** - Optional (ISO 8601 Format). A value used to specify the article creation date until (and including) which article resource collection
-             should be returned. 
+            should be returned. 
 
 
 - ***startDate*** - Optional (ISO 8601 Format). A value used to specify the article creation date starting from which article resource collection should be returned. 
 
 
-- ***searchQuery*** - Optional (string). A string referencing article properties using the phrase or query search. 
+- ***searchQuery*** - Optional (string). A string referencing article properties using the phrase or BQL (Baasic Query Language) search. 
 
 
 * * *
@@ -168,10 +168,6 @@ Response contains result of the action.
 - ***403  Forbidden*** 
 
  System refuses to fulfill the requested action. 
-
-- ***404  Not Found*** 
-
- Requested article resources do not exist in the system. 
 
 - ***500  Internal Server Error*** 
 
@@ -342,13 +338,3 @@ Response contains result of the action.
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 
--  *** Search Details***
-  
-   -- See the JSON representation of article object under the Response Codes section for complete list of
-      article properties. Note that some properties may not be searchable.
-   -- Allowed Search Types:
-   1. Query string can be specified using the BQL (Baasic Query Language) which searches through available
-      article resources by using the basic SQL syntax. For more information on available SQL operators and
-      examples see: [https://msdn.microsoft.com/en-us/library/ms174986.aspx](https://msdn.microsoft.com/en-us/library/ms174986.aspx). This type of search is case-sensitive.
-   2. In contrast to the query string, phrase string should contain expected article resource property. Only
-      article resource whose property matches the search keyword will be listed. This type of search is case-insensitive. 

@@ -13,7 +13,7 @@ Asynchronously inserts new dynamic resource schema into the system.
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***schema*** - Required (object). A dynamic schema object that needs to be inserted into the system. 
+- ***schema*** - Required (object). A dynamic resource schema object that needs to be inserted into the system. 
 ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on expected structure of objects referred by the current parameter!***
 
 ```
@@ -129,6 +129,40 @@ Response contains result of the action.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"forms <token>"
+   -H Content-Type:application/json  
+   -X POST 
+   -d '{
+  	"schema": {
+  		"type": "object",
+  		"properties": {
+  			"id": {
+  				"title": "Unique Identifier",
+  				"readonly": true,
+  				"hidden": true,
+  				"type": "string"
+  			},
+  			"description": {
+  				"type": "string"
+  			}
+  		}
+  	},
+  	"name": "myschema",
+  	"description": "My Schema",
+  	"enforceSchemaValidation": true
+ }' 
+   -v 
+   https://api.baasic.com/v1/<api-key>/schemas/
+  ```   
 
 * * *
 ### *Available Object Definitions:*

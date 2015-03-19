@@ -54,6 +54,26 @@ Asynchronously updates previously created dynamic resource.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"forms <token>"
+   -H Content-Type:application/json  
+   -X PUT 
+   -d '{
+  	"schema": {
+          "id": "<resource-id>",
+  	    "description": "value"
+ }' 
+   -v 
+   https://api.baasic.com/v1/<api-key>/resources/<schema-name>/<resource-id>/
+  ```   
 
 * * *
 ### *Notes:* 
