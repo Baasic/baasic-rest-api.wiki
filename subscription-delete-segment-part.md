@@ -2,8 +2,7 @@
 ## DELETE : {apiKey}/subscriptions/{segment}/{id} 
 
 ### *Description:* 
-Asynchronously unsubscribes the current user from a particular segment&#39;s resource. 
-
+Asynchronously unsubscribe the current user from a particular segment&#39;s resource. 
 
 
 * * *
@@ -17,14 +16,10 @@ Asynchronously unsubscribes the current user from a particular segment&#39;s res
 
 
 - ***segment*** - Required (string). Segment is convention based name for parts of the system, modules, cross-cutting modules, etc. This value
-            will uniquely identify segment whose resource subscription needs to be updated. Supported values are:
-	- "article"
+            will uniquely identify segment whose resource subscription needs to be updated.  Supported values are:  
 	- "article"
 	- "articletag"
 	- "article/archive"
-	- "article"
-	- "articletag"
-	- "articletag"
 	- "article/publish"
 	- "article/publish/tag"
 
@@ -58,8 +53,24 @@ Asynchronously unsubscribes the current user from a particular segment&#39;s res
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"forms <token>"
+   -X DELETE 
+   -v 
+   https://api.baasic.com/v1/<api-key>/subscriptions/<segment-id>/<resource-id>/
+  ```   
 
 * * *
+
+
+
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
-

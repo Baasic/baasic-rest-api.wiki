@@ -5,7 +5,6 @@
 Asynchronously creates new ACL policy for the specified dynamic resource. 
 
 
-
 * * *
 ### *Parameters:*
 
@@ -120,12 +119,12 @@ Response contains result of the action.
    -X PUT
    -d '[
     {
-      actionId: '<action-id>',
-      roleId: '<role-id>'
+      "actionId": "<action-id>",
+      "roleId": "<role-id>"
     },
     {
-      actionId: '<action-id>',
-      userId: '<user-id>'
+      "actionId": "<action-id>",
+      "userId": "<user-id>"
     }
   ]' 
   -v 
@@ -181,6 +180,13 @@ Response contains result of the action.
  }
 ```
 * * *
-### *Notes:* 
-- JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 
+
+
+### *Notes:* 
+- System supports the following ACL access actions:  
+	- "Update"
+	- "Create"
+	- "Delete"
+	- "Read"
+- JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 

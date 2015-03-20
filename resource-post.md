@@ -5,7 +5,6 @@
 Asynchronously inserts new dynamic resource into the system. 
 
 
-
 * * *
 ### *Parameters:*
 
@@ -73,15 +72,16 @@ Response contains result of the action.
    -H Content-Type:application/json  
    -X POST 
    -d '{
-  	"schema": {
-  	    "description": "value"
+          "description": "value"
  }' 
    -v 
    https://api.baasic.com/v1/<api-key>/resources/<schema-name>/
   ```   
 
 * * *
-### *Notes:* 
-- JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 
+
+
+### *Notes:* 
 -  Dynamic resource schema will automatically be created if it does not exist in the system. 
+- JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 

@@ -5,7 +5,6 @@
 Asynchronously deletes ACL policy assigned to the specified role and article resource. 
 
 
-
 * * *
 ### *Parameters:*
 
@@ -16,7 +15,7 @@ Asynchronously deletes ACL policy assigned to the specified role and article res
 - ***role*** - Required (string). A value that uniquely identifies role for which ACL policy needs to be removed. 
 
 
-- ***accessAction*** - Required (string). Action abbreviation which identifies ACL policy assigned to the specified role and article resource. Supported values are:
+- ***accessAction*** - Required (string). Action abbreviation which identifies ACL policy assigned to the specified role and article resource.  Supported values are:  
 	- "Update"
 	- "Create"
 	- "Delete"
@@ -65,13 +64,14 @@ Asynchronously deletes ACL policy assigned to the specified role and article res
  ```
   curl 
    -H Authorization:"forms <token>"
-   -H Accept:application/json 
    -X DELETE 
    -v 
    https://api.baasic.com/v1/<api-key>/articles/<article-id>/permissions/actions/<access-action>/roles/<role>/
   ```   
 
 * * *
+
+
+
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
-

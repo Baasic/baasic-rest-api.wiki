@@ -5,7 +5,6 @@
 Asynchronously subscribes the specified user to a particular segment&#39;s resource. 
 
 
-
 * * *
 ### *Parameters:*
 
@@ -13,21 +12,17 @@ Asynchronously subscribes the specified user to a particular segment&#39;s resou
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***user*** - Required (string). Login name or e-mail of the user that needs to be subscribed to a segment&#39;s resource. 
+- ***user*** - Required (string). Username or e-mail of the user that needs to be subscribed to a segment&#39;s resource. 
 
 
 - ***id*** - Required (string). Id which uniquely identifies resource that specified user needs to be subscribed to. 
 
 
 - ***segment*** - Required (string). Segment is convention based name for parts of the system, modules, cross-cutting modules, etc. This value
-            will uniquely identify segment whose resource subscription needs to be updated. Supported values are:
-	- "article"
+            will uniquely identify segment whose resource subscription needs to be updated.  Supported values are:  
 	- "article"
 	- "articletag"
 	- "article/archive"
-	- "article"
-	- "articletag"
-	- "articletag"
 	- "article/publish"
 	- "article/publish/tag"
 
@@ -65,8 +60,26 @@ Asynchronously subscribes the specified user to a particular segment&#39;s resou
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"forms <token>"
+   -H Content-Type:application/json  
+   -H Content-Length:0
+   -X POST 
+   -v 
+   https://api.baasic.com/v1/<api-key>/subscriptions/<segment-id>/<resource-id>/users/<username-email>/
+  ```   
 
 * * *
+
+
+
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
-

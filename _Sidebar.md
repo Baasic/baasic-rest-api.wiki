@@ -36,8 +36,8 @@
       * **users**
 	    * [DELETE] (permissions-delete-by-username)
   * **actions**
-    * [GET] (permissions-get)
-    * [GET (By Search String)] (permissions-get-by-search-string)
+    * [GET] (permissions-get-accessaction)
+    * [GET (By Search String)] (permissions-get-accessaction-by-search-string)
 
 * **roles**
   * [DELETE] (role-delete)

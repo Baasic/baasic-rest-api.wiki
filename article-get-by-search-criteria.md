@@ -5,7 +5,6 @@
 Asynchronously retrieves article resources that match the specified criteria. 
 
 
-
 * * *
 ### *Parameters:*
 
@@ -29,7 +28,7 @@ Asynchronously retrieves article resources that match the specified criteria.
 - ***tags*** - Optional (string). A value used to restrict the search to article resources with these tags. Multiple tags should be comma separated. 
 
 
-- ***statuses*** - Optional (string). Comma separated list of article statuses that specify where search should be done. Supported values are:
+- ***statuses*** - Optional (string). Comma separated list of article statuses that specify where search should be done.  Supported values are:  
 	- "Draft"
 	- "Published"
 	- "Archive"
@@ -335,6 +334,8 @@ Response contains result of the action.
  }
 ```
 * * *
+
+
+
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
-

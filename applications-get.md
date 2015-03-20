@@ -5,7 +5,6 @@
 Asynchronously retrieves previously created application resource from the system. 
 
 
-
 * * *
 ### *Parameters:*
 
@@ -34,6 +33,9 @@ Response contains result of the action.
       "type": "boolean"
     },
     "applicationTitle": {
+      "type": "string"
+    },
+    "captchaPrivateKey": {
       "type": "string"
     },
     "identifier": {
@@ -107,6 +109,8 @@ Response contains result of the action.
   ```   
 
 * * *
+
+
+
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
-

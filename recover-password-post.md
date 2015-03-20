@@ -5,7 +5,6 @@
 Asynchronously initiates a password recovery process for the specified user. 
 
 
-
 * * *
 ### *Parameters:*
 
@@ -81,10 +80,34 @@ Asynchronously initiates a password recovery process for the specified user.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Content-Type:application/json  
+   -X POST 
+   -d '{
+    "challengeIdentifier": "<challenge-identifier>",
+    "challengeResponse":"<challenge-response>",
+    "recoverUrl": "<web-site-url>",
+    "username": "<username>"
+ }'
+   -v 
+   https://api.baasic.com/v1/<api-key>/recover-password/
+  ```   
 
 * * *
-### *Notes:* 
-- JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 
--  If request succeeds, a password retrieval request will be initiated which will send a confirmation link to
-  the email address associated with the specified user. 
+
+
+### *Notes:* 
+-  
+            If request succeeds, a password retrieval request will be initiated which will send a confirmation link to
+            the email address associated with the specified user.
+             
+- JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 

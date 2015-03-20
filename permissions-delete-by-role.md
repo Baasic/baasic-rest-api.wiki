@@ -5,7 +5,6 @@
 Asynchronously deletes an access policy assigned to the specified role and section. 
 
 
-
 * * *
 ### *Parameters:*
 
@@ -16,7 +15,7 @@ Asynchronously deletes an access policy assigned to the specified role and secti
 - ***role*** - Required (string). Role&#39;s name which uniquely identifies role for which access policy needs to be removed. 
 
 
-- ***actionAbrv*** - Required (string). An action abbreviation which identifies access policy assigned to the specified role and section. Supported values are:
+- ***actionAbrv*** - Required (string). An action abbreviation which identifies access policy assigned to the specified role and section.  Supported values are:  
 	- "Update"
 	- "Create"
 	- "Delete"
@@ -26,7 +25,7 @@ Asynchronously deletes an access policy assigned to the specified role and secti
 
 
 - ***sectionAbrv*** - Required (string). Section abbreviation which identifies part of the application for which security privileges can be retrieved
-            and managed. Supported values are:
+            and managed.  Supported values are:  
 	- "MediaVault"
 	- "ApplicationSettings"
 	- "ArticleRatingModule"
@@ -66,8 +65,24 @@ Asynchronously deletes an access policy assigned to the specified role and secti
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"forms <token>"
+   -X DELETE 
+   -v 
+   https://api.baasic.com/v1/<api-key>/permissions/sections/<section-name>/actions/<access-action>/roles/<role>/
+  ```   
 
 * * *
+
+
+
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
-

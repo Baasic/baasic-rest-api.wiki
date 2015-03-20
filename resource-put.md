@@ -5,7 +5,6 @@
 Asynchronously updates previously created dynamic resource. 
 
 
-
 * * *
 ### *Parameters:*
 
@@ -13,7 +12,7 @@ Asynchronously updates previously created dynamic resource.
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***resource*** - Required (object). A dynamic resource object used to update specified dynamic resource. 
+- ***resource*** - Required (object). A JSON object used to update specified dynamic resource. 
 
 
 - ***id*** - Required (string). Id which uniquely identifies dynamic resource that needs to be updated. 
@@ -67,7 +66,6 @@ Asynchronously updates previously created dynamic resource.
    -H Content-Type:application/json  
    -X PUT 
    -d '{
-  	"schema": {
           "id": "<resource-id>",
   	    "description": "value"
  }' 
@@ -75,7 +73,24 @@ Asynchronously updates previously created dynamic resource.
    https://api.baasic.com/v1/<api-key>/resources/<schema-name>/<resource-id>/
   ```   
 
+
+***JSON***
+  
+ ```
+{
+    "id": "rgt6lsnziA7O9T8kW6skw3",
+    "description": "Dynamic Resource",
+    "total": 10,
+    "tags": [
+      "Baasic",
+      "backend"
+    ]
+ }
+  ```   
+
 * * *
+
+
+
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
-

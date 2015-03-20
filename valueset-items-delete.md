@@ -5,7 +5,6 @@
 Asynchronously deletes previously created value set item resource from the system. 
 
 
-
 * * *
 ### *Parameters:*
 
@@ -57,13 +56,14 @@ Asynchronously deletes previously created value set item resource from the syste
  ```
   curl 
    -H Authorization:"forms <token>"
-   -H Accept:application/json 
    -X DELETE 
    -v 
    https://api.baasic.com/v1/<api-key>/value-sets/<set-id>/items/<value>/
   ```   
 
 * * *
+
+
+
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
-

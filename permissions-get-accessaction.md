@@ -5,7 +5,6 @@
 Asynchronously retrieves access action resource from the system. 
 
 
-
 * * *
 ### *Parameters:*
 
@@ -13,7 +12,7 @@ Asynchronously retrieves access action resource from the system.
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***id*** - Required (string). An access action abbreviation which uniquely identifies access action resource that needs to be retrieved. Supported values are:
+- ***id*** - Required (string). An access action abbreviation which uniquely identifies access action resource that needs to be retrieved.  Supported values are:  
 	- "Update"
 	- "Create"
 	- "Delete"
@@ -74,8 +73,24 @@ Response contains result of the action.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Accept:application/json 
+   -X GET
+   -v 
+   https://api.baasic.com/v1/<api-key>/permissions/actions/<action-id>/
+  ```   
 
 * * *
+
+
+
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
-

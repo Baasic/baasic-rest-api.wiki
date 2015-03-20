@@ -5,7 +5,6 @@
 Asynchronously updates previously created user resource. 
 
 
-
 * * *
 ### *Parameters:*
 
@@ -102,6 +101,31 @@ Asynchronously updates previously created user resource.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"forms <token>"
+   -H Content-Type:application/json  
+   -X PUT 
+   -d '{
+    "userName": "<username>",
+    "email": "<email>",
+    "isApproved": "true",
+    "isLockedOut": "false",
+    "creationDate": "<date>",
+    "roles": [
+      "Users"
+  ]
+ }' 
+  -v 
+   https://api.baasic.com/v1/<api-key>/users/<username>/
+  ```   
 
 * * *
 ### *Available Object Definitions:*
@@ -139,6 +163,8 @@ Asynchronously updates previously created user resource.
  }
 ```
 * * *
+
+
+
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
-

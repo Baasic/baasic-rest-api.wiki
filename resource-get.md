@@ -5,7 +5,6 @@
 Asynchronously retrieves previously created dynamic resource from the system. 
 
 
-
 * * *
 ### *Parameters:*
 
@@ -79,6 +78,8 @@ Response contains result of the action.
   ```   
 
 * * *
+
+
+
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
-

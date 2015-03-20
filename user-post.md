@@ -5,7 +5,6 @@
 Asynchronously inserts new user resource into the system. 
 
 
-
 * * *
 ### *Parameters:*
 
@@ -158,6 +157,29 @@ Response contains result of the action.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"forms <token>"
+   -H Content-Type:application/json  
+   -X POST 
+   -d '{
+    "userName": "<username>",
+    "password": "<password>",
+    "confirmPassword": "<password>",
+    "email": "<email>",
+    "autoCreatePassword": "false",
+    "sendEmailNotification": "true"
+ }' 
+  -v 
+   https://api.baasic.com/v1/<api-key>/users/
+  ```   
 
 * * *
 ### *Available Object Definitions:*
@@ -195,6 +217,8 @@ Response contains result of the action.
  }
 ```
 * * *
+
+
+
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
-

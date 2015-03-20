@@ -5,7 +5,6 @@
 Asynchronously handles authentication request according to the specified login type and options. 
 
 
-
 * * *
 ### *Parameters:*
 
@@ -48,17 +47,36 @@ Asynchronously handles authentication request according to the specified login t
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Content-Type:application/json  
+   -H Content-Length:0
+   -X POST 
+   -v 
+   https://api.baasic.com/v1/<api-key>/login/?type=forms&options=session,sliding
+  ```   
 
 * * *
-### *Notes:* 
-- JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
 
--  ***Login Types:***
-  
-   1. Oauth - allows third-party access to the Baasic resources without sharing login credentials and
-   2. Forms - requires login credentials for access to the Baasic resources.
-  
-   ***Login Options:***
-  
-   1. Session - user gets non session cookie with a timeout and
-   2. Sliding - user gets session cookie with a timeout and sliding expiration renewal. 
+
+
+### *Notes:* 
+-  
+             ***Login Types:***
+            
+             1. Oauth - allows third-party access to the Baasic resources without sharing login credentials and
+             2. Forms - requires login credentials for access to the Baasic resources.
+            
+             ***Login Options:***
+            
+             1. Session - user gets non session cookie with a timeout and
+             2. Sliding - user gets session cookie with a timeout and sliding expiration renewal.
+              
+- JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 

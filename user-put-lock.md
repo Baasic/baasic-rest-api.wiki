@@ -6,7 +6,6 @@ Asynchronously updates user&#39;s activity status to &quot;Locked&quot;, i.e. pr
             the application. 
 
 
-
 * * *
 ### *Parameters:*
 
@@ -49,8 +48,26 @@ Asynchronously updates user&#39;s activity status to &quot;Locked&quot;, i.e. pr
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"forms <token>"
+   -H Content-Type:application/json  
+   -H Content-Length:0
+   -X PUT
+   -v 
+   https://api.baasic.com/v1/<api-key>/users/<username>/lock/
+  ```   
 
 * * *
+
+
+
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
-

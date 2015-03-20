@@ -5,7 +5,6 @@
 Asynchronously subscribes the current user to a whole segment. 
 
 
-
 * * *
 ### *Parameters:*
 
@@ -14,14 +13,10 @@ Asynchronously subscribes the current user to a whole segment.
 
 
 - ***segment*** - Required (string). Segment is convention based name for parts of the system, modules, cross-cutting modules, etc. This value
-            will uniquely identify segment that current user needs to be subscribed to. Supported values are:
-	- "article"
+            will uniquely identify segment that current user needs to be subscribed to.  Supported values are:  
 	- "article"
 	- "articletag"
 	- "article/archive"
-	- "article"
-	- "articletag"
-	- "articletag"
 	- "article/publish"
 	- "article/publish/tag"
 
@@ -55,8 +50,26 @@ Asynchronously subscribes the current user to a whole segment.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"forms <token>"
+   -H Content-Type:application/json  
+   -H Content-Length:0
+   -X POST 
+   -v 
+   https://api.baasic.com/v1/<api-key>/subscriptions/<segment-id>/
+  ```   
 
 * * *
+
+
+
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
-

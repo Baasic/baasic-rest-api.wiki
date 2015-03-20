@@ -5,7 +5,6 @@
 Asynchronously updates previously created role resource. 
 
 
-
 * * *
 ### *Parameters:*
 
@@ -77,8 +76,29 @@ Asynchronously updates previously created role resource.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"forms <token>"
+   -H Content-Type:application/json  
+   -X PUT 
+   -d '{
+  	"name": "<role-name>",
+  	"description": "<description>"
+ }' 
+   -v 
+   https://api.baasic.com/v1/<api-key>/roles/<role-id>/
+  ```   
 
 * * *
+
+
+
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
-

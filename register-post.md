@@ -5,7 +5,6 @@
 Asynchronously inserts new user account resource into the system, i.e. creates new user in the current application. 
 
 
-
 * * *
 ### *Parameters:*
 
@@ -19,8 +18,6 @@ Asynchronously inserts new user account resource into the system, i.e. creates n
  {
   "required": [
     "activationUrl",
-    "challengeIdentifier",
-    "challengeResponse",
     "confirmPassword",
     "email",
     "password",
@@ -140,6 +137,29 @@ Response contains result of the action.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Content-Type:application/json  
+   -X POST 
+   -d '{
+    "challengeIdentifier": "<challenge-identifier>",
+    "challengeResponse":"<challenge-response>",
+    "activationUrl": "<web-site-activation-url>",
+    "userName": "<username>",
+    "password": "<password>",
+    "confirmPassword": "<password>",
+    "email": "<email>"  
+ }' 
+  -v 
+   https://api.baasic.com/v1/<api-key>/register/
+  ```   
 
 * * *
 ### *Available Object Definitions:*
@@ -177,6 +197,8 @@ Response contains result of the action.
  }
 ```
 * * *
+
+
+
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
-

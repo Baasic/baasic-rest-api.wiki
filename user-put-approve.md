@@ -5,7 +5,6 @@
 Asynchronously updates user&#39;s account status to &quot;Approved&quot;, i.e. confirms the specified user as an adequate user. 
 
 
-
 * * *
 ### *Parameters:*
 
@@ -48,8 +47,26 @@ Asynchronously updates user&#39;s account status to &quot;Approved&quot;, i.e. c
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"forms <token>"
+   -H Content-Type:application/json  
+   -H Content-Length:0
+   -X PUT
+   -v 
+   https://api.baasic.com/v1/<api-key>/users/<username>/approve/
+  ```   
 
 * * *
+
+
+
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
-

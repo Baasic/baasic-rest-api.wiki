@@ -5,7 +5,6 @@
 Asynchronously retrieves article rating resources by specified article identifier and rating&#39;s author. 
 
 
-
 * * *
 ### *Parameters:*
 
@@ -107,7 +106,7 @@ Response contains result of the action.
    -H Accept:application/json 
    -X GET 
    -v 
-   https://api.baasic.com/v1/<api-key>/articles/<article-id>/users/<user-name>/ratings/?page=1&rpp=10&sort=dateUpdated|asc
+   https://api.baasic.com/v1/<api-key>/articles/<article-id>/users/<username>/ratings/?page=1&rpp=10&sort=dateUpdated|asc
   ```   
 
 * * *
@@ -212,6 +211,8 @@ Response contains result of the action.
  }
 ```
 * * *
+
+
+
 ### *Notes:* 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
-
