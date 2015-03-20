@@ -12,7 +12,8 @@ Asynchronously updates previously created dynamic resource.
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***resource*** - Required (object). A JSON object used to update specified dynamic resource. 
+- ***resource*** - Required (object). A JSON object used to update specified dynamic resource. JSON object is an unordered collection of zero or
+            more key/value pairs structured using the standard JSON syntax rules. 
 
 
 - ***id*** - Required (string). Id which uniquely identifies dynamic resource that needs to be updated. 

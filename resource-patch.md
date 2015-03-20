@@ -12,7 +12,8 @@ Asynchronously updates previously created dynamic resource with partial content.
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***resource*** - Required (object). Partial dynamic resource object used to update specified dynamic resource. 
+- ***resource*** - Required (object). JSON object used for partial update of specified dynamic resource. JSON object is an unordered collection of
+            zero or more key/value pairs structured using the standard JSON syntax rules. 
 
 
 - ***id*** - Required (string). Id which uniquely identifies dynamic resource that needs to be partially updated. 
@@ -66,6 +67,20 @@ Asynchronously updates previously created dynamic resource with partial content.
  }' 
    -v 
    https://api.baasic.com/v1/<api-key>/resources/<schema-name>/<resource-id>/
+  ```   
+
+
+***JSON***
+  
+ ```
+{
+    "id": "rgt6lsnziA7O9T8kW6skw3",
+    "description": "Dynamic Resource",
+    "tags": [
+      "Baasic",
+      "backend"
+    ]
+ }
   ```   
 
 * * *

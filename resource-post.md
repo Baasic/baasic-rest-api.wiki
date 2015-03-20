@@ -12,7 +12,8 @@ Asynchronously inserts new dynamic resource into the system.
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***resource*** - Required (object). A dynamic resource object that needs to be inserted into the system. 
+- ***resource*** - Required (object). A JSON object that needs to be inserted into the system as dynamic resource. JSON object is an unordered
+            collection of zero or more key/value pairs structured using the standard JSON syntax rules. 
 
 
 - ***schemaName*** - Required (string). Name of dynamic resource schema that needs to be updated with new dynamic resource. 
@@ -76,6 +77,21 @@ Response contains result of the action.
  }' 
    -v 
    https://api.baasic.com/v1/<api-key>/resources/<schema-name>/
+  ```   
+
+
+***JSON***
+  
+ ```
+{
+    "id": "rgt6lsnziA7O9T8kW6skw3",
+    "description": "Dynamic Resource",
+    "total": 10,
+    "tags": [
+      "Baasic",
+      "backend"
+    ]
+ }
   ```   
 
 * * *

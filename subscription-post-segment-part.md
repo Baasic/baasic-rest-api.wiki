@@ -20,8 +20,8 @@ Asynchronously subscribes the current user to a particular segment&#39;s resourc
 	- "article"
 	- "articletag"
 	- "article/archive"
-	- "article/publish"
 	- "article/publish/tag"
+	- "article/publish"
 
 
 
