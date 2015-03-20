@@ -23,8 +23,8 @@ Asynchronously unsubscribe the specified user from a particular segment&#39;s re
 	- "article"
 	- "articletag"
 	- "article/archive"
-	- "article/publish/tag"
 	- "article/publish"
+	- "article/publish/tag"
 
 
 

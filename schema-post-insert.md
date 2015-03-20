@@ -38,7 +38,8 @@ Asynchronously inserts new dynamic resource schema into the system.
       "type": "UID"
     },
     "schema": {
-      "type": "object"
+      "type": "object",
+      "description": "A JSON object which is used as declarative format for describing the structure of intended JSON data and for validating data against it."
     },
     "dateCreated": {
       "type": "ISO 8601 Format"
@@ -89,7 +90,8 @@ Response contains result of the action.
       "type": "UID"
     },
     "schema": {
-      "type": "object"
+      "type": "object",
+      "description": "A JSON object which is used as declarative format for describing the structure of intended JSON data and for validating data against it."
     },
     "dateCreated": {
       "type": "ISO 8601 Format"
@@ -161,6 +163,52 @@ Response contains result of the action.
  }' 
    -v 
    https://api.baasic.com/v1/<api-key>/schemas/
+  ```   
+
+
+***JSON***
+  
+ ```
+{
+    "description": "Dynamic Resource Schema Description",
+    "enforceSchemaValidation": false,
+    "name": "DynamicResourceSchema",
+    "ownerId": "av3g5IZCMqoIPwGq0DFv93",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "title": "Unique Identifier",
+          "readonly": true,
+          "hidden": true,
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "total": {
+          "type": "integer"
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "properties": {
+              
+            }
+          }
+        }
+      }
+    },
+    "dateCreated": "2015-03-20T12:27:52.4476573Z",
+    "dateUpdated": "2015-03-20T12:27:52.4476573Z",
+    "id": "PCTNOAmKaacwAgHX0FQBD2",
+    "_embedded": {
+      "owner": {
+        
+      }
+    }
+ }
   ```   
 
 * * *

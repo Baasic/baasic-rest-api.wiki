@@ -17,8 +17,8 @@ Asynchronously unsubscribe the current user from a whole segment.
 	- "article"
 	- "articletag"
 	- "article/archive"
-	- "article/publish/tag"
 	- "article/publish"
+	- "article/publish/tag"
 
 
 

@@ -89,7 +89,8 @@ Response contains result of the action.
           "type": "UID"
         },
         "schema": {
-          "type": "object"
+          "type": "object",
+          "description": "A JSON object which is used as declarative format for describing the structure of intended JSON data and for validating data against it."
         },
         "dateCreated": {
           "type": "ISO 8601 Format"
