@@ -168,7 +168,6 @@ Asynchronously updates previously created dynamic resource schema.
     "id": "PCTNOAmKaacwAgHX0FQBD2",
     "_embedded": {
       "owner": {
-        
       }
     }
  }

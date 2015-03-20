@@ -204,8 +204,7 @@ Response contains result of the action.
     "dateUpdated": "2015-03-20T12:27:52.4476573Z",
     "id": "PCTNOAmKaacwAgHX0FQBD2",
     "_embedded": {
-      "owner": {
-        
+      "owner": {  
       }
     }
  }

@@ -20,8 +20,8 @@ Asynchronously checks if the current user is subscribed to a particular segment&
 	- "article"
 	- "articletag"
 	- "article/archive"
-	- "article/publish"
 	- "article/publish/tag"
+	- "article/publish"
 
 
 

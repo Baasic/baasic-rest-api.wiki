@@ -20,8 +20,8 @@ Asynchronously unsubscribe the current user from a particular segment&#39;s reso
 	- "article"
 	- "articletag"
 	- "article/archive"
-	- "article/publish"
 	- "article/publish/tag"
+	- "article/publish"
 
 
 
