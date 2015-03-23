@@ -68,15 +68,15 @@ Asynchronously handles authentication request according to the specified login t
 
 
 ### *Notes:* 
--  
-             ***Login Types:***
-            
-             1. Oauth - allows third-party access to the Baasic resources without sharing login credentials and
-             2. Forms - requires login credentials for access to the Baasic resources.
-            
-             ***Login Options:***
-            
-             1. Session - user gets non session cookie with a timeout and
-             2. Sliding - user gets session cookie with a timeout and sliding expiration renewal.
-              
+-  ***Login Types:***
+  
+   1. Oauth - allows third-party access to the Baasic resources without sharing login credentials and
+   2. Forms - requires login credentials for access to the Baasic resources.
+  
+   ***Login Options:***
+  
+   1. Session - user gets token which expires within a time period designated by the system and
+   2. Sliding - user gets session cookie with a timeout and sliding expiration renewal; with each successful client request timeout period restarts.
+   
+   Once the token has reached a timeout, all subsequent API requests will result in a response code. A code of 401 indicates an expired, i.e. invalid token. To perform an user authentication the client request must include token and session identifier when using the "Sliding" option. Note that both options can be used in combination. 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 

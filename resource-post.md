@@ -73,8 +73,8 @@ Response contains result of the action.
    -H Content-Type:application/json  
    -X POST 
    -d '{
-          "description": "value"
- }' 
+  	"description": "value"
+   }' 
    -v 
    https://api.baasic.com/v1/<api-key>/resources/<schema-name>/
   ```   

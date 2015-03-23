@@ -2,7 +2,7 @@
 ## PUT : {apiKey}/applications/activate 
 
 ### *Description:* 
-Asynchronously activates specified application resource. 
+Asynchronously activates previously created application resource. 
 
 
 * * *

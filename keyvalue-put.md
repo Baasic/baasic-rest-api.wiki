@@ -92,7 +92,7 @@ Asynchronously updates previously created key value resource.
    -d '{
   	"key": "my-key",
   	"value": "my-value"
- }' 
+   }' 
    -v 
    https://api.baasic.com/v1/<api-key>/key-values/<key>/
   ```   

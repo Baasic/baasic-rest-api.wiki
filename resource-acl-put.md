@@ -118,15 +118,15 @@ Response contains result of the action.
    -H Accept:application/json 
    -X PUT
    -d '[
-    {
-      "actionId": "<action-id>",
-      "roleId": "<role-id>"
-    },
-    {
-      "actionId": "<action-id>",
-      "userId": "<user-id>"
-    }
-  ]' 
+  	  {
+  		"actionId": "<action-id>",
+  		"roleId": "<role-id>"
+  	  },
+  	  {
+  		"actionId": "<action-id>",
+  		"userId": "<user-id>"
+  	  }
+   ]' 
   -v 
    https://api.baasic.com/v1/<api-key>/resources/<schema-name>/<resource-id>/permissions/
   ```   

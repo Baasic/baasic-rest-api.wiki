@@ -149,14 +149,14 @@ Response contains result of the action.
    -H Content-Type:application/json  
    -X POST 
    -d '{
-    "challengeIdentifier": "<challenge-identifier>",
-    "challengeResponse":"<challenge-response>",
-    "activationUrl": "<web-site-activation-url>",
-    "userName": "<username>",
-    "password": "<password>",
-    "confirmPassword": "<password>",
-    "email": "<email>"  
- }' 
+  	"challengeIdentifier": "<challenge-identifier>",
+  	"challengeResponse":"<challenge-response>",
+  	"activationUrl": "<web-site-activation-url>",
+  	"userName": "<username>",
+  	"password": "<password>",
+  	"confirmPassword": "<password>",
+  	"email": "<email>"  
+   }' 
   -v 
    https://api.baasic.com/v1/<api-key>/register/
   ```   

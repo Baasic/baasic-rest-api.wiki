@@ -167,20 +167,20 @@ Response contains result of the action.
    -H Accept:application/json 
    -X POST
    -d '{
-      "actions": [
-          {
-              "id":"<action-id>",
-              "abrv": "Create"
-          },
-          {
-              "id":"<action-id>",
-              "abrv": "Update"
-          }
-  ],
-      "section": "<section-name>",
-      "role": "<role-name>",
-      "userName": "<username>"
- }' 
+  	"actions": [
+  		{
+  			"id":"<action-id>",
+  			"abrv": "Create"
+  		},
+  		{
+  			"id":"<action-id>",
+  			"abrv": "Update"
+  		}
+  	],
+  	"section": "<section-name>",
+  	"role": "<role-name>",
+  	"userName": "<username>"
+   }' 
   -v 
    https://api.baasic.com/v1/<api-key>/permissions/
   ```   

@@ -97,7 +97,7 @@ Asynchronously updates previously created value set item resource.
    -d '{
   	"setName": "my-set",
   	"value": "my-new-value-3"
- }' 
+   }' 
    -v 
    https://api.baasic.com/v1/<api-key>/value-sets/<set-id>/items/<value>/
   ```   

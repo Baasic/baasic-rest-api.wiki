@@ -64,7 +64,7 @@ Asynchronously updates previously created dynamic resource with partial content.
    -X PATCH 
    -d '{
   	"description": "value"
- }' 
+   }' 
    -v 
    https://api.baasic.com/v1/<api-key>/resources/<schema-name>/<resource-id>/
   ```   

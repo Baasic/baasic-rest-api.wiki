@@ -78,7 +78,7 @@ Asynchronously refreshes previously created authentication token.
    -d '{
       "token": "<token>",
       "type": "<token-type>"
- }'
+   }'
    -v 
    https://api.baasic.com/v1/<api-key>/login/
   ```   

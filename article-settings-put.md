@@ -177,7 +177,7 @@ Asynchronously updates previously established article settings.
   	"uploadNotifyRequireModeration": false,
   	"uploadNotifyRequireModerationCC": "",
   	"uploadRequireModeration": false
- }' 
+   }' 
    -v 
    https://api.baasic.com/v1/<api-key>/article-settings/<api-key>/
   ```   

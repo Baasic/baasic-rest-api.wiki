@@ -115,9 +115,9 @@ Response contains result of the action.
    -H Content-Type:application/json  
    -X POST 
    -d '{
-    "tag":"my-tag",
-    "slug", "my-tag"  
- }' 
+  	"tag":"my-tag",
+  	"slug", "my-tag"  
+   }' 
    -v 
    https://api.baasic.com/v1/<api-key>/article-tags/
   ```   

@@ -91,7 +91,7 @@ Asynchronously updates previously created value set resource.
    -d '{
   	"name": "my-set",
   	"description": "My Value Set"
- }' 
+   }' 
    -v 
    https://api.baasic.com/v1/<api-key>/value-sets/<set-id>/
   ```   

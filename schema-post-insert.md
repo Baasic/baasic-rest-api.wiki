@@ -160,7 +160,7 @@ Response contains result of the action.
   	"name": "myschema",
   	"description": "My Schema",
   	"enforceSchemaValidation": true
- }' 
+   }' 
    -v 
    https://api.baasic.com/v1/<api-key>/schemas/
   ```   

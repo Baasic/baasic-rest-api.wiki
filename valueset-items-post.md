@@ -124,7 +124,7 @@ Response contains result of the action.
    -d '{
   	"setName": "my-set",
   	"value": "my-value-3"
- }' 
+   }' 
    -v 
    https://api.baasic.com/v1/<api-key>/value-sets/<set-id>/items/
   ```   

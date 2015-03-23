@@ -72,9 +72,9 @@ Asynchronously updates user&#39;s password selection.
    -H Content-Type:application/json  
    -X PUT 
    -d '{
-    "passwordRecoveryToken": "<token>",
-    "newPassword": "<password>"
- }'
+  	"passwordRecoveryToken": "<token>",
+  	"newPassword": "<password>"
+   }'
    -v 
    https://api.baasic.com/v1/<api-key>/recover-password/
   ```   

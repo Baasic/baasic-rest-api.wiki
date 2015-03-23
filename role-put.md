@@ -91,7 +91,7 @@ Asynchronously updates previously created role resource.
    -d '{
   	"name": "<role-name>",
   	"description": "<description>"
- }' 
+   }' 
    -v 
    https://api.baasic.com/v1/<api-key>/roles/<role-id>/
   ```   

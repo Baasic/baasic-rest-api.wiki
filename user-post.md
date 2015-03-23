@@ -170,13 +170,13 @@ Response contains result of the action.
    -H Content-Type:application/json  
    -X POST 
    -d '{
-    "userName": "<username>",
-    "password": "<password>",
-    "confirmPassword": "<password>",
-    "email": "<email>",
-    "autoCreatePassword": "false",
-    "sendEmailNotification": "true"
- }' 
+  	"userName": "<username>",
+  	"password": "<password>",
+  	"confirmPassword": "<password>",
+  	"email": "<email>",
+  	"autoCreatePassword": "false",
+  	"sendEmailNotification": "true"
+   }' 
   -v 
    https://api.baasic.com/v1/<api-key>/users/
   ```   

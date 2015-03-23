@@ -110,9 +110,9 @@ Asynchronously updates previously created article rating resource.
    -H Content-Type:application/json  
    -X PUT 
    -d '{
-    "userId": "<user-id>",
-    "rating": "15"
- }' 
+  	"userId": "<user-id>",
+  	"rating": "15"
+   }' 
    -v 
    https://api.baasic.com/v1/<api-key>/articles/<article-id>/ratings/<rating-id>/
   ```   

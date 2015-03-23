@@ -114,7 +114,7 @@ Asynchronously updates previously created application resource.
   	"isActive": true,
   	"mailFromAddress": "myApp@domain.com",
   	"origins": []
- }' 
+   }' 
    -v 
    https://api.baasic.com/v1/<api-key>/applications/
   ```   

@@ -7,6 +7,9 @@
 * **versions**
   * [GET] (version-get-applications)
 
+* **system-versions**
+  * [GET] (version-get)
+
 * **applications**
   * [DELETE] (applications-delete)
   * [GET] (applications-get)

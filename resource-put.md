@@ -67,9 +67,9 @@ Asynchronously updates previously created dynamic resource.
    -H Content-Type:application/json  
    -X PUT 
    -d '{
-          "id": "<resource-id>",
-  	    "description": "value"
- }' 
+  	"id": "<resource-id>",
+  	"description": "value"
+   }' 
    -v 
    https://api.baasic.com/v1/<api-key>/resources/<schema-name>/<resource-id>/
   ```   

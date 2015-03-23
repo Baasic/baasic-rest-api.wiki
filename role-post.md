@@ -84,7 +84,7 @@ Asynchronously inserts new role resource into the system.
    -d '{
   	"name": "<role-name>",
   	"description": "<description>"
- }' 
+   }' 
    -v 
    https://api.baasic.com/v1/<api-key>/roles/
   ```   

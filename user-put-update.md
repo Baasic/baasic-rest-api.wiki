@@ -114,15 +114,15 @@ Asynchronously updates previously created user resource.
    -H Content-Type:application/json  
    -X PUT 
    -d '{
-    "userName": "<username>",
-    "email": "<email>",
-    "isApproved": "true",
-    "isLockedOut": "false",
-    "creationDate": "<date>",
-    "roles": [
-      "Users"
-  ]
- }' 
+  	"userName": "<username>",
+  	"email": "<email>",
+  	"isApproved": "true",
+  	"isLockedOut": "false",
+  	"creationDate": "<date>",
+  	"roles": [
+  		"Users"
+  	]
+   }' 
   -v 
    https://api.baasic.com/v1/<api-key>/users/<username>/
   ```   

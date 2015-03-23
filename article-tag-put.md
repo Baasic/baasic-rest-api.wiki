@@ -124,7 +124,7 @@ Response contains result of the action.
    -d '{
   	"tag": "my-new-tag",	
       "slug": "my-new-tag"
- }' 
+   }' 
    -v 
    https://api.baasic.com/v1/<api-key>/article-tags/<tag-id>/
   ```   

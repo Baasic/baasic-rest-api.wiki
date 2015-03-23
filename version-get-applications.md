@@ -35,6 +35,20 @@ Asynchronous operation containing versions of all Baasic modules.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+    -H Accept:application/json 
+    -X GET 
+    -v 
+    https://api.baasic.com/v1/<api-key>/versions/
+  ```   
 
 * * *
 

@@ -75,7 +75,7 @@ Asynchronously deletes previously created authentication token from the system r
    -d '{
       "token": "<token>",
       "type": "<token-type>"
- }'
+   }'
    -v 
    https://api.baasic.com/v1/<api-key>/login/
   ```   

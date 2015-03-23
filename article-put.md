@@ -133,16 +133,18 @@ Asynchronously updates previously created article resource.
   	"slug": "my-article",
   	"status": 1,
   	"allowComments": "true",
-      "content": "my article content",
-  	"tags": [{
-  		"tag": "my-tag-1",
-  		"slug": "my-tag-1"
-  	},
-  	{
-  		"tag": "my-tag-2",
-  		"slug": "my-tag-2"
-  	}]
- }' 
+  	"content": "my article content",
+  	"tags": [
+  		{
+  			"tag": "my-tag-1",
+  			"slug": "my-tag-1"
+  		},
+  		{
+  			"tag": "my-tag-2",
+  			"slug": "my-tag-2"
+  		}
+  	]
+   }' 
    -v 
    https://api.baasic.com/v1/<api-key>/articles/<article-id>/
   ```   

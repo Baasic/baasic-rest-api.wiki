@@ -152,9 +152,9 @@ Response contains result of the action.
    -H Content-Type:application/json  
    -X POST 
    -d '{
-    "userId": "<user-id>",
-    "rating": "10"
- }' 
+  	"userId": "<user-id>",
+  	"rating": "10"
+   }' 
    -v 
    https://api.baasic.com/v1/<api-key>/articles/<article-id>/ratings/
   ```   

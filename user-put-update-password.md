@@ -89,9 +89,9 @@ Asynchronously updates user&#39;s password selection.
    -H Content-Type:application/json  
    -X PUT 
    -d '{
-    "sendMailNotification": "true",
-    "newPassword": "<password>"
- }'
+  	"sendMailNotification": "true",
+  	"newPassword": "<password>"
+   }'
    -v 
    https://api.baasic.com/v1/<api-key>/users/<username>/change-password/
   ```   

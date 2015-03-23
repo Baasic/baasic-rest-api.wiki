@@ -58,7 +58,7 @@ Asynchronously generates dynamic resource schema from the specified JSON object.
   	"my-prop-1": "my-value-1",
   	"my-prop-2": "my-value-2",
   	"my-prop-3": "my-value-3"	
- }' 
+   }' 
    -v 
    https://api.baasic.com/v1/<api-key>/schemas/generate/
   ```   
