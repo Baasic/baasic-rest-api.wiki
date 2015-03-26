@@ -166,7 +166,7 @@
 
 
 
-### Dynamic Resources Module
+### Dynamic Resource Module
 
 * **schemas**
   * [DELETE] (schema-delete)
