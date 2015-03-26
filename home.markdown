@@ -8,10 +8,10 @@ Baasic back-end contains various built-in modules that can be easily consumed th
 
 * [Core](../wikis/_sidebar#core)
 * [Membership](../wikis/_sidebar#membership)
-* [Key Value Module](../wikis/_sidebar#key-value)
-* [Value Set Module](../wikis/_sidebar#value-set)
-* [Dynamic Resources Module](../wikis/_sidebar#dynamic-type)
-* [Article Module](../wikis/_sidebar#article)
+* [Key Value Module](../wikis/_sidebar#key-value-module)
+* [Value Set Module](../wikis/_sidebar#value-set-module)
+* [Article Module](../wikis/_sidebar#article-module)
+* [Dynamic Resources Module](../wikis/_sidebar#dynamic-resource-module)
 
 ## Supported features
 
