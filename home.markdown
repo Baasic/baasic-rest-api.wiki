@@ -17,7 +17,7 @@ Baasic back-end contains various built-in modules that can be easily consumed th
 
 This section will describe what features are supported on all REST API end-points.
 
-### HTTP formats support 
+### HTTP format support 
 - JSON (application/json)
 - HAL JSON (application/hal+json)
 
@@ -36,19 +36,19 @@ Resources returned from Baasic in HAL format look similar to this:
     "id": "kZyiWLUzz8dqAjHiO1gxXK",
     "_links": {
         "self": {
-            "href": "https://api.baasic.local/v1/app-id/key-values/my-key",
+            "href": "https://api.baasic.com/v1/<api-key>/key-values/<key>",
             "templated": false
         },
         "post": {
-            "href": "http://api.baasic.local/v1/app-id/key-values",
+            "href": "https://api.baasic.com/v1/<api-key>/key-values",
             "templated": false
         },
         "put": {
-            "href": "http://api.baasic.local/v1/app-id/key-values/my-key",
+            "href": "https://api.baasic.com/v1/<api-key>/key-values/<key>",
             "templated": false
         },
         "delete": {
-            "href": "http://api.baasic.local/v1/app-id/key-values/my-key",
+            "href": "https://api.baasic.com/v1/<api-key>/key-values/<key>",
             "templated": false
         }
     },
@@ -104,8 +104,8 @@ To define what fields are returned from the REST API _fields_ query parameter sh
 
 	**Note:** This type of search is case-sensitive.
 
-2. In contrast to the BQL search, *Phrase Search* should contain expected resource property. Only
-resource whose property matches the search keyword will be listed. 
+2. In contrast to the BQL search, *Phrase Search* should contain expected search keywords. Only
+resource containing the search keywords will be listed. 
 
 	**Notes:** 
     - This type of search is case-insensitive;
