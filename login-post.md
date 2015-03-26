@@ -69,12 +69,12 @@ Asynchronously handles authentication request and issues access token using the 
 
 
 ### *Notes:* 
--  *** Login Types:***
+-  ***Login Types:***
   
    1. Oauth - uses bearer token scheme and
    2. Forms - uses forms token scheme.
   
-   *** Login Options:***
+   ***Login Options:***
   
    1. Session - creates token with token session id and sets cookie with same token session id. If request is missing token
       session id cookie, a request token will be considered as invalid. This option is mostly useful in
