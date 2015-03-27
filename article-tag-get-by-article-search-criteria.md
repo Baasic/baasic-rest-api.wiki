@@ -22,7 +22,7 @@ Asynchronously retrieves article tag resources by specified search criteria.
 - ***rpp*** - Optional (integer). A value used to limit the size of result set per page. 
 
 
-- ***page*** - Optional (integer). A value used to set the page size, i.e. to retrieve certain article tag subset from the storage. 
+- ***page*** - Optional (integer). A value used to set the page number, i.e. to retrieve certain article tag subset from the storage. 
 
 
 - ***searchQuery*** - Optional (string). A string value used to identify article tag resources using the phrase search. 

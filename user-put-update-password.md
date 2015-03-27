@@ -41,7 +41,7 @@ Asynchronously updates user&#39;s password selection.
 
 ```
 
-- ***username*** - Required (string). A login name which uniquely identifies an application user whose password selection needs to be updated. 
+- ***username*** - Required (string). A username which uniquely identifies an application user whose password selection needs to be updated. 
 
 
 * * *

@@ -18,10 +18,10 @@ Asynchronously subscribes the specified user to a whole segment.
 - ***segment*** - Required (string). Segment is convention based name for parts of the system, modules, cross-cutting modules, etc. This value
             will uniquely identify segment that specified user needs to be subscribed to.  Supported values are:  
 	- "article"
-	- "articletag"
 	- "article/archive"
-	- "article/publish/tag"
 	- "article/publish"
+	- "article/publish/tag"
+	- "articletag"
 
 
 

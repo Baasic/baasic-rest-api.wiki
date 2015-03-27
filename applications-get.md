@@ -2,7 +2,7 @@
 ## GET : {apiKey}/applications 
 
 ### *Description:* 
-Asynchronously retrieves previously created application resource from the system. 
+Asynchronously retrieves application settings of the specified application. 
 
 
 * * *

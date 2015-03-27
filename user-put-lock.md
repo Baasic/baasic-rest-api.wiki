@@ -13,7 +13,7 @@ Asynchronously updates user&#39;s activity status to &quot;Locked&quot;, i.e. pr
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***username*** - Required (string). A login name which uniquely identifies an application user whose login credentials need to be locked. 
+- ***username*** - Required (string). A username which uniquely identifies an application user whose login credentials need to be locked. 
 
 
 * * *

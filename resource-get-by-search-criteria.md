@@ -23,7 +23,7 @@ Asynchronously retrieves previously created dynamic resources from the system.
 - ***rpp*** - Optional (integer). A value used to limit the size of result set per page. 
 
 
-- ***page*** - Optional (integer). A value used to set the page size, i.e. to retrieve certain dynamic resource subset from the storage. 
+- ***page*** - Optional (integer). A value used to set the page number, i.e. to retrieve certain dynamic resource subset from the storage. 
 
 
 - ***searchQuery*** - Optional (string). A string referencing dynamic resource properties using the phrase or BQL (Baasic Query Language) search. 

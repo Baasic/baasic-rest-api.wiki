@@ -69,4 +69,7 @@ Asynchronously activates user account using the activation token.
 
 
 ### *Notes:* 
+-  Activation token will expire after a time period designated by the system. Once the token has reached a
+  timeout, all subsequent account activation requests will result in a response code 401 which indicates an
+  expired, i.e. invalid token. 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 

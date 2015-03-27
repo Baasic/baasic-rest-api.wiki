@@ -13,11 +13,11 @@ Asynchronously retrieves access action resource from the system.
 
 
 - ***id*** - Required (string). An access action abbreviation which uniquely identifies access action resource that needs to be retrieved.  Supported values are:  
-	- "Update"
 	- "Create"
 	- "Delete"
 	- "Full"
 	- "Read"
+	- "Update"
 
 
 
@@ -93,4 +93,6 @@ Response contains result of the action.
 
 
 ### *Notes:* 
+-  To manage ACL permissions “Full” access action should be granted. "Full" access action overrides the
+  object-level ACL permissions granting you unrestricted access to end-point and object-level resources. 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 

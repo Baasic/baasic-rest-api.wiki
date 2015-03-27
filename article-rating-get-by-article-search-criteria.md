@@ -22,7 +22,7 @@ Asynchronously retrieves article rating resources by specified search criteria.
 - ***rpp*** - Optional (integer). A value used to limit the size of result set per page. 
 
 
-- ***page*** - Optional (integer). A value used to set the page size, i.e. to retrieve certain article rating subset from the storage. 
+- ***page*** - Optional (integer). A value used to set the page number, i.e. to retrieve certain article rating subset from the storage. 
 
 
 - ***articleId*** - Required (string). Article slug or id which uniquely identifies article whose rating resources need to be retrieved. 

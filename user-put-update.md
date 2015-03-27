@@ -66,7 +66,7 @@ Asynchronously updates previously created user resource.
 
 ```
 
-- ***username*** - Required (string). A login name which uniquely identifies an application user whose account information needs to be updated. 
+- ***username*** - Required (string). A username which uniquely identifies an application user whose account information needs to be updated. 
 
 
 * * *

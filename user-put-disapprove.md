@@ -2,8 +2,7 @@
 ## PUT : {apiKey}/users/{username}/disapprove 
 
 ### *Description:* 
-Asynchronously updates user&#39;s account status to &quot;Disapproved&quot;, i.e. refutes the specified user as an
-            adequate user. 
+Asynchronously updates user&#39;s account status to &quot;Disapproved&quot;, i.e. refutes the specified user. 
 
 
 * * *
@@ -13,7 +12,7 @@ Asynchronously updates user&#39;s account status to &quot;Disapproved&quot;, i.e
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***username*** - Required (string). A login name which uniquely identifies an application user whose account needs to be verified. 
+- ***username*** - Required (string). A username which uniquely identifies an application user whose account needs to be verified. 
 
 
 * * *

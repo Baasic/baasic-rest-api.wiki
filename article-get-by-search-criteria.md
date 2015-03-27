@@ -22,16 +22,16 @@ Asynchronously retrieves article resources that match the specified criteria.
 - ***rpp*** - Optional (integer). A value used to limit the size of result set per page. 
 
 
-- ***page*** - Optional (integer). A value used to set the page size, i.e. to retrieve certain article subset from the storage. 
+- ***page*** - Optional (integer). A value used to set the page number, i.e. to retrieve certain article subset from the storage. 
 
 
 - ***tags*** - Optional (string). A value used to restrict the search to article resources with these tags. Multiple tags should be comma separated. 
 
 
 - ***statuses*** - Optional (string). Comma separated list of article statuses that specify where search should be done.  Supported values are:  
+	- "Archive"
 	- "Draft"
 	- "Published"
-	- "Archive"
 
 
 

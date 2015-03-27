@@ -22,7 +22,7 @@ Asynchronously retrieves dynamic resource schema that match the specified criter
 - ***rpp*** - Optional (integer). A value used to limit the size of result set per page. 
 
 
-- ***page*** - Optional (integer). A value used to set the page size, i.e. to retrieve certain dynamic schema subset from the storage. 
+- ***page*** - Optional (integer). A value used to set the page number, i.e. to retrieve certain dynamic schema subset from the storage. 
 
 
 - ***searchQuery*** - Optional (string). A string referencing dynamic schema properties using the phrase or BQL (Baasic Query Language) search. 

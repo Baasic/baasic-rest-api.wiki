@@ -22,7 +22,7 @@ Asynchronously retrieves previously created article rating resource by specified
 - ***rpp*** - Optional (integer). A value used to limit the size of result set per page. 
 
 
-- ***page*** - Optional (integer). A value used to set the page size, i.e. to retrieve certain article rating subset from the storage. 
+- ***page*** - Optional (integer). A value used to set the page number, i.e. to retrieve certain article rating subset from the storage. 
 
 
 - ***username*** - Required (string). Username which uniquely identifies a user which has created an article rating. 

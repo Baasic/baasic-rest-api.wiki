@@ -60,4 +60,6 @@ Asynchronously deletes previously created application resource from the system.
 
 
 ### *Notes:* 
+-  Application deletion will result in the loss of all application data which is irreversible. Therefore, for
+  security reasons, this action can only be performed by account owner. 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 

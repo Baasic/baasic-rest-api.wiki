@@ -2,7 +2,7 @@
 ## GET : {apiKey}/login 
 
 ### *Description:* 
-Asynchronously retrieves the account information of the user who is currently logged in. 
+Asynchronously retrieves the application account information of the user who is currently logged in. 
 
 
 * * *

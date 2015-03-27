@@ -16,10 +16,10 @@ Asynchronously deletes ACL policy assigned to the specified user and dynamic res
 
 
 - ***accessAction*** - Required (string). Action abbreviation which identifies ACL policy assigned to the specified user and dynamic resource.  Supported values are:  
-	- "Update"
 	- "Create"
 	- "Delete"
 	- "Read"
+	- "Update"
 
 
 

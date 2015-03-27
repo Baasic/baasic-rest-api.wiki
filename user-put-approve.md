@@ -2,7 +2,7 @@
 ## PUT : {apiKey}/users/{username}/approve 
 
 ### *Description:* 
-Asynchronously updates user&#39;s account status to &quot;Approved&quot;, i.e. confirms the specified user as an adequate user. 
+Asynchronously updates user&#39;s account status to &quot;Approved&quot;, i.e. confirms the specified user. 
 
 
 * * *
@@ -12,7 +12,7 @@ Asynchronously updates user&#39;s account status to &quot;Approved&quot;, i.e. c
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***username*** - Required (string). A login name which uniquely identifies an application user whose account needs to be verified. 
+- ***username*** - Required (string). A username which uniquely identifies an application user whose account needs to be verified. 
 
 
 * * *

@@ -19,24 +19,11 @@ Asynchronously retrieves access policy resources that match the specified search
             available properties, see the JSON representation of access policy object under the Response Codes section. 
 
 
-- ***searchQuery*** - Optional (string). A string value used to identify access action resources using the phrase search. 
+- ***searchQuery*** - Optional (string). A string value used to identify access policy resources using the phrase search. 
 
 
 - ***sectionAbrv*** - Required (string). Section abbreviation which identifies part of the application for which security privileges can be retrieved
-            and managed.  Supported values are:  
-	- "MediaVault"
-	- "ApplicationSettings"
-	- "ArticleRatingModule"
-	- "ValueSetStore"
-	- "ArticleModule"
-	- "ArticleArchiveModule"
-	- "KeyValueStore"
-	- "ResourceSchema"
-	- "MediaCenterSecurity"
-	- "Roles"
-	- "MediaCenter"
-	- "Users"
-
+            and managed. 
 
 
 * * *
@@ -195,10 +182,22 @@ Response contains result of the action.
 
 
 ### *Notes:* 
+-  To manage ACL permissions “Full” access action should be granted. "Full" access action overrides the
+  object-level ACL permissions granting you unrestricted access to end-point and object-level resources. 
+- sectionAbrv  
+	- "ApplicationSettings"
+	- "ArticleArchiveModule"
+	- "ArticleModule"
+	- "ArticleRatingModule"
+	- "KeyValueStore"
+	- "ResourceSchema"
+	- "Roles"
+	- "Users"
+	- "ValueSetStore"
 - System supports the following access actions:  
-	- "Update"
 	- "Create"
 	- "Delete"
 	- "Full"
 	- "Read"
+	- "Update"
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 

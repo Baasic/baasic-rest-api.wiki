@@ -12,7 +12,7 @@ Asynchronously checks if specified user exists in the system.
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***username*** - Required (string). A login name which uniquely identifies an application user. 
+- ***username*** - Required (string). A username which uniquely identifies an application user. 
 
 
 * * *

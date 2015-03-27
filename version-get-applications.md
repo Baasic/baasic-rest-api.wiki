@@ -6,7 +6,8 @@ Asynchronously retrieves current versions of all Baasic modules.
 
 * * *
 ### *Returns:*
-Asynchronous operation containing versions of all Baasic modules. 
+Asynchronous operation containing versions of all installed Baasic modules and their versions for the
+  specified application. 
 
 * * *
 ### *Parameters:*

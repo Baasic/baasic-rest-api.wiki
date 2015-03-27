@@ -12,7 +12,7 @@ Asynchronously deletes previously created user resource from the system.
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***username*** - Required (string). A login name which uniquely identifies an application user whose account needs to be deleted. 
+- ***username*** - Required (string). A username which uniquely identifies an application user whose account needs to be deleted. 
 
 
 * * *

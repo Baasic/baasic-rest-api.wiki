@@ -22,7 +22,7 @@ Asynchronously retrieves user resources that match the specified criteria.
 - ***rpp*** - Optional (integer). A value used to limit the size of result set per page. 
 
 
-- ***page*** - Optional (integer). A value used to set the page size, i.e. to retrieve certain user subset from the storage. 
+- ***page*** - Optional (integer). A value used to set the page number, i.e. to retrieve certain user subset from the storage. 
 
 
 - ***searchQuery*** - Optional (string). A string referencing user properties using the phrase or BQL (Baasic Query Language) search. 

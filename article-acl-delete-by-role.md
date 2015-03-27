@@ -16,10 +16,10 @@ Asynchronously deletes ACL policy assigned to the specified role and article res
 
 
 - ***accessAction*** - Required (string). Action abbreviation which identifies ACL policy assigned to the specified role and article resource.  Supported values are:  
-	- "Update"
 	- "Create"
 	- "Delete"
 	- "Read"
+	- "Update"
 
 
 

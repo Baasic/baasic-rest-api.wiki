@@ -16,29 +16,16 @@ Asynchronously deletes an access policy assigned to the specified role and secti
 
 
 - ***actionAbrv*** - Required (string). An action abbreviation which identifies access policy assigned to the specified role and section.  Supported values are:  
-	- "Update"
 	- "Create"
 	- "Delete"
 	- "Full"
 	- "Read"
+	- "Update"
 
 
 
 - ***sectionAbrv*** - Required (string). Section abbreviation which identifies part of the application for which security privileges can be retrieved
-            and managed.  Supported values are:  
-	- "MediaVault"
-	- "ApplicationSettings"
-	- "ArticleRatingModule"
-	- "ValueSetStore"
-	- "ArticleModule"
-	- "ArticleArchiveModule"
-	- "KeyValueStore"
-	- "ResourceSchema"
-	- "MediaCenterSecurity"
-	- "Roles"
-	- "MediaCenter"
-	- "Users"
-
+            and managed. 
 
 
 * * *
@@ -85,4 +72,16 @@ Asynchronously deletes an access policy assigned to the specified role and secti
 
 
 ### *Notes:* 
+-  To manage ACL permissions “Full” access action should be granted. "Full" access action overrides the
+  object-level ACL permissions granting you unrestricted access to end-point and object-level resources. 
+- sectionAbrv  
+	- "ApplicationSettings"
+	- "ArticleArchiveModule"
+	- "ArticleModule"
+	- "ArticleRatingModule"
+	- "KeyValueStore"
+	- "ResourceSchema"
+	- "Roles"
+	- "Users"
+	- "ValueSetStore"
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 

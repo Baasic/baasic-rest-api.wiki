@@ -15,7 +15,7 @@ Asynchronously retrieves previously created user resource from the system.
 - ***embed*** - Optional (string). Comma separated list of resources to be contained within the current representation. 
 
 
-- ***username*** - Required (string). A login name which uniquely identifies an application user whose account information needs to be retrieved. 
+- ***username*** - Required (string). A username which uniquely identifies an application user whose account information needs to be retrieved. 
 
 
 * * *

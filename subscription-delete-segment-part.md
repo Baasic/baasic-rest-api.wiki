@@ -18,10 +18,10 @@ Asynchronously unsubscribe the current user from a particular segment&#39;s reso
 - ***segment*** - Required (string). Segment is convention based name for parts of the system, modules, cross-cutting modules, etc. This value
             will uniquely identify segment whose resource subscription needs to be updated.  Supported values are:  
 	- "article"
-	- "articletag"
 	- "article/archive"
-	- "article/publish/tag"
 	- "article/publish"
+	- "article/publish/tag"
+	- "articletag"
 
 
 
