@@ -1,6 +1,6 @@
 # Baasic REST API
 
-Baasic REST API Documentation provides detailed information for all Baasic [REST API](https://api.baasic.com/vX/) end-points.
+Baasic REST API Documentation provides detailed information for all Baasic [REST API](https://api.baasic.com/v1/) end-points.
 
 ## Baasic Modules
 
@@ -12,6 +12,7 @@ Baasic back-end contains various built-in modules that can be easily consumed th
 * [Value Set Module](../wikis/_sidebar#value-set-module)
 * [Article Module](../wikis/_sidebar#article-module)
 * [Dynamic Resources Module](../wikis/_sidebar#dynamic-resource-module)
+* [Subscription System](../wikis/_sidebar#subscription-system)
 
 ## Supported features
 
