@@ -21,7 +21,7 @@ This section will describe what features are supported on all REST API end-point
 - JSON (application/json)
 - HAL JSON (application/hal+json)
 
-It's important to know that Baasic supports and recommends HAL+JSON format as default one. Baasic SDKs will have HAL+JSON set as default http format for the back-end communication. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html).  
+It's important to know that Baasic supports and recommends HAL+JSON format as default. Baasic SDKs will have HAL+JSON set as default HTTP format for communication with the back-end. For more details on the HAL+JSON conventions, please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html).
 
 ### HAL 
 
@@ -56,7 +56,7 @@ Resources returned from Baasic in HAL format look similar to this:
 }
 ```
 
-The preferred way of accessing Bassic back-end is through use of HAL links. To manually access the predefined links one should use *_links* property from the returned resource:
+HAL links are preferred way to access Bassic back-end. To manually access the predefined links, one should use *_links* property from the returned resource:
 
 ```javascript
 _links.put.href
@@ -65,7 +65,7 @@ _links.delete.href
 
 ### Embeds
 
-To reduce the number of round-trips to back-end embeds can be used, available embeds can be found in the *_embedded* property in case of HAL+JSON format or in the object itself in case of JSON and they look similar to this:
+To reduce the number of round-trips to back-end, embeds can be used. Available embeds can be found in the *_embedded* property in case of HAL+JSON format, or in the object itself in case of JSON. They look similar to this:
 
 _HAL+JSON_
 ```javascript
@@ -91,7 +91,7 @@ _JSON_
 
 ### Fields
 
-To define what fields are returned from the REST API _fields_ query parameter should be used. Comma separate the field names that should be returned and note that dot notation is supported for embedded resources. 
+To define what fields should be returned from the REST API, _fields_ query parameter should be used. Comma separate the field names and note that dot notation is supported for embedded resources. 
 
 ### Allowed Search Types
 
