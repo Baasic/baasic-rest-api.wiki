@@ -1,6 +1,6 @@
 # Baasic REST API
 
-Baasic REST API Documentation provides detailed information for all Baasic [REST API](https://api.baasic.com/v1/) end-points.
+Baasic REST API Documentation provides detailed information for all Baasic [REST API](https://api.baasic.com/vX/) end-points.
 
 ## Baasic Modules
 
