@@ -1,5 +1,5 @@
 
-## GET : {apiKey}/permissions/actions/{id} 
+## GET : {version}/{apiKey}/permissions/actions/{id} 
 
 ### *Description:* 
 Asynchronously retrieves access action resource from the system. 
@@ -7,17 +7,17 @@ Asynchronously retrieves access action resource from the system.
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
 - ***id*** - Required (string). An access action abbreviation which uniquely identifies access action resource that needs to be retrieved.  Supported values are:  
-	- "Create"
-	- "Delete"
-	- "Full"
-	- "Read"
-	- "Update"
+	- &quot;Create&quot;
+	- &quot;Delete&quot;
+	- &quot;Full&quot;
+	- &quot;Read&quot;
+	- &quot;Update&quot;
 
 
 
@@ -85,7 +85,7 @@ Response contains result of the action.
    -H Accept:application/json 
    -X GET
    -v 
-   https://api.baasic.com/v1/<api-key>/permissions/actions/<action-id>/
+   https://api.baasic.com/<version>/<api-key>/permissions/actions/<action-id>/
   ```   
 
 * * *

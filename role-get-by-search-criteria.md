@@ -1,5 +1,5 @@
 
-## GET : {apiKey}/roles 
+## GET : {version}/{apiKey}/roles 
 
 ### *Description:* 
 Asynchronously retrieves role resources that match the specified criteria. 
@@ -7,7 +7,7 @@ Asynchronously retrieves role resources that match the specified criteria.
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -124,7 +124,7 @@ Response contains result of the action.
    -H Accept:application/json 
    -X GET 
    -v 
-   https://api.baasic.com/v1/<api-key>/roles/?searchQuery=<search-phrase>&page=1&rpp=10&sort=Id|asc
+   https://api.baasic.com/<version>/<api-key>/roles/?searchQuery=<search-phrase>&page=1&rpp=10&sort=Id|asc
   ```   
 
 * * *

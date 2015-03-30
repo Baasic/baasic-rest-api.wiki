@@ -1,5 +1,5 @@
 
-## DELETE : {apiKey}/login 
+## DELETE : {version}/{apiKey}/login 
 
 ### *Description:* 
 Asynchronously deletes previously created authentication token from the system resulting in invalidated and
@@ -8,7 +8,7 @@ Asynchronously deletes previously created authentication token from the system r
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -77,7 +77,7 @@ Asynchronously deletes previously created authentication token from the system r
       "type": "<token-type>"
    }'
    -v 
-   https://api.baasic.com/v1/<api-key>/login/
+   https://api.baasic.com/<version>/<api-key>/login/
   ```   
 
 * * *

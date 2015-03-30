@@ -1,5 +1,5 @@
 
-## PUT : {apiKey}/users/{username}/approve 
+## PUT : {version}/{apiKey}/users/{username}/approve 
 
 ### *Description:* 
 Asynchronously updates user&#39;s account status to &quot;Approved&quot;, i.e. confirms the specified user. 
@@ -7,7 +7,7 @@ Asynchronously updates user&#39;s account status to &quot;Approved&quot;, i.e. c
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -61,7 +61,7 @@ Asynchronously updates user&#39;s account status to &quot;Approved&quot;, i.e. c
    -H Content-Length:0
    -X PUT
    -v 
-   https://api.baasic.com/v1/<api-key>/users/<username>/approve/
+   https://api.baasic.com/<version>/<api-key>/users/<username>/approve/
   ```   
 
 * * *

@@ -1,5 +1,5 @@
 
-## GET : {apiKey}/resources/{schemaName} 
+## GET : {version}/{apiKey}/resources/{schemaName} 
 
 ### *Description:* 
 Asynchronously retrieves previously created dynamic resources from the system. 
@@ -7,7 +7,7 @@ Asynchronously retrieves previously created dynamic resources from the system.
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -110,7 +110,7 @@ Response contains result of the action.
    -H Accept:application/json 
    -X GET 
    -v 
-   https://api.baasic.com/v1/<api-key>/resources/<schema-name>/?searchQuery=<search-phrase>&page=1&rpp=10&sort=Id|asc&embed=owner
+   https://api.baasic.com/<version>/<api-key>/resources/<schema-name>/?searchQuery=<search-phrase>&page=1&rpp=10&sort=Id|asc&embed=owner
   ```   
 
 * * *

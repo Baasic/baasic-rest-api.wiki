@@ -1,5 +1,5 @@
 
-## GET : {apiKey}/articles/{articleId}/permissions 
+## GET : {version}/{apiKey}/articles/{articleId}/permissions 
 
 ### *Description:* 
 Asynchronously retrieves collection of object-level ACL policies established for the specified article resource. 
@@ -7,7 +7,7 @@ Asynchronously retrieves collection of object-level ACL policies established for
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -88,7 +88,7 @@ Response contains result of the action.
    -H Accept:application/json 
    -X GET
    -v 
-   https://api.baasic.com/v1/<api-key>/articles/<article-id>/permissions/
+   https://api.baasic.com/<version>/<api-key>/articles/<article-id>/permissions/
   ```   
 
 * * *
@@ -145,8 +145,8 @@ Response contains result of the action.
 
 ### *Notes:* 
 - System supports the following ACL access actions:  
-	- "Create"
-	- "Delete"
-	- "Read"
-	- "Update"
+	- &quot;Create&quot;
+	- &quot;Delete&quot;
+	- &quot;Read&quot;
+	- &quot;Update&quot;
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 

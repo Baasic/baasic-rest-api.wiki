@@ -1,5 +1,5 @@
 
-## POST : {apiKey}/subscriptions/{segment}/users/{user} 
+## POST : {version}/{apiKey}/subscriptions/{segment}/users/{user} 
 
 ### *Description:* 
 Asynchronously subscribes the specified user to a whole segment. 
@@ -7,7 +7,7 @@ Asynchronously subscribes the specified user to a whole segment.
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -15,13 +15,13 @@ Asynchronously subscribes the specified user to a whole segment.
 - ***user*** - Required (string). Username or e-mail of the user that needs to be subscribed to a whole segment. 
 
 
-- ***segment*** - Required (string). Segment is convention based name for parts of the system, modules, cross-cutting modules, etc. This value
+- ***segment*** - Required (string). Segment is convention based name for parts of the system, modules, cross-cutting services. This value
             will uniquely identify segment that specified user needs to be subscribed to.  Supported values are:  
-	- "article"
-	- "article/archive"
-	- "article/publish"
-	- "article/publish/tag"
-	- "articletag"
+	- &quot;article&quot;
+	- &quot;article/archive&quot;
+	- &quot;article/publish&quot;
+	- &quot;article/publish/tag&quot;
+	- &quot;articletag&quot;
 
 
 
@@ -71,7 +71,7 @@ Asynchronously subscribes the specified user to a whole segment.
    -H Content-Length:0
    -X POST 
    -v 
-   https://api.baasic.com/v1/<api-key>/subscriptions/<segment-id>/users/<username-email>/
+   https://api.baasic.com/<version>/<api-key>/subscriptions/<segment-id>/users/<username-email>/
   ```   
 
 * * *

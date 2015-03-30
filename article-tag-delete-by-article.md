@@ -1,5 +1,5 @@
 
-## DELETE : {apiKey}/articles/{articleId}/tags/{id} 
+## DELETE : {version}/{apiKey}/articles/{articleId}/tags/{id} 
 
 ### *Description:* 
 Asynchronously deletes an article tag resource that has been established for the specified article. 
@@ -7,7 +7,7 @@ Asynchronously deletes an article tag resource that has been established for the
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -58,7 +58,7 @@ Asynchronously deletes an article tag resource that has been established for the
    -H Authorization:"forms <token>"
    -X DELETE 
    -v 
-   https://api.baasic.com/v1/<api-key>/articles/<article-id>/tags/<tag-id>/
+   https://api.baasic.com/<version>/<api-key>/articles/<article-id>/tags/<tag-id>/
   ```   
 
 * * *

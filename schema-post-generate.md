@@ -1,5 +1,5 @@
 
-## POST : {apiKey}/schemas/generate 
+## POST : {version}/{apiKey}/schemas/generate 
 
 ### *Description:* 
 Asynchronously generates dynamic resource schema from the specified JSON object. 
@@ -7,7 +7,7 @@ Asynchronously generates dynamic resource schema from the specified JSON object.
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -60,7 +60,7 @@ Asynchronously generates dynamic resource schema from the specified JSON object.
   	"my-prop-3": "my-value-3"	
    }' 
    -v 
-   https://api.baasic.com/v1/<api-key>/schemas/generate/
+   https://api.baasic.com/<version>/<api-key>/schemas/generate/
   ```   
 
 * * *

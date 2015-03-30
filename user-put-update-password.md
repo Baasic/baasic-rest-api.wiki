@@ -1,5 +1,5 @@
 
-## PUT : {apiKey}/users/{username}/change-password 
+## PUT : {version}/{apiKey}/users/{username}/change-password 
 
 ### *Description:* 
 Asynchronously updates user&#39;s password selection. 
@@ -7,7 +7,7 @@ Asynchronously updates user&#39;s password selection.
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -93,7 +93,7 @@ Asynchronously updates user&#39;s password selection.
   	"newPassword": "<password>"
    }'
    -v 
-   https://api.baasic.com/v1/<api-key>/users/<username>/change-password/
+   https://api.baasic.com/<version>/<api-key>/users/<username>/change-password/
   ```   
 
 * * *

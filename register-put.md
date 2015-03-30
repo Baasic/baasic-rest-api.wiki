@@ -1,5 +1,5 @@
 
-## PUT : {apiKey}/register/activate/{activationToken} 
+## PUT : {version}/{apiKey}/register/activate/{activationToken} 
 
 ### *Description:* 
 Asynchronously activates user account using the activation token. 
@@ -7,7 +7,7 @@ Asynchronously activates user account using the activation token.
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -61,7 +61,7 @@ Asynchronously activates user account using the activation token.
    -H Content-Length:0
    -X PUT 
    -v 
-   https://api.baasic.com/v1/<api-key>/register/activate/<activation-token>/
+   https://api.baasic.com/<version>/<api-key>/register/activate/<activation-token>/
   ```   
 
 * * *

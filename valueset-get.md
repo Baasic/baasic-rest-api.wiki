@@ -1,5 +1,5 @@
 
-## GET : {apiKey}/value-sets/{id} 
+## GET : {version}/{apiKey}/value-sets/{id} 
 
 ### *Description:* 
 Asynchronously retrieves previously created value set resource from the system. 
@@ -7,7 +7,7 @@ Asynchronously retrieves previously created value set resource from the system.
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -98,7 +98,7 @@ Response contains result of the action.
    -H Accept:application/json 
    -X GET 
    -v 
-   https://api.baasic.com/v1/<api-key>/value-sets/<set-id>/?embed=Values
+   https://api.baasic.com/<version>/<api-key>/value-sets/<set-id>/?embed=Values
   ```   
 
 * * *

@@ -1,5 +1,5 @@
 
-## DELETE : {apiKey}/article-ratings/{id} 
+## DELETE : {version}/{apiKey}/article-ratings/{id} 
 
 ### *Description:* 
 Asynchronously deletes previously created article rating resource from the system. 
@@ -7,7 +7,7 @@ Asynchronously deletes previously created article rating resource from the syste
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -55,7 +55,7 @@ Asynchronously deletes previously created article rating resource from the syste
    -H Authorization:"forms <token>"
    -X DELETE 
    -v 
-   https://api.baasic.com/v1/<api-key>/article-ratings/<article-id>/
+   https://api.baasic.com/<version>/<api-key>/article-ratings/<article-id>/
   ```   
 
 * * *

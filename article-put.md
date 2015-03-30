@@ -1,5 +1,5 @@
 
-## PUT : {apiKey}/articles/{id} 
+## PUT : {version}/{apiKey}/articles/{id} 
 
 ### *Description:* 
 Asynchronously updates previously created article resource. 
@@ -7,7 +7,7 @@ Asynchronously updates previously created article resource.
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -128,7 +128,7 @@ Asynchronously updates previously created article resource.
    -H Content-Type:application/json  
    -X PUT 
    -d '{
-  	"publishDate": "2015-01-20T10:14:41.567Z",
+  	"publishDate": "2015-01-01T10:15:00.567Z",
   	"title": "my-article",
   	"slug": "my-article",
   	"status": 1,
@@ -146,7 +146,7 @@ Asynchronously updates previously created article resource.
   	]
    }' 
    -v 
-   https://api.baasic.com/v1/<api-key>/articles/<article-id>/
+   https://api.baasic.com/<version>/<api-key>/articles/<article-id>/
   ```   
 
 * * *
@@ -300,4 +300,8 @@ Asynchronously updates previously created article resource.
 
 
 ### *Notes:* 
+- System supports the following article statuses:  
+	- &quot;Draft&quot; = 1
+	- &quot;Published&quot; = 2
+	- &quot;Archive&quot; = 4
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 

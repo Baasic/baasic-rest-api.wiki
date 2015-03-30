@@ -1,5 +1,5 @@
 
-## PUT : {apiKey}/article-settings/{id} 
+## PUT : {version}/{apiKey}/article-settings/{id} 
 
 ### *Description:* 
 Asynchronously updates previously established article settings. 
@@ -7,7 +7,7 @@ Asynchronously updates previously established article settings.
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -179,7 +179,7 @@ Asynchronously updates previously established article settings.
   	"uploadRequireModeration": false
    }' 
    -v 
-   https://api.baasic.com/v1/<api-key>/article-settings/<api-key>/
+   https://api.baasic.com/<version>/<api-key>/article-settings/<api-key>/
   ```   
 
 * * *

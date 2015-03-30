@@ -1,5 +1,5 @@
 
-## DELETE : {apiKey}/subscriptions/{segment}/{id} 
+## DELETE : {version}/{apiKey}/subscriptions/{segment}/{id} 
 
 ### *Description:* 
 Asynchronously unsubscribe the current user from a particular segment&#39;s resource. 
@@ -7,7 +7,7 @@ Asynchronously unsubscribe the current user from a particular segment&#39;s reso
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -15,13 +15,13 @@ Asynchronously unsubscribe the current user from a particular segment&#39;s reso
 - ***id*** - Required (string). Id which uniquely identifies resource from which the current user needs to be unsubscribed. 
 
 
-- ***segment*** - Required (string). Segment is convention based name for parts of the system, modules, cross-cutting modules, etc. This value
+- ***segment*** - Required (string). Segment is convention based name for parts of the system, modules, cross-cutting services. This value
             will uniquely identify segment whose resource subscription needs to be updated.  Supported values are:  
-	- "article"
-	- "article/archive"
-	- "article/publish"
-	- "article/publish/tag"
-	- "articletag"
+	- &quot;article&quot;
+	- &quot;article/archive&quot;
+	- &quot;article/publish&quot;
+	- &quot;article/publish/tag&quot;
+	- &quot;articletag&quot;
 
 
 
@@ -65,7 +65,7 @@ Asynchronously unsubscribe the current user from a particular segment&#39;s reso
    -H Authorization:"forms <token>"
    -X DELETE 
    -v 
-   https://api.baasic.com/v1/<api-key>/subscriptions/<segment-id>/<resource-id>/
+   https://api.baasic.com/<version>/<api-key>/subscriptions/<segment-id>/<resource-id>/
   ```   
 
 * * *

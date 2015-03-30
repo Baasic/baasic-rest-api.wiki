@@ -1,5 +1,5 @@
 
-## POST : {apiKey}/permissions 
+## POST : {version}/{apiKey}/permissions 
 
 ### *Description:* 
 Asynchronously inserts new access policy into the system. 
@@ -7,7 +7,7 @@ Asynchronously inserts new access policy into the system.
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -182,7 +182,7 @@ Response contains result of the action.
   	"userName": "<username>"
    }' 
   -v 
-   https://api.baasic.com/v1/<api-key>/permissions/
+   https://api.baasic.com/<version>/<api-key>/permissions/
   ```   
 
 * * *
@@ -229,23 +229,23 @@ Response contains result of the action.
 -  To manage ACL permissions “Full” access action should be granted. "Full" access action overrides the
   object-level ACL permissions granting you unrestricted access to end-point and object-level resources. 
 - Access actions supported by the system:  
-	- "Create"
-	- "Delete"
-	- "Full"
-	- "Read"
-	- "Update"
+	- &quot;Create&quot;
+	- &quot;Delete&quot;
+	- &quot;Full&quot;
+	- &quot;Read&quot;
+	- &quot;Update&quot;
 - Access sections supported by the system:  
-	- "ApplicationSettings"
-	- "ArticleArchiveModule"
-	- "ArticleModule"
-	- "ArticleRatingModule"
-	- "KeyValueStore"
-	- "ResourceSchema"
-	- "Roles"
-	- "Users"
-	- "ValueSetStore"
+	- &quot;ApplicationSettings&quot;
+	- &quot;ArticleArchiveModule&quot;
+	- &quot;ArticleModule&quot;
+	- &quot;ArticleRatingModule&quot;
+	- &quot;KeyValueStore&quot;
+	- &quot;ResourceSchema&quot;
+	- &quot;Roles&quot;
+	- &quot;Users&quot;
+	- &quot;ValueSetStore&quot;
 - Default roles which are established upon application creation:  
-	- "Administrators"
-	- "Anonymous"
-	- "Users"
+	- &quot;Administrators&quot;
+	- &quot;Anonymous&quot;
+	- &quot;Users&quot;
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 

@@ -1,5 +1,5 @@
 
-## PUT : {apiKey}/login 
+## PUT : {version}/{apiKey}/login 
 
 ### *Description:* 
 Asynchronously refreshes previously created authentication token. 
@@ -7,7 +7,7 @@ Asynchronously refreshes previously created authentication token.
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -80,7 +80,7 @@ Asynchronously refreshes previously created authentication token.
       "type": "<token-type>"
    }'
    -v 
-   https://api.baasic.com/v1/<api-key>/login/
+   https://api.baasic.com/<version>/<api-key>/login/
   ```   
 
 * * *

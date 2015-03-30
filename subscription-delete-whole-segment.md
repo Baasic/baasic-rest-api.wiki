@@ -1,5 +1,5 @@
 
-## DELETE : {apiKey}/subscriptions/{segment} 
+## DELETE : {version}/{apiKey}/subscriptions/{segment} 
 
 ### *Description:* 
 Asynchronously unsubscribe the current user from a whole segment. 
@@ -7,18 +7,18 @@ Asynchronously unsubscribe the current user from a whole segment.
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***segment*** - Required (string). Segment is convention based name for parts of the system, modules, cross-cutting modules, etc. This value
+- ***segment*** - Required (string). Segment is convention based name for parts of the system, modules, cross-cutting services. This value
             will uniquely identify segment from which the current user needs to be unsubscribed.  Supported values are:  
-	- "article"
-	- "article/archive"
-	- "article/publish"
-	- "article/publish/tag"
-	- "articletag"
+	- &quot;article&quot;
+	- &quot;article/archive&quot;
+	- &quot;article/publish&quot;
+	- &quot;article/publish/tag&quot;
+	- &quot;articletag&quot;
 
 
 
@@ -58,7 +58,7 @@ Asynchronously unsubscribe the current user from a whole segment.
    -H Authorization:"forms <token>"
    -X DELETE 
    -v 
-   https://api.baasic.com/v1/<api-key>/subscriptions/<segment-id>/
+   https://api.baasic.com/<version>/<api-key>/subscriptions/<segment-id>/
   ```   
 
 * * *

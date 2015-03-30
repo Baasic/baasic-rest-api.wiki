@@ -1,5 +1,5 @@
 
-## PUT : {apiKey}/articles/{id}/restore 
+## PUT : {version}/{apiKey}/articles/{id}/restore 
 
 ### *Description:* 
 Asynchronously restores previously archived article resource. 
@@ -7,7 +7,7 @@ Asynchronously restores previously archived article resource.
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -61,7 +61,7 @@ Asynchronously restores previously archived article resource.
    -H Content-Length:0
    -X PUT  
    -v 
-   https://api.baasic.com/v1/<api-key>/articles/<article-id>/restore/
+   https://api.baasic.com/<version>/<api-key>/articles/<article-id>/restore/
   ```   
 
 * * *

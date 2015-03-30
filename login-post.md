@@ -1,5 +1,5 @@
 
-## POST : {apiKey}/login 
+## POST : {version}/{apiKey}/login 
 
 ### *Description:* 
 Asynchronously handles authentication request and issues access token using the OAuth2 [Resource Owner
@@ -8,7 +8,7 @@ Asynchronously handles authentication request and issues access token using the 
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -54,7 +54,7 @@ Asynchronously handles authentication request and issues access token using the 
    -H Content-Length:0
    -X POST 
    -v 
-   https://api.baasic.com/v1/<api-key>/login/?type=forms&options=session,sliding
+   https://api.baasic.com/<version>/<api-key>/login/?type=forms&options=session,sliding
   ```   
 
 * * *

@@ -1,5 +1,5 @@
 
-## DELETE : {apiKey}/articles/{articleId}/permissions/actions/{accessAction}/roles/{role} 
+## DELETE : {version}/{apiKey}/articles/{articleId}/permissions/actions/{accessAction}/roles/{role} 
 
 ### *Description:* 
 Asynchronously deletes ACL policy assigned to the specified role and article resource. 
@@ -7,7 +7,7 @@ Asynchronously deletes ACL policy assigned to the specified role and article res
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -16,10 +16,10 @@ Asynchronously deletes ACL policy assigned to the specified role and article res
 
 
 - ***accessAction*** - Required (string). Action abbreviation which identifies ACL policy assigned to the specified role and article resource.  Supported values are:  
-	- "Create"
-	- "Delete"
-	- "Read"
-	- "Update"
+	- &quot;Create&quot;
+	- &quot;Delete&quot;
+	- &quot;Read&quot;
+	- &quot;Update&quot;
 
 
 
@@ -66,7 +66,7 @@ Asynchronously deletes ACL policy assigned to the specified role and article res
    -H Authorization:"forms <token>"
    -X DELETE 
    -v 
-   https://api.baasic.com/v1/<api-key>/articles/<article-id>/permissions/actions/<access-action>/roles/<role>/
+   https://api.baasic.com/<version>/<api-key>/articles/<article-id>/permissions/actions/<access-action>/roles/<role>/
   ```   
 
 * * *

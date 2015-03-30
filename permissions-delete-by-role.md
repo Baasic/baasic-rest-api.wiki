@@ -1,5 +1,5 @@
 
-## DELETE : {apiKey}/permissions/sections/{sectionAbrv}/actions/{actionAbrv}/roles/{role} 
+## DELETE : {version}/{apiKey}/permissions/sections/{sectionAbrv}/actions/{actionAbrv}/roles/{role} 
 
 ### *Description:* 
 Asynchronously deletes an access policy assigned to the specified role and section. 
@@ -7,7 +7,7 @@ Asynchronously deletes an access policy assigned to the specified role and secti
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -16,11 +16,11 @@ Asynchronously deletes an access policy assigned to the specified role and secti
 
 
 - ***actionAbrv*** - Required (string). An action abbreviation which identifies access policy assigned to the specified role and section.  Supported values are:  
-	- "Create"
-	- "Delete"
-	- "Full"
-	- "Read"
-	- "Update"
+	- &quot;Create&quot;
+	- &quot;Delete&quot;
+	- &quot;Full&quot;
+	- &quot;Read&quot;
+	- &quot;Update&quot;
 
 
 
@@ -64,7 +64,7 @@ Asynchronously deletes an access policy assigned to the specified role and secti
    -H Authorization:"forms <token>"
    -X DELETE 
    -v 
-   https://api.baasic.com/v1/<api-key>/permissions/sections/<section-name>/actions/<access-action>/roles/<role>/
+   https://api.baasic.com/<version>/<api-key>/permissions/sections/<section-name>/actions/<access-action>/roles/<role>/
   ```   
 
 * * *
@@ -75,13 +75,13 @@ Asynchronously deletes an access policy assigned to the specified role and secti
 -  To manage ACL permissions “Full” access action should be granted. "Full" access action overrides the
   object-level ACL permissions granting you unrestricted access to end-point and object-level resources. 
 - sectionAbrv  
-	- "ApplicationSettings"
-	- "ArticleArchiveModule"
-	- "ArticleModule"
-	- "ArticleRatingModule"
-	- "KeyValueStore"
-	- "ResourceSchema"
-	- "Roles"
-	- "Users"
-	- "ValueSetStore"
+	- &quot;ApplicationSettings&quot;
+	- &quot;ArticleArchiveModule&quot;
+	- &quot;ArticleModule&quot;
+	- &quot;ArticleRatingModule&quot;
+	- &quot;KeyValueStore&quot;
+	- &quot;ResourceSchema&quot;
+	- &quot;Roles&quot;
+	- &quot;Users&quot;
+	- &quot;ValueSetStore&quot;
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 

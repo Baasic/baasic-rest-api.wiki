@@ -1,5 +1,5 @@
 
-## POST : {apiKey}/recover-password 
+## POST : {version}/{apiKey}/recover-password 
 
 ### *Description:* 
 Asynchronously initiates a password recovery process for the specified user. 
@@ -7,7 +7,7 @@ Asynchronously initiates a password recovery process for the specified user.
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -98,7 +98,7 @@ Asynchronously initiates a password recovery process for the specified user.
   	"username": "<username>"
    }'
    -v 
-   https://api.baasic.com/v1/<api-key>/recover-password/
+   https://api.baasic.com/<version>/<api-key>/recover-password/
   ```   
 
 * * *

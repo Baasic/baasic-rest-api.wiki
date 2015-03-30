@@ -1,5 +1,5 @@
 
-## GET : {apiKey}/permissions/sections/{sectionAbrv} 
+## GET : {version}/{apiKey}/permissions/sections/{sectionAbrv} 
 
 ### *Description:* 
 Asynchronously retrieves access policy resources that match the specified search criteria. 
@@ -7,7 +7,7 @@ Asynchronously retrieves access policy resources that match the specified search
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -138,7 +138,7 @@ Response contains result of the action.
    -H Accept:application/json 
    -X GET 
    -v 
-   https://api.baasic.com/v1/<api-key>/permissions/sections/<section-name>/?searchQuery=<search-phrase>&sort=name|asc&embed=user
+   https://api.baasic.com/<version>/<api-key>/permissions/sections/<section-name>/?searchQuery=<search-phrase>&sort=name|asc&embed=user
   ```   
 
 * * *
@@ -185,19 +185,19 @@ Response contains result of the action.
 -  To manage ACL permissions “Full” access action should be granted. "Full" access action overrides the
   object-level ACL permissions granting you unrestricted access to end-point and object-level resources. 
 - sectionAbrv  
-	- "ApplicationSettings"
-	- "ArticleArchiveModule"
-	- "ArticleModule"
-	- "ArticleRatingModule"
-	- "KeyValueStore"
-	- "ResourceSchema"
-	- "Roles"
-	- "Users"
-	- "ValueSetStore"
+	- &quot;ApplicationSettings&quot;
+	- &quot;ArticleArchiveModule&quot;
+	- &quot;ArticleModule&quot;
+	- &quot;ArticleRatingModule&quot;
+	- &quot;KeyValueStore&quot;
+	- &quot;ResourceSchema&quot;
+	- &quot;Roles&quot;
+	- &quot;Users&quot;
+	- &quot;ValueSetStore&quot;
 - System supports the following access actions:  
-	- "Create"
-	- "Delete"
-	- "Full"
-	- "Read"
-	- "Update"
+	- &quot;Create&quot;
+	- &quot;Delete&quot;
+	- &quot;Full&quot;
+	- &quot;Read&quot;
+	- &quot;Update&quot;
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 

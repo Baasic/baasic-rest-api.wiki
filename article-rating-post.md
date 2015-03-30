@@ -1,5 +1,5 @@
 
-## POST : {apiKey}/articles/{articleId}/ratings 
+## POST : {version}/{apiKey}/articles/{articleId}/ratings 
 
 ### *Description:* 
 Asynchronously inserts new article rating resource into the system. 
@@ -7,7 +7,7 @@ Asynchronously inserts new article rating resource into the system.
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -156,7 +156,7 @@ Response contains result of the action.
   	"rating": "10"
    }' 
    -v 
-   https://api.baasic.com/v1/<api-key>/articles/<article-id>/ratings/
+   https://api.baasic.com/<version>/<api-key>/articles/<article-id>/ratings/
   ```   
 
 * * *

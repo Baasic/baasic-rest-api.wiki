@@ -1,5 +1,5 @@
 
-## PUT : {apiKey}/article-tags/{id} 
+## PUT : {version}/{apiKey}/article-tags/{id} 
 
 ### *Description:* 
 Asynchronously updates previously created article tag resource. 
@@ -7,7 +7,7 @@ Asynchronously updates previously created article tag resource.
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -126,7 +126,7 @@ Response contains result of the action.
       "slug": "my-new-tag"
    }' 
    -v 
-   https://api.baasic.com/v1/<api-key>/article-tags/<tag-id>/
+   https://api.baasic.com/<version>/<api-key>/article-tags/<tag-id>/
   ```   
 
 * * *

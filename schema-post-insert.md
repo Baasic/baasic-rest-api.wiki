@@ -1,5 +1,5 @@
 
-## POST : {apiKey}/schemas 
+## POST : {version}/{apiKey}/schemas 
 
 ### *Description:* 
 Asynchronously inserts new dynamic resource schema into the system. 
@@ -7,7 +7,7 @@ Asynchronously inserts new dynamic resource schema into the system.
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -162,7 +162,7 @@ Response contains result of the action.
   	"enforceSchemaValidation": true
    }' 
    -v 
-   https://api.baasic.com/v1/<api-key>/schemas/
+   https://api.baasic.com/<version>/<api-key>/schemas/
   ```   
 
 
@@ -200,8 +200,8 @@ Response contains result of the action.
         }
       }
     },
-    "dateCreated": "2015-03-20T12:27:52.4476573Z",
-    "dateUpdated": "2015-03-20T12:27:52.4476573Z",
+    "dateCreated": "2015-01-01T10:15:00.567Z",
+    "dateUpdated": "2015-01-01T10:15:00.567Z",
     "id": "PCTNOAmKaacwAgHX0FQBD2",
     "_embedded": {
       "owner": {  

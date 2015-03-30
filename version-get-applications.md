@@ -1,5 +1,5 @@
 
-## GET : {apiKey}/versions 
+## GET : {version}/{apiKey}/versions 
 
 ### *Description:* 
 Asynchronously retrieves current versions of all Baasic modules. 
@@ -11,7 +11,7 @@ Asynchronous operation containing versions of all installed Baasic modules and t
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -48,7 +48,7 @@ Asynchronous operation containing versions of all installed Baasic modules and t
     -H Accept:application/json 
     -X GET 
     -v 
-    https://api.baasic.com/v1/<api-key>/versions/
+    https://api.baasic.com/<version>/<api-key>/versions/
   ```   
 
 * * *

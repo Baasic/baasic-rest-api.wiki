@@ -1,5 +1,5 @@
 
-## PUT : {apiKey}/users/{username} 
+## PUT : {version}/{apiKey}/users/{username} 
 
 ### *Description:* 
 Asynchronously updates previously created user resource. 
@@ -7,7 +7,7 @@ Asynchronously updates previously created user resource.
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -124,7 +124,7 @@ Asynchronously updates previously created user resource.
   	]
    }' 
   -v 
-   https://api.baasic.com/v1/<api-key>/users/<username>/
+   https://api.baasic.com/<version>/<api-key>/users/<username>/
   ```   
 
 * * *

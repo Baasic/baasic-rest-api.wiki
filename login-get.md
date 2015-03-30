@@ -1,5 +1,5 @@
 
-## GET : {apiKey}/login 
+## GET : {version}/{apiKey}/login 
 
 ### *Description:* 
 Asynchronously retrieves the application account information of the user who is currently logged in. 
@@ -7,7 +7,7 @@ Asynchronously retrieves the application account information of the user who is 
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -95,7 +95,7 @@ Response contains result of the action.
    -H Accept:application/json 
    -X GET 
    -v 
-   https://api.baasic.com/v1/<api-key>/login/?embed=permissions
+   https://api.baasic.com/<version>/<api-key>/login/?embed=permissions
   ```   
 
 * * *

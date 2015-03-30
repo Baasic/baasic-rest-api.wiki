@@ -1,5 +1,5 @@
 
-## GET : {apiKey}/articles 
+## GET : {version}/{apiKey}/articles 
 
 ### *Description:* 
 Asynchronously retrieves article resources that match the specified criteria. 
@@ -7,7 +7,7 @@ Asynchronously retrieves article resources that match the specified criteria.
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -29,9 +29,9 @@ Asynchronously retrieves article resources that match the specified criteria.
 
 
 - ***statuses*** - Optional (string). Comma separated list of article statuses that specify where search should be done.  Supported values are:  
-	- "Archive"
-	- "Draft"
-	- "Published"
+	- &quot;Draft&quot; = 1
+	- &quot;Published&quot; = 2
+	- &quot;Archive&quot; = 4
 
 
 
@@ -184,7 +184,7 @@ Response contains result of the action.
    -H Accept:application/json 
    -X GET 
    -v 
-   https://api.baasic.com/v1/<api-key>/articles/?searchQuery=<search-phrase>&statuses=draft,archive,published&page=1&rpp=10&sort=dateUpdated|desc&embed=Author,Tags,Comments,Ratings
+   https://api.baasic.com/<version>/<api-key>/articles/?searchQuery=<search-phrase>&statuses=draft,archive,published&page=1&rpp=10&sort=dateUpdated|desc&embed=Author,Tags,Comments,Ratings
   ```   
 
 * * *

@@ -1,5 +1,5 @@
 
-## GET : {apiKey}/articles/{articleId}/tags 
+## GET : {version}/{apiKey}/articles/{articleId}/tags 
 
 ### *Description:* 
 Asynchronously retrieves article tag resources by specified search criteria. 
@@ -7,7 +7,7 @@ Asynchronously retrieves article tag resources by specified search criteria.
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -133,7 +133,7 @@ Response contains result of the action.
    -H Accept:application/json 
    -X GET 
    -v 
-   https://api.baasic.com/v1/<api-key>/articles/<article-id>/tags/?searchQuery=my-tag&page=1&rpp=10&sort=dateUpdated|asc&embed=tag
+   https://api.baasic.com/<version>/<api-key>/articles/<article-id>/tags/?searchQuery=my-tag&page=1&rpp=10&sort=dateUpdated|asc&embed=tag
   ```   
 
 * * *

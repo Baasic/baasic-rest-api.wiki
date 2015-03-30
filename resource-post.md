@@ -1,5 +1,5 @@
 
-## POST : {apiKey}/resources/{schemaName} 
+## POST : {version}/{apiKey}/resources/{schemaName} 
 
 ### *Description:* 
 Asynchronously inserts new dynamic resource into the system. 
@@ -7,7 +7,7 @@ Asynchronously inserts new dynamic resource into the system.
 
 * * *
 ### *Parameters:*
-
+ - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -76,7 +76,7 @@ Response contains result of the action.
   	"description": "value"
    }' 
    -v 
-   https://api.baasic.com/v1/<api-key>/resources/<schema-name>/
+   https://api.baasic.com/<version>/<api-key>/resources/<schema-name>/
   ```   
 
 
