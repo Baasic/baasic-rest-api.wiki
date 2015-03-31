@@ -37,19 +37,19 @@ Resources returned from Baasic in HAL format look similar to this:
     "id": "kZyiWLUzz8dqAjHiO1gxXK",
     "_links": {
         "self": {
-            "href": "https://api.baasic.com/v1/<api-key>/key-values/<key>",
+            "href": "https://api.baasic.com/<version>/<api-key>/key-values/<key>",
             "templated": false
         },
         "post": {
-            "href": "https://api.baasic.com/v1/<api-key>/key-values",
+            "href": "https://api.baasic.com/<version>/<api-key>/key-values",
             "templated": false
         },
         "put": {
-            "href": "https://api.baasic.com/v1/<api-key>/key-values/<key>",
+            "href": "https://api.baasic.com/<version>/<api-key>/key-values/<key>",
             "templated": false
         },
         "delete": {
-            "href": "https://api.baasic.com/v1/<api-key>/key-values/<key>",
+            "href": "https://api.baasic.com/<version>/<api-key>/key-values/<key>",
             "templated": false
         }
     },
