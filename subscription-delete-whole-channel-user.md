@@ -1,8 +1,8 @@
 
-## DELETE : {version}/{apiKey}/subscriptions/{segment} 
+## DELETE : {version}/{apiKey}/subscriptions/{channel}/users/{user} 
 
 ### *Description:* 
-Asynchronously unsubscribe the current user from a whole segment. 
+Asynchronously unsubscribe the specified user from a whole channel. 
 
 
 * * *
@@ -12,8 +12,11 @@ Asynchronously unsubscribe the current user from a whole segment.
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***segment*** - Required (string). Segment is convention based name for parts of the system, modules, cross-cutting services. This value
-            will uniquely identify segment from which the current user needs to be unsubscribed.  Supported values are:  
+- ***user*** - Required (string). Login name or e-mail of the user that needs to be unsubscribed from a whole channel. 
+
+
+- ***channel*** - Required (string). Channel is convention based name for parts of the system that publish notifications to subscribers. This
+            value will uniquely identify channel from which the specified user needs to be unsubscribed.  Supported values are:  
 	- &quot;article&quot;
 	- &quot;article/archive&quot;
 	- &quot;article/publish&quot;
@@ -42,6 +45,10 @@ Asynchronously unsubscribe the current user from a whole segment.
 
  System refuses to fulfill the requested action. 
 
+- ***404  Not Found*** 
+
+ Specified user does not exist in the system. 
+
 - ***500  Internal Server Error*** 
 
  A generic error has occurred on the system. 
@@ -55,10 +62,10 @@ Asynchronously unsubscribe the current user from a whole segment.
   
  ```
   curl 
-   -H Authorization:"forms <token>"
+   -H Authorization:"bearer <token>"
    -X DELETE 
    -v 
-   https://api.baasic.com/<version>/<api-key>/subscriptions/<segment-id>/
+   https://api.baasic.com/<version>/<api-key>/subscriptions/<channel-id>/users/<username-email>/
   ```   
 
 * * *

@@ -1,8 +1,8 @@
 
-## POST : {version}/{apiKey}/subscriptions/{segment}/users/{user} 
+## GET : {version}/{apiKey}/subscriptions/{channel}/users/{user} 
 
 ### *Description:* 
-Asynchronously subscribes the specified user to a whole segment. 
+Asynchronously checks if the specified user is subscribed to a whole channel. 
 
 
 * * *
@@ -12,11 +12,11 @@ Asynchronously subscribes the specified user to a whole segment.
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***user*** - Required (string). Username or e-mail of the user that needs to be subscribed to a whole segment. 
+- ***user*** - Required (string). Username or e-mail of the user whose subscription status needs to be verified. 
 
 
-- ***segment*** - Required (string). Segment is convention based name for parts of the system, modules, cross-cutting services. This value
-            will uniquely identify segment that specified user needs to be subscribed to.  Supported values are:  
+- ***channel*** - Required (string). Channel is convention based name for parts of the system that publish notifications to subscribers. This
+            value will uniquely identify channel whose subscription status needs to be verified.  Supported values are:  
 	- &quot;article&quot;
 	- &quot;article/archive&quot;
 	- &quot;article/publish&quot;
@@ -31,7 +31,7 @@ Asynchronously subscribes the specified user to a whole segment.
 
 - ***204  No Content*** 
 
- Requested action has been successfully processed, but the response is intentionally blank. 
+ Specified user is subscribed to the channel. 
 
 - ***400  Bad Request*** 
 
@@ -47,11 +47,7 @@ Asynchronously subscribes the specified user to a whole segment.
 
 - ***404  Not Found*** 
 
- Specified segment&#39;s resource or user does not exist in the system. 
-
-- ***409  Conflict*** 
-
- Requested action could not be carried out because of a conflict in the system. 
+ Specified user is not subscribed to the channel. 
 
 - ***500  Internal Server Error*** 
 
@@ -66,12 +62,10 @@ Asynchronously subscribes the specified user to a whole segment.
   
  ```
   curl 
-   -H Authorization:"forms <token>"
-   -H Content-Type:application/json  
-   -H Content-Length:0
-   -X POST 
+   -H Accept:application/json 
+   -X GET 
    -v 
-   https://api.baasic.com/<version>/<api-key>/subscriptions/<segment-id>/users/<username-email>/
+   https://api.baasic.com/<version>/<api-key>/subscriptions/<channel-id>/users/<username-email>/
   ```   
 
 * * *

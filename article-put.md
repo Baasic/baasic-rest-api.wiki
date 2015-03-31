@@ -124,7 +124,7 @@ Asynchronously updates previously created article resource.
   
  ```
   curl 
-   -H Authorization:"forms <token>"
+   -H Authorization:"bearer <token>"
    -H Content-Type:application/json  
    -X PUT 
    -d '{

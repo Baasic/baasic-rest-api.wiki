@@ -120,7 +120,7 @@ Response contains result of the action.
   
  ```
   curl 
-   -H Authorization:"forms <token>"
+   -H Authorization:"bearer <token>"
    -H Accept:application/json 
    -X GET 
    -v 

@@ -1,8 +1,8 @@
 
-## GET : {version}/{apiKey}/subscriptions/{segment}/users/{user} 
+## POST : {version}/{apiKey}/subscriptions/{channel}/{id} 
 
 ### *Description:* 
-Asynchronously checks if the specified user is subscribed to a whole segment. 
+Asynchronously subscribes the current user to a particular channel&#39;s resource. 
 
 
 * * *
@@ -12,11 +12,11 @@ Asynchronously checks if the specified user is subscribed to a whole segment.
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***user*** - Required (string). Username or e-mail of the user whose subscription status needs to be verified. 
+- ***id*** - Required (string). Id which uniquely identifies resource to which the current user needs to be subscribed. 
 
 
-- ***segment*** - Required (string). Segment is convention based name for parts of the system, modules, cross-cutting services. This value
-            will uniquely identify segment whose subscription status needs to be verified.  Supported values are:  
+- ***channel*** - Required (string). Channel is convention based name for parts of the system that publish notifications to subscribers. This
+            value will uniquely identify channel whose resource subscription needs to be updated.  Supported values are:  
 	- &quot;article&quot;
 	- &quot;article/archive&quot;
 	- &quot;article/publish&quot;
@@ -31,7 +31,7 @@ Asynchronously checks if the specified user is subscribed to a whole segment.
 
 - ***204  No Content*** 
 
- Specified user is subscribed to the segment. 
+ Requested action has been successfully processed, but the response is intentionally blank. 
 
 - ***400  Bad Request*** 
 
@@ -47,7 +47,11 @@ Asynchronously checks if the specified user is subscribed to a whole segment.
 
 - ***404  Not Found*** 
 
- Specified user is not subscribed to the segment. 
+ Specified channel&#39;s resource does not exist in the system. 
+
+- ***409  Conflict*** 
+
+ Requested action could not be carried out because of a conflict in the system. 
 
 - ***500  Internal Server Error*** 
 
@@ -62,10 +66,12 @@ Asynchronously checks if the specified user is subscribed to a whole segment.
   
  ```
   curl 
-   -H Accept:application/json 
-   -X GET 
+   -H Authorization:"bearer <token>"
+   -H Content-Type:application/json  
+   -H Content-Length:0
+   -X POST 
    -v 
-   https://api.baasic.com/<version>/<api-key>/subscriptions/<segment-id>/users/<username-email>/
+   https://api.baasic.com/<version>/<api-key>/subscriptions/<channel-id>/<resource-id>/
   ```   
 
 * * *

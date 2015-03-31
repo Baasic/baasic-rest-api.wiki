@@ -85,7 +85,7 @@ Asynchronously updates user&#39;s password selection.
   
  ```
   curl 
-   -H Authorization:"forms <token>"
+   -H Authorization:"bearer <token>"
    -H Content-Type:application/json  
    -X PUT 
    -d '{

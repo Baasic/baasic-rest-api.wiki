@@ -1,8 +1,8 @@
 
-## DELETE : {version}/{apiKey}/subscriptions/{segment}/{id}/users/{user} 
+## POST : {version}/{apiKey}/subscriptions/{channel} 
 
 ### *Description:* 
-Asynchronously unsubscribe the specified user from a particular segment&#39;s resource. 
+Asynchronously subscribes the current user to a whole channel. 
 
 
 * * *
@@ -12,14 +12,8 @@ Asynchronously unsubscribe the specified user from a particular segment&#39;s re
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***user*** - Required (string). Login name or e-mail of the user that needs to be unsubscribed from a segment&#39;s resource. 
-
-
-- ***id*** - Required (string). Id which uniquely identifies resource from which the specified user needs to be unsubscribed. 
-
-
-- ***segment*** - Required (string). Segment is convention based name for parts of the system, modules, cross-cutting services. This value
-            will uniquely identify segment whose resource subscription needs to be updated.  Supported values are:  
+- ***channel*** - Required (string). Channel is convention based name for parts of the system that publish notifications to subscribers. This
+            value will uniquely identify channel that current user needs to be subscribed to.  Supported values are:  
 	- &quot;article&quot;
 	- &quot;article/archive&quot;
 	- &quot;article/publish&quot;
@@ -48,9 +42,9 @@ Asynchronously unsubscribe the specified user from a particular segment&#39;s re
 
  System refuses to fulfill the requested action. 
 
-- ***404  Not Found*** 
+- ***409  Conflict*** 
 
- Specified segment&#39;s resource or user does not exist in the system. 
+ Requested action could not be carried out because of a conflict in the system. 
 
 - ***500  Internal Server Error*** 
 
@@ -65,10 +59,12 @@ Asynchronously unsubscribe the specified user from a particular segment&#39;s re
   
  ```
   curl 
-   -H Authorization:"forms <token>"
-   -X DELETE 
+   -H Authorization:"bearer <token>"
+   -H Content-Type:application/json  
+   -H Content-Length:0
+   -X POST 
    -v 
-   https://api.baasic.com/<version>/<api-key>/subscriptions/<segment-id>/<resource-id>/users/<username-email>/
+   https://api.baasic.com/<version>/<api-key>/subscriptions/<channel-id>/
   ```   
 
 * * *

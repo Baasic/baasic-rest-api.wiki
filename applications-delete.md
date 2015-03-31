@@ -49,7 +49,7 @@ Asynchronously deletes previously created application resource from the system.
   
  ```
   curl 
-   -H Authorization:"forms <token>"
+   -H Authorization:"bearer <token>"
    -X DELETE 
    -v 
    https://api.baasic.com/<version>/<api-key>/applications/

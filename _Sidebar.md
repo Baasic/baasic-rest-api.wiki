@@ -198,18 +198,18 @@
 ### Subscription System
 
 * **subscriptions**
-  * [GET] (subscription-get-whole-segment)
-  * [GET (Part)] (subscription-get-segment-part)
-  * [POST] (subscription-post-whole-segment)
-  * [POST (Part)] (subscription-post-segment-part)
-  * [DELETE] (subscription-delete-whole-segment)
-  * [DELETE (Part)] (subscription-delete-segment-part)
+  * [GET] (subscription-get-whole-channel)
+  * [GET (Part)] (subscription-get-channel-part)
+  * [POST] (subscription-post-whole-channel)
+  * [POST (Part)] (subscription-post-channel-part)
+  * [DELETE] (subscription-delete-whole-channel)
+  * [DELETE (Part)] (subscription-delete-channel-part)
   * **users**
-    * [GET] (subscription-get-whole-segment-user)
-    * [GET (Part)] (subscription-get-segment-part-user)
-    * [POST] (subscription-post-whole-segment-user)
-    * [POST (Part)] (subscription-post-segment-part-user)
-    * [DELETE] (subscription-delete-whole-segment-user)
-    * [DELETE (Part)] (subscription-delete-segment-part-user)
+    * [GET] (subscription-get-whole-channel-user)
+    * [GET (Part)] (subscription-get-channel-part-user)
+    * [POST] (subscription-post-whole-channel-user)
+    * [POST (Part)] (subscription-post-channel-part-user)
+    * [DELETE] (subscription-delete-whole-channel-user)
+    * [DELETE (Part)] (subscription-delete-channel-part-user)
 
 

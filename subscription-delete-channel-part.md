@@ -1,8 +1,8 @@
 
-## DELETE : {version}/{apiKey}/subscriptions/{segment}/users/{user} 
+## DELETE : {version}/{apiKey}/subscriptions/{channel}/{id} 
 
 ### *Description:* 
-Asynchronously unsubscribe the specified user from a whole segment. 
+Asynchronously unsubscribe the current user from a particular channel&#39;s resource. 
 
 
 * * *
@@ -12,11 +12,11 @@ Asynchronously unsubscribe the specified user from a whole segment.
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***user*** - Required (string). Login name or e-mail of the user that needs to be unsubscribed from a whole segment. 
+- ***id*** - Required (string). Id which uniquely identifies resource from which the current user needs to be unsubscribed. 
 
 
-- ***segment*** - Required (string). Segment is convention based name for parts of the system, modules, cross-cutting services. This value
-            will uniquely identify segment from which the specified user needs to be unsubscribed.  Supported values are:  
+- ***channel*** - Required (string). Channel is convention based name for parts of the system that publish notifications to subscribers. This
+            value will uniquely identify channel whose resource subscription needs to be updated.  Supported values are:  
 	- &quot;article&quot;
 	- &quot;article/archive&quot;
 	- &quot;article/publish&quot;
@@ -47,7 +47,7 @@ Asynchronously unsubscribe the specified user from a whole segment.
 
 - ***404  Not Found*** 
 
- Specified user does not exist in the system. 
+ Specified channel&#39;s resource does not exist in the system. 
 
 - ***500  Internal Server Error*** 
 
@@ -62,10 +62,10 @@ Asynchronously unsubscribe the specified user from a whole segment.
   
  ```
   curl 
-   -H Authorization:"forms <token>"
+   -H Authorization:"bearer <token>"
    -X DELETE 
    -v 
-   https://api.baasic.com/<version>/<api-key>/subscriptions/<segment-id>/users/<username-email>/
+   https://api.baasic.com/<version>/<api-key>/subscriptions/<channel-id>/<resource-id>/
   ```   
 
 * * *

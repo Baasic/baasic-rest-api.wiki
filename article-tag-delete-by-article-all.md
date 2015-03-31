@@ -52,7 +52,7 @@ Asynchronously deletes all article tag resources that have been established for 
   
  ```
   curl 
-   -H Authorization:"forms <token>"
+   -H Authorization:"bearer <token>"
    -X DELETE 
    -v 
    https://api.baasic.com/<version>/<api-key>/articles/<article-id>/tags/

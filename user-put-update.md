@@ -110,7 +110,7 @@ Asynchronously updates previously created user resource.
   
  ```
   curl 
-   -H Authorization:"forms <token>"
+   -H Authorization:"bearer <token>"
    -H Content-Type:application/json  
    -X PUT 
    -d '{

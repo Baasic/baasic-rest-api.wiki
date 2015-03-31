@@ -1,8 +1,8 @@
 
-## DELETE : {version}/{apiKey}/subscriptions/{segment}/{id} 
+## POST : {version}/{apiKey}/subscriptions/{channel}/{id}/users/{user} 
 
 ### *Description:* 
-Asynchronously unsubscribe the current user from a particular segment&#39;s resource. 
+Asynchronously subscribes the specified user to a particular channel&#39;s resource. 
 
 
 * * *
@@ -12,11 +12,14 @@ Asynchronously unsubscribe the current user from a particular segment&#39;s reso
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***id*** - Required (string). Id which uniquely identifies resource from which the current user needs to be unsubscribed. 
+- ***user*** - Required (string). Username or e-mail of the user that needs to be subscribed to a channel&#39;s resource. 
 
 
-- ***segment*** - Required (string). Segment is convention based name for parts of the system, modules, cross-cutting services. This value
-            will uniquely identify segment whose resource subscription needs to be updated.  Supported values are:  
+- ***id*** - Required (string). Id which uniquely identifies resource that specified user needs to be subscribed to. 
+
+
+- ***channel*** - Required (string). Channel is convention based name for parts of the system that publish notifications to subscribers. This
+            value will uniquely identify channel whose resource subscription needs to be updated.  Supported values are:  
 	- &quot;article&quot;
 	- &quot;article/archive&quot;
 	- &quot;article/publish&quot;
@@ -47,7 +50,11 @@ Asynchronously unsubscribe the current user from a particular segment&#39;s reso
 
 - ***404  Not Found*** 
 
- Specified segment&#39;s resource does not exist in the system. 
+ Specified channel&#39;s resource or user does not exist in the system. 
+
+- ***409  Conflict*** 
+
+ Requested action could not be carried out because of a conflict in the system. 
 
 - ***500  Internal Server Error*** 
 
@@ -62,10 +69,12 @@ Asynchronously unsubscribe the current user from a particular segment&#39;s reso
   
  ```
   curl 
-   -H Authorization:"forms <token>"
-   -X DELETE 
+   -H Authorization:"bearer <token>"
+   -H Content-Type:application/json  
+   -H Content-Length:0
+   -X POST 
    -v 
-   https://api.baasic.com/<version>/<api-key>/subscriptions/<segment-id>/<resource-id>/
+   https://api.baasic.com/<version>/<api-key>/subscriptions/<channel-id>/<resource-id>/users/<username-email>/
   ```   
 
 * * *

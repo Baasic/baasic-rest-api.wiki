@@ -59,7 +59,7 @@ Asynchronously updates previously created dynamic resource with partial content.
   
  ```
   curl 
-   -H Authorization:"forms <token>"
+   -H Authorization:"bearer <token>"
    -H Content-Type:application/json  
    -X PATCH 
    -d '{

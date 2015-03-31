@@ -57,7 +57,7 @@ Asynchronously updates user&#39;s activity status to &quot;Locked&quot;, i.e. pr
   
  ```
   curl 
-   -H Authorization:"forms <token>"
+   -H Authorization:"bearer <token>"
    -H Content-Type:application/json  
    -H Content-Length:0
    -X PUT

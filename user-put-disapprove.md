@@ -56,7 +56,7 @@ Asynchronously updates user&#39;s account status to &quot;Disapproved&quot;, i.e
   
  ```
   curl 
-   -H Authorization:"forms <token>"
+   -H Authorization:"bearer <token>"
    -H Content-Type:application/json  
    -H Content-Length:0
    -X PUT

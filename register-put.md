@@ -56,7 +56,7 @@ Asynchronously activates user account using the activation token.
   
  ```
   curl 
-   -H Authorization:"forms <token>"
+   -H Authorization:"bearer <token>"
    -H Content-Type:application/json  
    -H Content-Length:0
    -X PUT 

@@ -61,7 +61,7 @@ Asynchronously deletes an access policy assigned to the specified role and secti
   
  ```
   curl 
-   -H Authorization:"forms <token>"
+   -H Authorization:"bearer <token>"
    -X DELETE 
    -v 
    https://api.baasic.com/<version>/<api-key>/permissions/sections/<section-name>/actions/<access-action>/roles/<role>/

@@ -78,7 +78,7 @@ Asynchronously inserts new role resource into the system.
   
  ```
   curl 
-   -H Authorization:"forms <token>"
+   -H Authorization:"bearer <token>"
    -H Content-Type:application/json  
    -X POST 
    -d '{

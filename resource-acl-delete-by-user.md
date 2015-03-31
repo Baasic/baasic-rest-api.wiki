@@ -66,7 +66,7 @@ Asynchronously deletes ACL policy assigned to the specified user and dynamic res
   
  ```
   curl 
-   -H Authorization:"forms <token>"
+   -H Authorization:"bearer <token>"
    -X DELETE 
    -v 
    https://api.baasic.com/<version>/<api-key>/resources/<schema-name>/<resource-id>/permissions/actions/<access-action>/users/<username>/

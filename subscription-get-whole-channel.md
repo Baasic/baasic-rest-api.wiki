@@ -1,8 +1,8 @@
 
-## POST : {version}/{apiKey}/subscriptions/{segment} 
+## GET : {version}/{apiKey}/subscriptions/{channel} 
 
 ### *Description:* 
-Asynchronously subscribes the current user to a whole segment. 
+Asynchronously checks if the current user is subscribed to a whole channel. 
 
 
 * * *
@@ -12,8 +12,8 @@ Asynchronously subscribes the current user to a whole segment.
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***segment*** - Required (string). Segment is convention based name for parts of the system, modules, cross-cutting services. This value
-            will uniquely identify segment that current user needs to be subscribed to.  Supported values are:  
+- ***channel*** - Required (string). Channel is convention based name for parts of the system that publish notifications to subscribers. This
+            value will uniquely identify channel whose subscription status needs to be verified.  Supported values are:  
 	- &quot;article&quot;
 	- &quot;article/archive&quot;
 	- &quot;article/publish&quot;
@@ -28,7 +28,7 @@ Asynchronously subscribes the current user to a whole segment.
 
 - ***204  No Content*** 
 
- Requested action has been successfully processed, but the response is intentionally blank. 
+ Current user is subscribed to the specified channel. 
 
 - ***400  Bad Request*** 
 
@@ -42,9 +42,9 @@ Asynchronously subscribes the current user to a whole segment.
 
  System refuses to fulfill the requested action. 
 
-- ***409  Conflict*** 
+- ***404  Not Found*** 
 
- Requested action could not be carried out because of a conflict in the system. 
+ Current user is not subscribed to the specified channel. 
 
 - ***500  Internal Server Error*** 
 
@@ -59,12 +59,10 @@ Asynchronously subscribes the current user to a whole segment.
   
  ```
   curl 
-   -H Authorization:"forms <token>"
-   -H Content-Type:application/json  
-   -H Content-Length:0
-   -X POST 
+   -H Accept:application/json 
+   -X GET 
    -v 
-   https://api.baasic.com/<version>/<api-key>/subscriptions/<segment-id>/
+   https://api.baasic.com/<version>/<api-key>/subscriptions/<channel-id>/
   ```   
 
 * * *

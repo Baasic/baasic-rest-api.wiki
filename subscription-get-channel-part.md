@@ -1,8 +1,8 @@
 
-## GET : {version}/{apiKey}/subscriptions/{segment}/{id}/users/{user} 
+## GET : {version}/{apiKey}/subscriptions/{channel}/{id} 
 
 ### *Description:* 
-Asynchronously checks if the specified user is subscribed to a particular segment&#39;s resource. 
+Asynchronously checks if the current user is subscribed to a particular channel&#39;s resource. 
 
 
 * * *
@@ -12,14 +12,11 @@ Asynchronously checks if the specified user is subscribed to a particular segmen
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***user*** - Required (string). Username or e-mail of the user whose subscription status needs to be verified. 
-
-
 - ***id*** - Required (string). Id which uniquely identifies resource whose subscription status needs to be verified. 
 
 
-- ***segment*** - Required (string). Segment is convention based name for parts of the system, modules, cross-cutting services. This value
-            will uniquely identify segment whose resource subscription needs to be verified.  Supported values are:  
+- ***channel*** - Required (string). Channel is convention based name for parts of the system that publish notifications to subscribers. This
+            value will uniquely identify channel whose resource subscription needs to be verified.  Supported values are:  
 	- &quot;article&quot;
 	- &quot;article/archive&quot;
 	- &quot;article/publish&quot;
@@ -34,7 +31,7 @@ Asynchronously checks if the specified user is subscribed to a particular segmen
 
 - ***204  No Content*** 
 
- Specified user is subscribed to the segment&#39;s resource. 
+ Current user is subscribed to the specified channel&#39;s resource. 
 
 - ***400  Bad Request*** 
 
@@ -50,7 +47,7 @@ Asynchronously checks if the specified user is subscribed to a particular segmen
 
 - ***404  Not Found*** 
 
- Specified user is not subscribed to the segment&#39;s resource. 
+ Current user is not subscribed to the specified channel&#39;s resource. 
 
 - ***500  Internal Server Error*** 
 
@@ -68,7 +65,7 @@ Asynchronously checks if the specified user is subscribed to a particular segmen
    -H Accept:application/json 
    -X GET 
    -v 
-   https://api.baasic.com/<version>/<api-key>/subscriptions/<segment-id>/<resource-id>/users/<username-email>/
+   https://api.baasic.com/<version>/<api-key>/subscriptions/<channel-id>/<resource-id>/
   ```   
 
 * * *

@@ -1,8 +1,8 @@
 
-## POST : {version}/{apiKey}/subscriptions/{segment}/{id} 
+## GET : {version}/{apiKey}/subscriptions/{channel}/{id}/users/{user} 
 
 ### *Description:* 
-Asynchronously subscribes the current user to a particular segment&#39;s resource. 
+Asynchronously checks if the specified user is subscribed to a particular channel&#39;s resource. 
 
 
 * * *
@@ -12,11 +12,14 @@ Asynchronously subscribes the current user to a particular segment&#39;s resourc
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***id*** - Required (string). Id which uniquely identifies resource to which the current user needs to be subscribed. 
+- ***user*** - Required (string). Username or e-mail of the user whose subscription status needs to be verified. 
 
 
-- ***segment*** - Required (string). Segment is convention based name for parts of the system, modules, cross-cutting services. This value
-            will uniquely identify segment whose resource subscription needs to be updated.  Supported values are:  
+- ***id*** - Required (string). Id which uniquely identifies resource whose subscription status needs to be verified. 
+
+
+- ***channel*** - Required (string). Channel is convention based name for parts of the system that publish notifications to subscribers. This
+            value will uniquely identify channel whose resource subscription needs to be verified.  Supported values are:  
 	- &quot;article&quot;
 	- &quot;article/archive&quot;
 	- &quot;article/publish&quot;
@@ -31,7 +34,7 @@ Asynchronously subscribes the current user to a particular segment&#39;s resourc
 
 - ***204  No Content*** 
 
- Requested action has been successfully processed, but the response is intentionally blank. 
+ Specified user is subscribed to the channel&#39;s resource. 
 
 - ***400  Bad Request*** 
 
@@ -47,11 +50,7 @@ Asynchronously subscribes the current user to a particular segment&#39;s resourc
 
 - ***404  Not Found*** 
 
- Specified segment&#39;s resource does not exist in the system. 
-
-- ***409  Conflict*** 
-
- Requested action could not be carried out because of a conflict in the system. 
+ Specified user is not subscribed to the channel&#39;s resource. 
 
 - ***500  Internal Server Error*** 
 
@@ -66,12 +65,10 @@ Asynchronously subscribes the current user to a particular segment&#39;s resourc
   
  ```
   curl 
-   -H Authorization:"forms <token>"
-   -H Content-Type:application/json  
-   -H Content-Length:0
-   -X POST 
+   -H Accept:application/json 
+   -X GET 
    -v 
-   https://api.baasic.com/<version>/<api-key>/subscriptions/<segment-id>/<resource-id>/
+   https://api.baasic.com/<version>/<api-key>/subscriptions/<channel-id>/<resource-id>/users/<username-email>/
   ```   
 
 * * *

@@ -52,7 +52,7 @@ Asynchronously checks if specified user exists in the system.
   
  ```
   curl 
-   -H Authorization:"forms <token>"
+   -H Authorization:"bearer <token>"
    -H Accept:application/json 
    -X GET 
    -v 

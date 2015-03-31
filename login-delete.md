@@ -70,7 +70,7 @@ Asynchronously deletes previously created authentication token from the system r
   
  ```
   curl 
-   -H Authorization:"forms <token>"
+   -H Authorization:"bearer <token>"
    -X DELETE 
    -d '{
       "token": "<token>",

@@ -150,7 +150,7 @@ Asynchronously updates previously established article settings.
   
  ```
   curl 
-   -H Authorization:"forms <token>"
+   -H Authorization:"bearer <token>"
    -H Content-Type:application/json  
    -X PUT 
    -d '{

@@ -55,7 +55,7 @@ Asynchronously deletes previously created value set item resource from the syste
   
  ```
   curl 
-   -H Authorization:"forms <token>"
+   -H Authorization:"bearer <token>"
    -X DELETE 
    -v 
    https://api.baasic.com/<version>/<api-key>/value-sets/<set-id>/items/<value>/

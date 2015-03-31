@@ -56,7 +56,7 @@ Asynchronously unpublishes specified article resource.
   
  ```
   curl 
-   -H Authorization:"forms <token>"
+   -H Authorization:"bearer <token>"
    -H Content-Type:application/json  
    -H Content-Length:0
    -X PUT  

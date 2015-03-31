@@ -166,7 +166,7 @@ Response contains result of the action.
   
  ```
   curl 
-   -H Authorization:"forms <token>"
+   -H Authorization:"bearer <token>"
    -H Content-Type:application/json  
    -X POST 
    -d '{
