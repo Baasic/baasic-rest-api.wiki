@@ -1,5 +1,5 @@
 
-## DELETE : {version}/{apiKey}/resources/{schemaName}/{id}/permissions/actions/{accessAction}/roles/{role} 
+## DELETE : {version}/{apiKey}/resources/{schemaName}/{id}/acl/actions/{accessAction}/roles/{role} 
 
 ### *Description:* 
 Asynchronously deletes ACL policy assigned to the specified role and dynamic resource. 
@@ -69,7 +69,7 @@ Asynchronously deletes ACL policy assigned to the specified role and dynamic res
    -H Authorization:"bearer <token>"
    -X DELETE 
    -v 
-   https://api.baasic.com/<version>/<api-key>/resources/<schema-name>/<resource-id>/permissions/actions/<access-action>/roles/<role>/
+   https://api.baasic.com/<version>/<api-key>/resources/<schema-name>/<resource-id>/acl/actions/<access-action>/roles/<role>/
   ```   
 
 * * *

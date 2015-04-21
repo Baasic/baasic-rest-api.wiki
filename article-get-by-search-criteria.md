@@ -35,11 +35,11 @@ Asynchronously retrieves article resources that match the specified criteria.
 
 
 
-- ***endDate*** - Optional (ISO 8601 Format). A value used to specify the article creation date until (and including) which article resource collection
+- ***endDate*** - Optional (ISO 8601 Format). A value used to specify the article creation, publish or archive date until (and including) which article resource collection
             should be returned. 
 
 
-- ***startDate*** - Optional (ISO 8601 Format). A value used to specify the article creation date starting from which article resource collection should be returned. 
+- ***startDate*** - Optional (ISO 8601 Format). A value used to specify the article creation, publish or archive date starting from which article resource collection should be returned. 
 
 
 - ***searchQuery*** - Optional (string). A string referencing article properties using the phrase or BQL (Baasic Query Language) search. 

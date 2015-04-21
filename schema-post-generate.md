@@ -55,9 +55,9 @@ Asynchronously generates dynamic resource schema from the specified JSON object.
    -H Content-Type:application/json  
    -X POST 
    -d '{
-  	"my-prop-1": "my-value-1",
-  	"my-prop-2": "my-value-2",
-  	"my-prop-3": "my-value-3"	
+  	"<prop-1>": "<value-1>",
+  	"<prop-2>": "<value-2>",
+  	"<prop-3>": "<value-3>"	
    }' 
    -v 
    https://api.baasic.com/<version>/<api-key>/schemas/generate/

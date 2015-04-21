@@ -120,8 +120,8 @@ Asynchronously updates previously created dynamic resource schema.
   			}
   		}
   	},
-  	"name": "myschema",
-  	"description": "My Schema",
+  	"name": "<schema-name>",
+  	"description": "<schema-description>",
   	"enforceSchemaValidation": true
    }' 
    -v 
@@ -132,7 +132,7 @@ Asynchronously updates previously created dynamic resource schema.
 ***JSON***
   
  ```
-{
+  {
     "description": "Dynamic Resource Schema Description",
     "enforceSchemaValidation": false,
     "name": "DynamicResourceSchema",

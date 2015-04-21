@@ -1,5 +1,5 @@
 
-## GET : {version}/{apiKey}/resources/{schemaName}/{id}/permissions 
+## GET : {version}/{apiKey}/resources/{schemaName}/{id}/acl 
 
 ### *Description:* 
 Asynchronously retrieves collection of object-level ACL policies established for the specified dynamic resource. 
@@ -91,7 +91,7 @@ Response contains result of the action.
    -H Accept:application/json 
    -X GET
    -v 
-   https://api.baasic.com/<version>/<api-key>/resources/<schema-name>/<resource-id>/permissions/
+   https://api.baasic.com/<version>/<api-key>/resources/<schema-name>/<resource-id>/acl/
   ```   
 
 * * *

@@ -73,7 +73,7 @@ Response contains result of the action.
    -H Content-Type:application/json  
    -X POST 
    -d '{
-  	"description": "value"
+  	"description": "<value>"
    }' 
    -v 
    https://api.baasic.com/<version>/<api-key>/resources/<schema-name>/
@@ -83,15 +83,15 @@ Response contains result of the action.
 ***JSON***
   
  ```
-{
-    "id": "rgt6lsnziA7O9T8kW6skw3",
-    "description": "Dynamic Resource",
-    "total": 10,
-    "tags": [
-      "Baasic",
-      "backend"
-    ]
- }
+  {
+      "id": "rgt6lsnziA7O9T8kW6skw3",
+      "description": "Dynamic Resource",
+      "total": 10,
+      "tags": [
+        "Baasic",
+        "backend"
+      ]
+   }
   ```   
 
 * * *

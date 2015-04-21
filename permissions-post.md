@@ -228,12 +228,6 @@ Response contains result of the action.
 ### *Notes:* 
 -  To manage ACL permissions “Full” access action should be granted. "Full" access action overrides the
   object-level ACL permissions granting you unrestricted access to end-point and object-level resources. 
-- Access actions supported by the system:  
-	- &quot;Create&quot;
-	- &quot;Delete&quot;
-	- &quot;Full&quot;
-	- &quot;Read&quot;
-	- &quot;Update&quot;
 - Access sections supported by the system:  
 	- &quot;ApplicationSettings&quot;
 	- &quot;ArticleArchiveModule&quot;
@@ -244,6 +238,12 @@ Response contains result of the action.
 	- &quot;Roles&quot;
 	- &quot;Users&quot;
 	- &quot;ValueSetStore&quot;
+- Access actions supported by the system:  
+	- &quot;Create&quot;
+	- &quot;Delete&quot;
+	- &quot;Full&quot;
+	- &quot;Read&quot;
+	- &quot;Update&quot;
 - Default roles which are established upon application creation:  
 	- &quot;Administrators&quot;
 	- &quot;Anonymous&quot;

@@ -1,14 +1,14 @@
 
 ### Core
 
-* **lookups**
-  * [GET] (lookup-get)
-
 * **versions**
   * [GET] (version-get-applications)
 
 * **system-versions**
   * [GET] (version-get)
+
+* **lookups**
+  * [GET] (lookup-get)
 
 * **applications**
   * [DELETE] (applications-delete)
@@ -22,12 +22,6 @@
 
 
 ### Membership
-
-* **login**
-  * [DELETE] (login-delete)
-  * [GET] (login-get)
-  * [POST] (login-post)
-  * [PUT] (login-put)
 
 * **permissions**
   * [POST] (permissions-post)
@@ -49,9 +43,11 @@
   * [POST] (role-post)
   * [PUT] (role-put)
 
-* **recover-password**
-  * [POST] (recover-password-post)
-  * [PUT] (recover-password-put)
+* **login**
+  * [DELETE] (login-delete)
+  * [GET] (login-get)
+  * [POST] (login-post)
+  * [PUT] (login-put)
 
 * **users**
   * [DELETE] (user-delete)
@@ -76,6 +72,10 @@
   * [POST] (register-post)
   * **activate**
     * [PUT] (register-put)
+
+* **recover-password**
+  * [POST] (recover-password-post)
+  * [PUT] (recover-password-put)
 
 
 
@@ -110,14 +110,14 @@
 ### Article Module
 
 * **article**
-  * **settings**
-    * [GET] (article-settings-get)
-    * [PUT] (article-settings-put)
   * **ratings**
     * [DELETE] (article-rating-delete)
     * [GET (By Search Criteria)] (article-rating-get-by-search-criteria)
     * [GET] (article-rating-get)
     * [GET (By User)] (article-rating-get-by-user)
+  * **settings**
+    * [GET] (article-settings-get)
+    * [PUT] (article-settings-put)
   * **tags**
     * [DELETE] (article-tag-delete)
     * [GET] (article-tag-get)
@@ -155,7 +155,7 @@
     * [PUT] (article-put-restore)
   * **unpublish**
     * [PUT] (article-put-unpublish)
-  * **permissions**
+  * **acl**
     * [GET] (article-acl-get)
     * [PUT] (article-acl-put)
     * **actions**
@@ -168,22 +168,6 @@
 
 ### Dynamic Resources Module
 
-* **resources**
-  * [DELETE] (resource-delete)
-  * [GET (By Search Criteria)] (resource-get-by-search-criteria)
-  * [GET] (resource-get)
-  * [PATCH] (resource-patch)
-  * [POST] (resource-post)
-  * [PUT] (resource-put)
-  * **permissions**
-    * [GET] (resource-acl-get)
-    * [PUT] (resource-acl-put)
-    * **actions**
-      * **roles**
-	    * [DELETE] (resource-acl-delete-by-role)
-      * **users**
-	    * [DELETE] (resource-acl-delete-by-user)
-
 * **schemas**
   * [DELETE] (schema-delete)
   * [GET] (schema-get)
@@ -192,6 +176,22 @@
   * [PUT] (schema-put)
   * **generate**
     * [POST] (schema-post-generate)
+
+* **resources**
+  * [DELETE] (resource-delete)
+  * [GET (By Search Criteria)] (resource-get-by-search-criteria)
+  * [GET] (resource-get)
+  * [PATCH] (resource-patch)
+  * [POST] (resource-post)
+  * [PUT] (resource-put)
+  * **acl**
+    * [GET] (resource-acl-get)
+    * [PUT] (resource-acl-put)
+    * **actions**
+      * **roles**
+	    * [DELETE] (resource-acl-delete-by-role)
+      * **users**
+	    * [DELETE] (resource-acl-delete-by-user)
 
 
 

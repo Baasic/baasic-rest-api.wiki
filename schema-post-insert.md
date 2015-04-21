@@ -157,8 +157,8 @@ Response contains result of the action.
   			}
   		}
   	},
-  	"name": "myschema",
-  	"description": "My Schema",
+  	"name": "<schema-name>",
+  	"description": "<schema-description>",
   	"enforceSchemaValidation": true
    }' 
    -v 
@@ -169,7 +169,7 @@ Response contains result of the action.
 ***JSON***
   
  ```
-{
+  {
     "description": "Dynamic Resource Schema Description",
     "enforceSchemaValidation": false,
     "name": "DynamicResourceSchema",

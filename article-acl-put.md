@@ -1,5 +1,5 @@
 
-## PUT : {version}/{apiKey}/articles/{articleId}/permissions 
+## PUT : {version}/{apiKey}/articles/{articleId}/acl 
 
 ### *Description:* 
 Asynchronously updates or creates new ACL policy for the specified article resource. 
@@ -12,7 +12,7 @@ Asynchronously updates or creates new ACL policy for the specified article resou
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***permissions*** - Required (array). An ACL policy object that needs to be inserted into the system. This object specifies parameters necessary
+- ***acls*** - Required (array). An ACL policy object that needs to be inserted into the system. This object specifies parameters necessary
             for establishing user and/or role set of rights. 
 
 ```
@@ -125,7 +125,7 @@ Response contains result of the action.
   	  }
    ]' 
   -v 
-   https://api.baasic.com/<version>/<api-key>/articles/<article-id>/permissions/
+   https://api.baasic.com/<version>/<api-key>/articles/<article-id>/acl/
   ```   
 
 * * *

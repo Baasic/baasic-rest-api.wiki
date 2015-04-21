@@ -1,5 +1,5 @@
 
-## PUT : {version}/{apiKey}/resources/{schemaName}/{id}/permissions 
+## PUT : {version}/{apiKey}/resources/{schemaName}/{id}/acl 
 
 ### *Description:* 
 Asynchronously creates new ACL policy for the specified dynamic resource. 
@@ -12,7 +12,7 @@ Asynchronously creates new ACL policy for the specified dynamic resource.
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***permissions*** - Required (array). An ACL policy object that needs to be inserted into the system. This object specifies parameters necessary
+- ***acls*** - Required (array). An ACL policy object that needs to be inserted into the system. This object specifies parameters necessary
             for establishing user and/or role set of rights. 
 
 ```
@@ -128,7 +128,7 @@ Response contains result of the action.
   	  }
    ]' 
   -v 
-   https://api.baasic.com/<version>/<api-key>/resources/<schema-name>/<resource-id>/permissions/
+   https://api.baasic.com/<version>/<api-key>/resources/<schema-name>/<resource-id>/acl/
   ```   
 
 * * *
