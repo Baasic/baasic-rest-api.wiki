@@ -2,7 +2,7 @@
 ## PUT : {version}/{apiKey}/articles/{articleId}/acl 
 
 ### *Description:* 
-Asynchronously updates or creates new ACL policy for the specified article resource. 
+Asynchronously updates or creates new object-level ACL policy for the specified article resource. 
 
 
 * * *

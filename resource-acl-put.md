@@ -2,7 +2,7 @@
 ## PUT : {version}/{apiKey}/resources/{schemaName}/{id}/acl 
 
 ### *Description:* 
-Asynchronously creates new ACL policy for the specified dynamic resource. 
+Asynchronously creates new object-level ACL policy for the specified dynamic resource. 
 
 
 * * *

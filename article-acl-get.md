@@ -12,7 +12,7 @@ Asynchronously retrieves collection of object-level ACL policies established for
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***articleId*** - Required (UID). Article id which uniquely identifies article resource whose ACL permissions need to be retrieved. 
+- ***articleId*** - Required (UID). Article id which uniquely identifies article resource whose ACL policies need to be retrieved. 
 
 
 * * *
@@ -21,7 +21,7 @@ Asynchronously retrieves collection of object-level ACL policies established for
 
 - ***200  OK*** 
 
- ACL action resource subset is successfully retrieved from the system. 
+ Object-level ACL policy subset is successfully retrieved from the system. 
 Response contains result of the action. 
  ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on expected structure of objects contained in the response!*** 
 ```
