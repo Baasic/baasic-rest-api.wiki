@@ -33,6 +33,9 @@ Asynchronously inserts new user resource into the system.
     "email": {
       "type": "string"
     },
+    "mailUrl": {
+      "type": "string"
+    },
     "password": {
       "type": "string"
     },

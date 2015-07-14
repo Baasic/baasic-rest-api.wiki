@@ -20,6 +20,9 @@ Asynchronously updates user&#39;s password selection.
     "newPassword"
   ],
   "properties": {
+    "dashboardUrl": {
+      "type": "string"
+    },
     "newPassword": {
       "type": "string"
     },

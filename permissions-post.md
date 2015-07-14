@@ -228,16 +228,6 @@ Response contains result of the action.
 ### *Notes:* 
 -  To manage ACL permissions “Full” access action should be granted. "Full" access action overrides the
   object-level ACL permissions granting you unrestricted access to end-point and object-level resources. 
-- Access sections supported by the system:  
-	- &quot;ApplicationSettings&quot;
-	- &quot;ArticleArchiveModule&quot;
-	- &quot;ArticleModule&quot;
-	- &quot;ArticleRatingModule&quot;
-	- &quot;KeyValueStore&quot;
-	- &quot;ResourceSchema&quot;
-	- &quot;Roles&quot;
-	- &quot;Users&quot;
-	- &quot;ValueSetStore&quot;
 - Access actions supported by the system:  
 	- &quot;Create&quot;
 	- &quot;Delete&quot;
@@ -248,4 +238,14 @@ Response contains result of the action.
 	- &quot;Administrators&quot;
 	- &quot;Anonymous&quot;
 	- &quot;Users&quot;
+- Access sections supported by the system:  
+	- &quot;ApplicationSettings&quot;
+	- &quot;ArticleArchiveModule&quot;
+	- &quot;ArticleModule&quot;
+	- &quot;ArticleRatingModule&quot;
+	- &quot;KeyValueStore&quot;
+	- &quot;ResourceSchema&quot;
+	- &quot;Roles&quot;
+	- &quot;Users&quot;
+	- &quot;ValueSetStore&quot;
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 

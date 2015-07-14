@@ -13,6 +13,7 @@ Asynchronously updates previously created application resource.
 
 
 - ***application*** - Required (object). An application object used to update application settings of the specified application resource. 
+***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on expected structure of objects referred by the current parameter!***
 
 ```
  {
@@ -47,6 +48,7 @@ Asynchronously updates previously created application resource.
         "type": "string"
       }
     },
+    "snProvider": null,
     "dateCreated": {
       "type": "ISO 8601 Format"
     },
@@ -56,7 +58,15 @@ Asynchronously updates previously created application resource.
     "id": {
       "type": "UID"
     },
-    "embed": []
+    "SNProvider": {
+      "type": "array",
+      "items": {
+        "$ref": "Available Object Definitions / SNProvider"
+      }
+    },
+    "embed": [
+      "SNProvider"
+    ]
   }
 } 
 
@@ -119,6 +129,27 @@ Asynchronously updates previously created application resource.
    https://api.baasic.com/<version>/<api-key>/applications/
   ```   
 
+* * *
+### *Available Object Definitions:*
+
+***SNProvider***
+
+```
+ {
+    "required": [],
+    "properties": {
+      "id": {
+        "type": "UID"
+      },
+      "key": {
+        "type": "string"
+      },
+      "secret": {
+        "type": "string"
+      }
+    }
+ }
+```
 * * *
 
 

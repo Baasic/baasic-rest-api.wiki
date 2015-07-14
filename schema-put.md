@@ -1,5 +1,5 @@
 
-## PUT : {version}/{apiKey}/schemas/{schemaName} 
+## PUT : {version}/{apiKey}/schemas/{id} 
 
 ### *Description:* 
 Asynchronously updates previously created dynamic resource schema. 
@@ -58,7 +58,7 @@ Asynchronously updates previously created dynamic resource schema.
 
 ```
 
-- ***schemaName*** - Required (string). Name which uniquely identifies dynamic resource schema that needs to be updated. 
+- ***id*** - Required (string). Unique identifier or Schema name which uniquely identifies dynamic resource schema that needs to be updated. 
 
 
 * * *

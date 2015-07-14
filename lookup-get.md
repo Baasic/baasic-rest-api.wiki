@@ -55,10 +55,18 @@ Response contains result of the action.
         "$ref": "Available Object Definitions / role"
       }
     },
+    "snProvider": null,
+    "SNProvider": {
+      "type": "array",
+      "items": {
+        "$ref": "Available Object Definitions / SNProvider"
+      }
+    },
     "embed": [
       "accessAction",
       "accessSection",
-      "role"
+      "role",
+      "SNProvider"
     ]
   }
 } 
@@ -173,6 +181,39 @@ Response contains result of the action.
     "properties": {
       "description": {
         "type": "string"
+      },
+      "name": {
+        "type": "string"
+      },
+      "dateCreated": {
+        "type": "ISO 8601 Format"
+      },
+      "dateUpdated": {
+        "type": "ISO 8601 Format"
+      },
+      "id": {
+        "type": "UID"
+      },
+      "embed": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    }
+ }
+```
+***SNProvider***
+
+```
+ {
+    "required": [],
+    "properties": {
+      "abrv": {
+        "type": "string"
+      },
+      "hasEmail": {
+        "type": "boolean"
       },
       "name": {
         "type": "string"

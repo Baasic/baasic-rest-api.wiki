@@ -1,5 +1,5 @@
 
-## GET : {version}/{apiKey}/schemas/{schemaName} 
+## GET : {version}/{apiKey}/schemas/{id} 
 
 ### *Description:* 
 Asynchronously retrieves previously created dynamic resource schema from the system. 
@@ -15,7 +15,7 @@ Asynchronously retrieves previously created dynamic resource schema from the sys
 - ***embed*** - Optional (string). Comma separated list of resources to be contained within the current representation. 
 
 
-- ***schemaName*** - Required (string). Name which uniquely identifies dynamic resource schema that needs to be retrieved. 
+- ***id*** - Required (string). Unique identifier or Schema name which uniquely identifies dynamic resource schema that needs to be retrieved. 
 
 
 * * *

@@ -1,5 +1,5 @@
 
-## DELETE : {version}/{apiKey}/schemas/{schemaName} 
+## DELETE : {version}/{apiKey}/schemas/{id} 
 
 ### *Description:* 
 Asynchronously deletes previously created dynamic resource schema from the system. 
@@ -12,7 +12,7 @@ Asynchronously deletes previously created dynamic resource schema from the syste
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***schemaName*** - Required (string). Name which uniquely identifies dynamic resource schema that needs to be deleted. 
+- ***id*** - Required (string). Unique identifier or Schema name which uniquely identifies dynamic resource schema that needs to be deleted. 
 
 
 * * *

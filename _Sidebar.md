@@ -1,14 +1,16 @@
 
 ### Core
 
+* [GET] (root-get)
+
+* **lookups**
+  * [GET] (lookup-get)
+
 * **versions**
   * [GET] (version-get-applications)
 
 * **system-versions**
   * [GET] (version-get)
-
-* **lookups**
-  * [GET] (lookup-get)
 
 * **applications**
   * [DELETE] (applications-delete)
@@ -22,6 +24,15 @@
 
 
 ### Membership
+
+* **login**
+  * [DELETE] (login-delete)
+  * [GET] (login-get)
+  * [POST] (login-post)
+  * [PUT] (login-put)
+  * **social**
+    * [GET] (social-login-get)
+    * [POST] (social-login-post)
 
 * **permissions**
   * [POST] (permissions-post)
@@ -43,11 +54,9 @@
   * [POST] (role-post)
   * [PUT] (role-put)
 
-* **login**
-  * [DELETE] (login-delete)
-  * [GET] (login-get)
-  * [POST] (login-post)
-  * [PUT] (login-put)
+* **recover-password**
+  * [POST] (recover-password-post)
+  * [PUT] (recover-password-put)
 
 * **users**
   * [DELETE] (user-delete)
@@ -59,6 +68,9 @@
     * [PUT] (user-put-approve)
   * **disapprove**
     * [PUT] (user-put-disapprove)
+  * **social**
+    * [DELETE] (user-delete-social-login)
+    * [GET] (user-get-social-login)
   * **lock**
     * [PUT] (user-put-lock)
   * **unlock**
@@ -72,10 +84,6 @@
   * [POST] (register-post)
   * **activate**
     * [PUT] (register-put)
-
-* **recover-password**
-  * [POST] (recover-password-post)
-  * [PUT] (recover-password-put)
 
 
 
@@ -110,14 +118,14 @@
 ### Article Module
 
 * **article**
+  * **settings**
+    * [GET] (article-settings-get)
+    * [PUT] (article-settings-put)
   * **ratings**
     * [DELETE] (article-rating-delete)
     * [GET (By Search Criteria)] (article-rating-get-by-search-criteria)
     * [GET] (article-rating-get)
     * [GET (By User)] (article-rating-get-by-user)
-  * **settings**
-    * [GET] (article-settings-get)
-    * [PUT] (article-settings-put)
   * **tags**
     * [DELETE] (article-tag-delete)
     * [GET] (article-tag-get)
@@ -131,20 +139,14 @@
   * [GET] (article-get)
   * [POST] (article-post)
   * [PUT] (article-put)
-  * **tags**
-    * [DELETE (All)] (article-tag-delete-by-article-all)
-    * [DELETE] (article-tag-delete-by-article)
-    * [GET] (article-tag-get-by-article)
-    * [GET (By Search Criteria)] (article-tag-get-by-article-search-criteria)
-    * [POST (Tag)] (article-tag-post-by-article-tag)
-    * [POST] (article-tag-post-by-article-entry)
-  * **ratings**
-    * [DELETE] (article-rating-delete-by-article)
-    * [GET] (article-rating-get-by-article-search-criteria)
-    * [POST] (article-rating-post)
-    * [PUT] (article-rating-put)
-  * **users-ratings**
-    * [GET] (article-rating-get-by-article-user)
+  * **acl**
+    * [GET] (article-acl-get)
+    * [PUT] (article-acl-put)
+    * **actions**
+      * **roles**
+	    * [DELETE] (article-acl-delete-by-role)
+      * **users**
+	    * [DELETE] (article-acl-delete-by-user)
   * **archive**
     * [PUT] (article-put-archive)
   * **publish**
@@ -155,27 +157,24 @@
     * [PUT] (article-put-restore)
   * **unpublish**
     * [PUT] (article-put-unpublish)
-  * **acl**
-    * [GET] (article-acl-get)
-    * [PUT] (article-acl-put)
-    * **actions**
-      * **roles**
-	    * [DELETE] (article-acl-delete-by-role)
-      * **users**
-	    * [DELETE] (article-acl-delete-by-user)
+  * **ratings**
+    * [DELETE] (article-rating-delete-by-article)
+    * [GET] (article-rating-get-by-article-search-criteria)
+    * [POST] (article-rating-post)
+    * [PUT] (article-rating-put)
+  * **users-ratings**
+    * [GET] (article-rating-get-by-article-user)
+  * **tags**
+    * [DELETE (All)] (article-tag-delete-by-article-all)
+    * [DELETE] (article-tag-delete-by-article)
+    * [GET] (article-tag-get-by-article)
+    * [GET (By Search Criteria)] (article-tag-get-by-article-search-criteria)
+    * [POST (Tag)] (article-tag-post-by-article-tag)
+    * [POST] (article-tag-post-by-article-entry)
 
 
 
 ### Dynamic Resources Module
-
-* **schemas**
-  * [DELETE] (schema-delete)
-  * [GET] (schema-get)
-  * [GET (By Search Criteria)] (schema-get-by-search-criteria)
-  * [POST] (schema-post-insert)
-  * [PUT] (schema-put)
-  * **generate**
-    * [POST] (schema-post-generate)
 
 * **resources**
   * [DELETE] (resource-delete)
@@ -192,6 +191,15 @@
 	    * [DELETE] (resource-acl-delete-by-role)
       * **users**
 	    * [DELETE] (resource-acl-delete-by-user)
+
+* **schemas**
+  * [DELETE] (schema-delete)
+  * [GET] (schema-get)
+  * [GET (By Search Criteria)] (schema-get-by-search-criteria)
+  * [POST] (schema-post-insert)
+  * [PUT] (schema-put)
+  * **generate**
+    * [POST] (schema-post-generate)
 
 
 
@@ -211,5 +219,24 @@
     * [POST (Part)] (subscription-post-channel-part-user)
     * [DELETE] (subscription-delete-whole-channel-user)
     * [DELETE (Part)] (subscription-delete-channel-part-user)
+
+
+
+### User Profile Module
+
+* **profiles**
+  * [DELETE] (profile-delete)
+  * [GET (By Search Criteria)] (profile-get-by-search-criteria)
+  * [GET] (profile-get)
+  * [POST] (profile-post)
+  * [PUT] (profile-put)
+  * **acl**
+    * [GET] (profile-acl-get)
+    * [PUT] (profile-acl-put)
+    * **actions**
+      * **roles**
+	    * [DELETE] (profile-acl-delete-by-role)
+      * **users**
+	    * [DELETE] (profile-acl-delete-by-user)
 
 

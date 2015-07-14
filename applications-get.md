@@ -20,6 +20,7 @@ Asynchronously retrieves application settings of the specified application.
 
  Application resource is successfully retrieved from the system. 
 Response contains result of the action. 
+ ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on expected structure of objects contained in the response!*** 
 ```
  {
   "required": [
@@ -53,6 +54,7 @@ Response contains result of the action.
         "type": "string"
       }
     },
+    "snProvider": null,
     "dateCreated": {
       "type": "ISO 8601 Format"
     },
@@ -62,7 +64,15 @@ Response contains result of the action.
     "id": {
       "type": "UID"
     },
-    "embed": []
+    "SNProvider": {
+      "type": "array",
+      "items": {
+        "$ref": "Available Object Definitions / SNProvider"
+      }
+    },
+    "embed": [
+      "SNProvider"
+    ]
   }
 } 
 
@@ -108,6 +118,27 @@ Response contains result of the action.
    https://api.baasic.com/<version>/<api-key>/applications/
   ```   
 
+* * *
+### *Available Object Definitions:*
+
+***SNProvider***
+
+```
+ {
+    "required": [],
+    "properties": {
+      "id": {
+        "type": "UID"
+      },
+      "key": {
+        "type": "string"
+      },
+      "secret": {
+        "type": "string"
+      }
+    }
+ }
+```
 * * *
 
 
