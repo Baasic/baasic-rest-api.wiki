@@ -2,7 +2,7 @@
 ## DELETE : {version}/{apiKey}/users/{username}/social/{provider} 
 
 ### *Description:* 
-Asynchronously removes user resource social login connection. 
+Asynchronously removes user resource social login connection to specified provider. 
 
 
 * * *
