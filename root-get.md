@@ -1,6 +1,5 @@
 
-## GET : {version}/ 
-
+## GET : {version}
 ### *Description:* 
 Asynchronously retrieves Baasic REST link discovery information. 
 
