@@ -221,22 +221,3 @@
     * [DELETE (Part)] (subscription-delete-channel-part-user)
 
 
-
-### User Profile Module
-
-* **profiles**
-  * [DELETE] (profile-delete)
-  * [GET (By Search Criteria)] (profile-get-by-search-criteria)
-  * [GET] (profile-get)
-  * [POST] (profile-post)
-  * [PUT] (profile-put)
-  * **acl**
-    * [GET] (profile-acl-get)
-    * [PUT] (profile-acl-put)
-    * **actions**
-      * **roles**
-	    * [DELETE] (profile-acl-delete-by-role)
-      * **users**
-	    * [DELETE] (profile-acl-delete-by-user)
-
-
