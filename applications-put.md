@@ -1,13 +1,12 @@
 
 ## PUT : {version}/{apiKey}/applications 
-
 ### *Description:* 
 Asynchronously updates previously created application resource. 
 
 
 * * *
 ### *Parameters:*
-- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
+- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. Baasic is in Beta version at the moment, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -48,6 +47,12 @@ Asynchronously updates previously created application resource.
         "type": "string"
       }
     },
+    "role": {
+      "type": "array",
+      "items": {
+        "$ref": "Available Object Definitions / role"
+      }
+    },
     "snProvider": null,
     "dateCreated": {
       "type": "ISO 8601 Format"
@@ -65,6 +70,7 @@ Asynchronously updates previously created application resource.
       }
     },
     "embed": [
+      "role",
       "SNProvider"
     ]
   }
@@ -132,6 +138,21 @@ Asynchronously updates previously created application resource.
 * * *
 ### *Available Object Definitions:*
 
+***role***
+
+```
+ {
+    "required": [],
+    "properties": {
+      "abrv": {
+        "type": "string"
+      },
+      "id": {
+        "type": "UID"
+      }
+    }
+ }
+```
 ***SNProvider***
 
 ```

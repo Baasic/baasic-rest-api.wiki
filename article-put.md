@@ -1,13 +1,12 @@
 
 ## PUT : {version}/{apiKey}/articles/{id} 
-
 ### *Description:* 
 Asynchronously updates previously created article resource. 
 
 
 * * *
 ### *Parameters:*
-- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
+- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. Baasic is in Beta version at the moment, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -34,7 +33,7 @@ Asynchronously updates previously created article resource.
     "comments": {
       "type": "array",
       "items": {
-        "$ref": "Available Object Definitions / comment"
+        "$ref": "Available Object Definitions / articleEmbedComment"
       }
     },
     "content": {
@@ -181,12 +180,18 @@ Asynchronously updates previously created article resource.
     }
  }
 ```
-***comment***
+***articleEmbedComment***
 
 ```
  {
     "required": [],
     "properties": {
+      "approveDate": {
+        "type": "ISO 8601 Format"
+      },
+      "article": {
+        "type": "object"
+      },
       "articleId": {
         "type": "UID"
       },
@@ -199,11 +204,35 @@ Asynchronously updates previously created article resource.
       "email": {
         "type": "string"
       },
+      "flagDate": {
+        "type": "ISO 8601 Format"
+      },
       "isApproved": {
+        "type": "boolean"
+      },
+      "isFlagged": {
+        "type": "boolean"
+      },
+      "isReported": {
         "type": "boolean"
       },
       "isSpam": {
         "type": "boolean"
+      },
+      "replies": {
+        "type": "array",
+        "items": {
+          "type": "object"
+        }
+      },
+      "reportDate": {
+        "type": "ISO 8601 Format"
+      },
+      "spamDate": {
+        "type": "ISO 8601 Format"
+      },
+      "user": {
+        "type": "object"
       },
       "userId": {
         "type": "UID"

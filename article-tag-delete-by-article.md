@@ -1,13 +1,12 @@
 
 ## DELETE : {version}/{apiKey}/articles/{articleId}/tags/{id} 
-
 ### *Description:* 
 Asynchronously deletes an article tag resource that has been established for the specified article. 
 
 
 * * *
 ### *Parameters:*
-- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
+- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. Baasic is in Beta version at the moment, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 

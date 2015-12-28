@@ -47,7 +47,7 @@
     * [GET] (permissions-get-accessaction)
     * [GET (By Search String)] (permissions-get-accessaction-by-search-string)
 
-* **roles**
+* **lookups-roles**
   * [DELETE] (role-delete)
   * [GET (By Search Criteria)] (role-get-by-search-criteria)
   * [GET] (role-get)
@@ -68,7 +68,7 @@
     * [PUT] (user-put-approve)
   * **disapprove**
     * [PUT] (user-put-disapprove)
-  * **social**
+  * **social-login**
     * [DELETE] (user-delete-social-login)
     * [GET] (user-get-social-login)
   * **lock**
@@ -118,6 +118,28 @@
 ### Article Module
 
 * **article**
+  * **comments**
+    * [DELETE] (article-comments-delete)
+    * [GET] (article-comments-get)
+    * [GET] (article-comments-get-by-search-criteria)
+    * [POST] (article-comments-post)
+    * [PUT] (article-comments-put)
+    * **approve**
+	  * [PUT] (article-comments-approve)
+    * **flag**
+	  * [PUT] (article-comments-flag)
+    * **spam**
+	  * [PUT] (article-comments-spam)
+    * **report**
+	  * [PUT] (article-comments-report)
+    * **unapprove**
+	  * [PUT] (article-comments-unapprove)
+    * **unflag**
+	  * [PUT] (article-comments-unflag)
+    * **unspam**
+	  * [PUT] (article-comments-unspam)
+    * **unreport**
+	  * [PUT] (article-comments-unreport)
   * **settings**
     * [GET] (article-settings-get)
     * [PUT] (article-settings-put)
@@ -126,6 +148,33 @@
     * [GET (By Search Criteria)] (article-rating-get-by-search-criteria)
     * [GET] (article-rating-get)
     * [GET (By User)] (article-rating-get-by-user)
+    * [POST] (article-rating-post)
+    * [PUT] (article-rating-put)
+  * **subscribers**
+    * [GET] (article-subscriber-replies-get)
+    * [GET] (article-subscriber-get-by-search-criteria)
+  * **comment-replies**
+    * [DELETE] (article-comment-replies-delete)
+    * [GET] (article-comment-replies-get)
+    * [GET] (article-comment-replies-get-by-search-criteria)
+    * [POST] (article-comment-replies-post)
+    * [PUT] (article-comment-replies-put)
+    * **approve**
+	  * [PUT] (article-comment-replies-approve)
+    * **flag**
+	  * [PUT] (article-comment-replies-flag)
+    * **spam**
+	  * [PUT] (article-comment-replies-spam)
+    * **report**
+	  * [PUT] (article-comment-replies-report)
+    * **unapprove**
+	  * [PUT] (article-comment-replies-unapprove)
+    * **unflag**
+	  * [PUT] (article-comment-replies-unflag)
+    * **unspam**
+	  * [PUT] (article-comment-replies-unspam)
+    * **unreport**
+	  * [PUT] (article-comment-replies-unreport)
   * **tags**
     * [DELETE] (article-tag-delete)
     * [GET] (article-tag-get)
@@ -139,6 +188,52 @@
   * [GET] (article-get)
   * [POST] (article-post)
   * [PUT] (article-put)
+  * **comments**
+    * [DELETE] (articlecomments-delete)
+    * [DELETE] (articlecomments-delete-by-article)
+    * [GET] (articlecomments-get)
+    * [GET] (articlecomments-get-by-article-search-criteria)
+    * [POST] (articlecomments-post)
+    * [PUT] (articlecomments-put)
+    * **replies**
+	  * [DELETE] (articlecomment-replies-delete)
+	  * [DELETE] (articlecomment-replies-delete-by-article-comment)
+	  * [GET] (articlecomment-replies-get-by-article-comment-search-criteria)
+	  * [GET] (articlecomment-replies-get)
+	  * [POST] (articlecomment-replies-post)
+	  * [PUT] (articlecomment-replies-put)
+      * **approve**
+	    * [PUT] (articlecomment-replies-approve)
+      * **flag**
+	    * [PUT] (articlecomment-replies-flag)
+      * **spam**
+	    * [PUT] (articlecomment-replies-spam)
+      * **report**
+	    * [PUT] (articlecomment-replies-report)
+      * **unapprove**
+	    * [PUT] (articlecomment-replies-unapprove)
+      * **unflag**
+	    * [PUT] (articlecomment-replies-unflag)
+      * **unspam**
+	    * [PUT] (articlecomment-replies-unspam)
+      * **unreport**
+	    * [PUT] (articlecomment-replies-unreport)
+    * **approve**
+	  * [PUT] (articlecomments-approve)
+    * **flag**
+	  * [PUT] (articlecomments-flag)
+    * **spam**
+	  * [PUT] (articlecomments-spam)
+    * **report**
+	  * [PUT] (articlecomments-report)
+    * **unapprove**
+	  * [PUT] (articlecomments-unapprove)
+    * **unflag**
+	  * [PUT] (articlecomments-unflag)
+    * **unspam**
+	  * [PUT] (unarticlecomments-spam)
+    * **unreport**
+	  * [PUT] (articlecomments-unreport)
   * **acl**
     * [GET] (article-acl-get)
     * [PUT] (article-acl-put)
@@ -158,12 +253,14 @@
   * **unpublish**
     * [PUT] (article-put-unpublish)
   * **ratings**
-    * [DELETE] (article-rating-delete-by-article)
-    * [GET] (article-rating-get-by-article-search-criteria)
-    * [POST] (article-rating-post)
-    * [PUT] (article-rating-put)
+    * [DELETE] (articlerating-delete)
+    * [DELETE] (articlerating-delete-by-article)
+    * [GET] (articlerating-get)
+    * [GET] (articlerating-get-by-article-search-criteria)
+    * [POST] (articlerating-post)
+    * [PUT] (articlerating-put)
   * **users-ratings**
-    * [GET] (article-rating-get-by-article-user)
+    * [GET] (articlerating-get-by-article-user)
   * **tags**
     * [DELETE (All)] (article-tag-delete-by-article-all)
     * [DELETE] (article-tag-delete-by-article)
@@ -219,5 +316,85 @@
     * [POST (Part)] (subscription-post-channel-part-user)
     * [DELETE] (subscription-delete-whole-channel-user)
     * [DELETE (Part)] (subscription-delete-channel-part-user)
+
+
+
+### User Profile Module
+
+* **profiles**
+  * [DELETE] (profile-delete)
+  * [GET (By Search Criteria)] (profile-get-by-search-criteria)
+  * [GET] (profile-get)
+  * [POST] (profile-post)
+  * [PUT] (profile-put)
+  * **acl**
+    * [GET] (profile-acl-get)
+    * [PUT] (profile-acl-put)
+    * **actions**
+      * **roles**
+	    * [DELETE] (profile-acl-delete-by-role)
+      * **users**
+	    * [DELETE] (profile-acl-delete-by-user)
+  * **work**
+    * [DELETE] (work-delete)
+    * [GET] (work-get)
+    * [GET (By Search Criteria)] (work-get-by-search-criteria)
+    * [POST] (work-post)
+    * [PUT] (work-put)
+  * **skills**
+    * [DELETE] (userskill-delete)
+    * [GET] (userskill-get)
+    * [GET (By Search Criteria)] (userskill-get-by-search-criteria)
+    * [POST] (userskill-post)
+    * [PUT] (userskill-put)
+  * **educations**
+    * [DELETE] (education-delete)
+    * [GET] (education-get)
+    * [GET (By Search Criteria)] (education-get-by-search-criteria)
+    * [POST] (education-post)
+    * [PUT] (education-put)
+
+* **profile-lookups-skills**
+  * [DELETE] (skill-delete)
+  * [GET] (skill-get)
+  * [GET (By Search Criteria)] (skill-get-by-search-criteria)
+  * [POST] (skill-post)
+  * [PUT] (skill-put)
+  * **batch**
+    * [DELETE] (skill-delete-batch)
+    * [POST] (skill-post-batch)
+    * [PUT] (skill-put-batch)
+
+* **lookups**
+  * **lookups-skills**
+    * [DELETE] (skill-delete)
+    * [GET] (skill-get)
+    * [GET (By Search Criteria)] (skill-get-by-search-criteria)
+    * [POST] (skill-post)
+    * [PUT] (skill-put)
+    * **batch**
+	  * [DELETE] (skill-delete-batch)
+	  * [POST] (skill-post-batch)
+	  * [PUT] (skill-put-batch)
+  * **organizations**
+    * [DELETE] (organization-delete)
+    * [GET] (organization-get)
+    * [GET (By Search Criteria)] (organization-get-by-search-criteria)
+    * [POST] (organization-post)
+    * [PUT] (organization-put)
+    * **batch**
+	  * [DELETE] (organization-delete-batch)
+	  * [POST] (organization-post-batch)
+	  * [PUT] (organization-put-batch)
+  * **companies**
+    * [DELETE] (company-delete)
+    * [GET] (company-get)
+    * [GET (By Search Criteria)] (company-get-by-search-criteria)
+    * [POST] (company-post)
+    * [PUT] (company-put)
+    * **batch**
+	  * [DELETE] (company-delete-batch)
+	  * [POST] (company-post-batch)
+	  * [PUT] (company-put-batch)
 
 

@@ -1,13 +1,12 @@
 
-## GET : {version}/{apiKey}/articles/{articleId}/ratings 
-
+## GET : {version}/{apiKey}/article-comment-replies 
 ### *Description:* 
-Asynchronously retrieves article rating resources by specified search criteria. 
+Asynchronously retrieves article comment reply resources by specified search criteria. 
 
 
 * * *
 ### *Parameters:*
-- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
+- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. Baasic is in Beta version at the moment, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -15,17 +14,26 @@ Asynchronously retrieves article rating resources by specified search criteria.
 - ***embed*** - Optional (string). Comma separated list of resources to be contained within the current representation. 
 
 
-- ***sort*** - Optional (string). A string used to set the article rating property to sort the result collection by. For complete list of
-            available properties, see the JSON representation of article rating object under the Response Codes section. 
+- ***sort*** - Optional (string). A string used to set the article comment reply property to sort the result collection by. For complete list
+            of available properties, see the JSON representation of article comment object under the Response Codes section. 
 
 
 - ***rpp*** - Optional (integer). A value used to limit the size of result set per page. 
 
 
-- ***page*** - Optional (integer). A value used to set the page number, i.e. to retrieve certain article rating subset from the storage. 
+- ***page*** - Optional (integer). A value used to set the page number, i.e. to retrieve certain article comment reply subset from the storage. 
 
 
-- ***articleId*** - Required (string). Article slug or id which uniquely identifies article whose rating resources need to be retrieved. 
+- ***statuses*** - Optional (string). Comma separated list of article comment reply states that specify where search should be done.  Supported values are:  
+	- &quot;Approved&quot; = 1
+	- &quot;Spam&quot; = 2
+	- &quot;Reported&quot; = 4
+	- &quot;Flagged&quot; = 8
+	- &quot;UnApproved&quot; = 16
+
+
+
+- ***searchQuery*** - Optional (string). A string referencing article comment reply properties using the phrase or BQL (Baasic Query Language) search. 
 
 
 * * *
@@ -34,9 +42,10 @@ Asynchronously retrieves article rating resources by specified search criteria.
 
 - ***200  OK*** 
 
- Article rating resource subset is successfully retrieved from the system. 
+ Article comment reply resource subset is successfully retrieved from the system. 
 Response contains result of the action. 
  ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on expected structure of objects contained in the response!*** 
+
 ```
  {
   "required": [],
@@ -47,7 +56,7 @@ Response contains result of the action.
     "item": {
       "type": "array",
       "items": {
-        "$ref": "#/definitions/articleRating"
+        "$ref": "#/definitions/articleCommentReply"
       }
     },
     "page": {
@@ -67,30 +76,56 @@ Response contains result of the action.
     }
   },
   "definitions": {
-    "articleRating": {
-      "required": [
-        "articleId",
-        "rating",
-        "userId"
-      ],
+    "articleCommentReply": {
+      "required": [],
       "properties": {
-        "article": {
-          "type": "Available Object Definitions / article"
-        },
-        "articleId": {
-          "type": "UID"
-        },
-        "ratedOn": {
+        "approveDate": {
           "type": "ISO 8601 Format"
         },
-        "rating": {
-          "type": "integer"
+        "author": {
+          "type": "string"
+        },
+        "comment": {
+          "type": "Available Object Definitions / articleComment"
+        },
+        "commentId": {
+          "type": "UID"
+        },
+        "email": {
+          "type": "string"
+        },
+        "flagDate": {
+          "type": "ISO 8601 Format"
+        },
+        "isApproved": {
+          "type": "boolean"
+        },
+        "isFlagged": {
+          "type": "boolean"
+        },
+        "isReported": {
+          "type": "boolean"
+        },
+        "isSpam": {
+          "type": "boolean"
+        },
+        "reply": {
+          "type": "string"
+        },
+        "reportDate": {
+          "type": "ISO 8601 Format"
+        },
+        "spamDate": {
+          "type": "ISO 8601 Format"
         },
         "user": {
           "type": "Available Object Definitions / author"
         },
         "userId": {
           "type": "UID"
+        },
+        "website": {
+          "type": "string"
         },
         "dateCreated": {
           "type": "ISO 8601 Format"
@@ -102,7 +137,7 @@ Response contains result of the action.
           "type": "UID"
         },
         "embed": [
-          "article",
+          "comment",
           "user"
         ]
       }
@@ -124,10 +159,6 @@ Response contains result of the action.
 
  System refuses to fulfill the requested action. 
 
-- ***404  Not Found*** 
-
- Specified article resource does not exist in the system. 
-
 - ***500  Internal Server Error*** 
 
  A generic error has occurred on the system. 
@@ -142,63 +173,66 @@ Response contains result of the action.
  ```
   curl 
    -H Accept:application/json 
-   -X GET 
+   -X GET  
    -v 
-   https://api.baasic.com/<version>/<api-key>/articles/<article-id>/ratings/?page=1&rpp=10&sort=dateUpdated|asc
+   https://api.baasic.com/<version>/<api-key>/article-comment-replies?searchQuery=<search-phrase>&statuses=approved&page=1&rpp=10&sort=dateUpdated|desc&embed=User
   ```   
 
 * * *
 ### *Available Object Definitions:*
 
-***article***
+***articleComment***
 
 ```
  {
     "required": [],
     "properties": {
-      "allowComments": {
-        "type": "boolean"
-      },
-      "archiveDate": {
+      "approveDate": {
         "type": "ISO 8601 Format"
       },
-      "author": {
+      "article": {
         "type": "object"
       },
-      "authorId": {
+      "articleId": {
         "type": "UID"
       },
-      "comments": {
-        "type": "array",
-        "items": {
-          "type": "object"
-        }
-      },
-      "content": {
+      "author": {
         "type": "string"
       },
-      "publishDate": {
+      "comment": {
+        "type": "string"
+      },
+      "email": {
+        "type": "string"
+      },
+      "flagDate": {
         "type": "ISO 8601 Format"
       },
-      "ratings": {
-        "type": "array",
-        "items": {
-          "type": "object"
-        }
+      "isApproved": {
+        "type": "boolean"
       },
-      "slug": {
-        "type": "string"
+      "isFlagged": {
+        "type": "boolean"
       },
-      "status": {
-        "type": "integer"
+      "isReported": {
+        "type": "boolean"
       },
-      "tags": {
-        "type": "array",
-        "items": {
-          "type": "object"
-        }
+      "isSpam": {
+        "type": "boolean"
       },
-      "title": {
+      "reportDate": {
+        "type": "ISO 8601 Format"
+      },
+      "spamDate": {
+        "type": "ISO 8601 Format"
+      },
+      "user": {
+        "type": "object"
+      },
+      "userId": {
+        "type": "UID"
+      },
+      "website": {
         "type": "string"
       },
       "dateCreated": {

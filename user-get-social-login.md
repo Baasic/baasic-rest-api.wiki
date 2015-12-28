@@ -1,18 +1,17 @@
 
-## GET : {version}/{apiKey}/users/{username}/social 
-
+## GET : {version}/{apiKey}/users/{username}/social-login 
 ### *Description:* 
-Asynchronously retrieves user resource social login connections. 
+Asynchronously retrieves social login connections for the specified user resource. 
 
 
 * * *
 ### *Parameters:*
-- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
+- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. Baasic is in Beta version at the moment, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***username*** - Required (string). A username which uniquely identifies an application user whose social login connections need to be retrieved. 
+- ***username*** - Required (string). A username which uniquely identifies user resource whose social login connections need to be retrieved. 
 
 
 * * *
@@ -21,8 +20,9 @@ Asynchronously retrieves user resource social login connections.
 
 - ***200  OK*** 
 
- User social login subset is successfully retrieved from the system. 
+ User&#39;s social login subset is successfully retrieved from the system. 
 Response contains result of the action. 
+
 ```
  {
   "required": [],
@@ -60,6 +60,9 @@ Response contains result of the action.
           "type": "string"
         },
         "isConnected": {
+          "type": "boolean"
+        },
+        "isConfigured": {
           "type": "boolean"
         },
         "name": {
@@ -102,6 +105,21 @@ Response contains result of the action.
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"bearer <token>"
+   -H Accept:application/json 
+   -X GET 
+   -v 
+   https://api.baasic.com/<version>/<api-key>/users/<username>/
+  ```   
 
 * * *
 

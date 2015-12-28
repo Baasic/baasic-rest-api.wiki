@@ -1,18 +1,17 @@
 
 ## POST : {version}/{apiKey}/login/social/{provider} 
-
 ### *Description:* 
-Asynchronously handles authentication request and issues access token via social login providers. 
+Asynchronously handles authentication request and issues access token via social login providers. New users will be added to the default user roles set in the application settings. 
 
 
 * * *
 ### *Parameters:*
-- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
+- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. Baasic is in Beta version at the moment, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***socialLogin*** - Required (object). Social login information. 
+- ***socialLogin*** - Required (object). Object used to identify social login information. 
 
 ```
  {
@@ -44,7 +43,7 @@ Asynchronously handles authentication request and issues access token via social
 
 ```
 
-- ***provider*** - Required (string). Provider name or Id of the social login. 
+- ***provider*** - Required (string). Provider name or Id which uniquely identifies social login for which access token should be issued. 
 
 
 * * *
@@ -57,12 +56,39 @@ Asynchronously handles authentication request and issues access token via social
 
 - ***400  Bad Request*** 
 
- Required provider information was not found in the system or user does not exist in the system. 
+ Requested action could not be understood by the system. 
+
+- ***401  Unauthorized*** 
+
+ Requested action requires authentication. 
+
+- ***403  Forbidden*** 
+
+ System refuses to fulfill the requested action. 
 
 - ***500  Internal Server Error*** 
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Content-Type:application/json  
+   -H Content-Length:0
+   -X POST 
+   -d '{
+  	"Code": "<code>",
+  	"returnUrl": "<returnUrl>"
+   }' 
+   -v 
+   https://api.baasic.com/<version>/<api-key>/login/social/<provider>/
+  ```   
 
 * * *
 

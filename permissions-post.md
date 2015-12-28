@@ -1,13 +1,12 @@
 
 ## POST : {version}/{apiKey}/permissions 
-
 ### *Description:* 
 Asynchronously inserts new access policy into the system. 
 
 
 * * *
 ### *Parameters:*
-- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
+- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. Baasic is in Beta version at the moment, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -64,6 +63,7 @@ Asynchronously inserts new access policy into the system.
  New access policy has been successfully established for the specified user and/or role. 
 Response contains result of the action. 
  ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on expected structure of objects contained in the response!*** 
+
 ```
  {
   "required": [],
@@ -228,21 +228,24 @@ Response contains result of the action.
 ### *Notes:* 
 -  To manage ACL permissions “Full” access action should be granted. "Full" access action overrides the
   object-level ACL permissions granting you unrestricted access to end-point and object-level resources. 
+- Default roles which are established upon application creation:  
+	- &quot;Administrators&quot;
+	- &quot;Anonymous&quot;
+	- &quot;Users&quot;
 - Access actions supported by the system:  
 	- &quot;Create&quot;
 	- &quot;Delete&quot;
 	- &quot;Full&quot;
 	- &quot;Read&quot;
 	- &quot;Update&quot;
-- Default roles which are established upon application creation:  
-	- &quot;Administrators&quot;
-	- &quot;Anonymous&quot;
-	- &quot;Users&quot;
 - Access sections supported by the system:  
 	- &quot;ApplicationSettings&quot;
 	- &quot;ArticleArchiveModule&quot;
+	- &quot;ArticleCommentModule&quot;
 	- &quot;ArticleModule&quot;
 	- &quot;ArticleRatingModule&quot;
+	- &quot;ArticleSubscriptionModule&quot;
+	- &quot;Files&quot;
 	- &quot;KeyValueStore&quot;
 	- &quot;ResourceSchema&quot;
 	- &quot;Roles&quot;

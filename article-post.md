@@ -1,13 +1,12 @@
 
 ## POST : {version}/{apiKey}/articles 
-
 ### *Description:* 
 Asynchronously inserts new article resource into the system. 
 
 
 * * *
 ### *Parameters:*
-- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
+- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. Baasic is in Beta version at the moment, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -34,7 +33,7 @@ Asynchronously inserts new article resource into the system.
     "comments": {
       "type": "array",
       "items": {
-        "$ref": "Available Object Definitions / comment"
+        "$ref": "Available Object Definitions / articleEmbedComment"
       }
     },
     "content": {
@@ -93,6 +92,7 @@ Asynchronously inserts new article resource into the system.
  New article resource has been successfully saved into the system. 
 Response contains result of the action. 
  ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on expected structure of objects contained in the response!*** 
+
 ```
  {
   "required": [],
@@ -112,7 +112,7 @@ Response contains result of the action.
     "comments": {
       "type": "array",
       "items": {
-        "$ref": "Available Object Definitions / comment"
+        "$ref": "Available Object Definitions / articleEmbedComment"
       }
     },
     "content": {
@@ -248,12 +248,18 @@ Response contains result of the action.
     }
  }
 ```
-***comment***
+***articleEmbedComment***
 
 ```
  {
     "required": [],
     "properties": {
+      "approveDate": {
+        "type": "ISO 8601 Format"
+      },
+      "article": {
+        "type": "object"
+      },
       "articleId": {
         "type": "UID"
       },
@@ -266,11 +272,35 @@ Response contains result of the action.
       "email": {
         "type": "string"
       },
+      "flagDate": {
+        "type": "ISO 8601 Format"
+      },
       "isApproved": {
+        "type": "boolean"
+      },
+      "isFlagged": {
+        "type": "boolean"
+      },
+      "isReported": {
         "type": "boolean"
       },
       "isSpam": {
         "type": "boolean"
+      },
+      "replies": {
+        "type": "array",
+        "items": {
+          "type": "object"
+        }
+      },
+      "reportDate": {
+        "type": "ISO 8601 Format"
+      },
+      "spamDate": {
+        "type": "ISO 8601 Format"
+      },
+      "user": {
+        "type": "object"
       },
       "userId": {
         "type": "UID"

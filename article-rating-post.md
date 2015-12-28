@@ -1,13 +1,12 @@
 
-## POST : {version}/{apiKey}/articles/{articleId}/ratings 
-
+## POST : {version}/{apiKey}/article-ratings 
 ### *Description:* 
 Asynchronously inserts new article rating resource into the system. 
 
 
 * * *
 ### *Parameters:*
-- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
+- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. Baasic is in Beta version at the moment, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -59,9 +58,6 @@ Asynchronously inserts new article rating resource into the system.
 
 ```
 
-- ***articleId*** - Required (string). Article slug or id which uniquely identifies article that needs to be updated with new article rating resource. 
-
-
 * * *
 ### *Response Codes:*
 
@@ -71,6 +67,7 @@ Asynchronously inserts new article rating resource into the system.
  New article rating resource has been successfully saved into the system. 
 Response contains result of the action. 
  ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on expected structure of objects contained in the response!*** 
+
 ```
  {
   "required": [
@@ -152,11 +149,12 @@ Response contains result of the action.
    -H Content-Type:application/json  
    -X POST 
    -d '{
+      "articleId": "<article-id",
   	"userId": "<user-id>",
-  	"rating": "10"
+  	"rating": "5"
    }' 
    -v 
-   https://api.baasic.com/<version>/<api-key>/articles/<article-id>/ratings/
+   https://api.baasic.com/<version>/<api-key>/article-ratings/
   ```   
 
 * * *

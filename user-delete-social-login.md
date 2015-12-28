@@ -1,21 +1,20 @@
 
-## DELETE : {version}/{apiKey}/users/{username}/social/{provider} 
-
+## DELETE : {version}/{apiKey}/users/{username}/social-login/{provider} 
 ### *Description:* 
-Asynchronously removes user resource social login connection to specified provider. 
+Asynchronously removes any social login connection between specified user resource and provider. 
 
 
 * * *
 ### *Parameters:*
-- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
+- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. Baasic is in Beta version at the moment, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***provider*** - Required (string). Provider from which to disconnect the login resource from. 
+- ***provider*** - Required (string). A value which uniquely identifies provider from which the user resource needs to be disconnected. 
 
 
-- ***username*** - Required (string). A username which uniquely identifies an application user whose social login connection needs to be removed. 
+- ***username*** - Required (string). A username which uniquely identifies user resource whose social login connection needs to be removed. 
 
 
 * * *
@@ -46,6 +45,20 @@ Asynchronously removes user resource social login connection to specified provid
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Authorization:"bearer <token>"
+   -X DELETE 
+   -v 
+   https://api.baasic.com/<version>/<api-key>/users/<username>/
+  ```   
 
 * * *
 

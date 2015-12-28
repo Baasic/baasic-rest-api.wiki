@@ -1,13 +1,12 @@
 
 ## GET : {version}/{apiKey}/article-tags 
-
 ### *Description:* 
 Asynchronously retrieves article tag resources that match the specified criteria. 
 
 
 * * *
 ### *Parameters:*
-- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
+- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. Baasic is in Beta version at the moment, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -36,6 +35,7 @@ Asynchronously retrieves article tag resources that match the specified criteria
 
  Article tag resource subset is successfully retrieved from the system. 
 Response contains result of the action. 
+
 ```
  {
   "required": [],

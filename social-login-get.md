@@ -1,13 +1,12 @@
 
 ## GET : {version}/{apiKey}/login/social/{provider} 
-
 ### *Description:* 
-Asynchronously retrieves the provider login URL. 
+Asynchronously retrieves Social Login information for the specified provider. 
 
 
 * * *
 ### *Parameters:*
-- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
+- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. Baasic is in Beta version at the moment, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -15,7 +14,7 @@ Asynchronously retrieves the provider login URL.
 - ***returnUrl*** - Required (string). Redirect Uri for the provider which will be used when the user is redirected back to the application. 
 
 
-- ***provider*** - Required (string). Provider name or Id for which the login URL should be generated. 
+- ***provider*** - Required (string). Provider name or id for which the login URL should be generated. 
 
 
 * * *
@@ -24,8 +23,9 @@ Asynchronously retrieves the provider login URL.
 
 - ***200  OK*** 
 
- User account information is successfully retrieved from the system. 
+ Social Login information is successfully retrieved from the system. 
 Response contains result of the action. 
+
 ```
  {
   "required": [],
@@ -45,14 +45,36 @@ Response contains result of the action.
 
  Requested action could not be understood by the system. 
 
+- ***401  Unauthorized*** 
+
+ Requested action requires authentication. 
+
+- ***403  Forbidden*** 
+
+ System refuses to fulfill the requested action. 
+
 - ***404  Not Found*** 
 
- Required provider information was not found in the system. 
+ Specified provider was not found in the system. 
 
 - ***500  Internal Server Error*** 
 
  A generic error has occurred on the system. 
 
+* * *
+### *Code Examples:*
+
+
+
+***CURL***
+  
+ ```
+  curl 
+   -H Accept:application/json 
+   -X GET 
+   -v 
+   https://api.baasic.com/<version>/<api-key>/login/social/<provider>/?returnUrl=<returnUrl>
+  ```   
 
 * * *
 

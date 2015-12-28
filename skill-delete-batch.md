@@ -1,27 +1,26 @@
 
-## DELETE : {version}/{apiKey}/articles/{articleId}/ratings 
-
+## DELETE : {version}/{apiKey}/profile/lookups/skills/batch 
 ### *Description:* 
-Asynchronously deletes all article rating resources that have been created for the specified article. 
+Asynchronously deletes previously created skill resources from the system. 
 
 
 * * *
 ### *Parameters:*
-- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
+- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. Baasic is in Beta version at the moment, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***articleId*** - Required (string). Article slug or id which uniquely identifies article whose rating resources need to be deleted. 
+- ***skillIds*** - Required (string array). Collection of skill ids which uniquely identifies skill resources that need to be deleted. 
 
 
 * * *
 ### *Response Codes:*
 
 
-- ***200  OK*** 
+- ***204  No Content*** 
 
- Specified article rating resources are successfully deleted from the system. Response contains total number of article ratings that have been deleted by this action. 
+ Skill resources are successfully deleted from the system. 
 
 - ***400  Bad Request*** 
 
@@ -37,7 +36,7 @@ Asynchronously deletes all article rating resources that have been created for t
 
 - ***404  Not Found*** 
 
- Specified article resource does not exist in the system. 
+ Some of the specified skill resources cannot be found in the system. 
 
 - ***500  Internal Server Error*** 
 
@@ -54,8 +53,12 @@ Asynchronously deletes all article rating resources that have been created for t
   curl 
    -H Authorization:"bearer <token>"
    -X DELETE 
+   -d '{
+  	"<id1>",
+      "<id2>"
+   }' 
    -v 
-   https://api.baasic.com/<version>/<api-key>/articles/<article-id>/ratings/
+   https://api.baasic.com/<version>/<api-key>/profile/lookups/skills/batch/
   ```   
 
 * * *

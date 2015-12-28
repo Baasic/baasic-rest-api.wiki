@@ -1,6 +1,5 @@
 
 ## GET : {version}/system/versions 
-
 ### *Description:* 
 Asynchronously retrieves current platform version. 
 
@@ -10,7 +9,7 @@ Asynchronous operation containing current platform version.
 
 * * *
 ### *Parameters:*
-- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
+- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. Baasic is in Beta version at the moment, so "beta" option should be specified.
 
 * * *
 ### *Response Codes:*

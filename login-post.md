@@ -1,6 +1,5 @@
 
 ## POST : {version}/{apiKey}/login 
-
 ### *Description:* 
 Asynchronously handles authentication request and issues access token using the OAuth2 [Resource Owner
             Password Credentials Grant scheme] (https://tools.ietf.org/html/rfc6749#section-4.3). 
@@ -8,7 +7,7 @@ Asynchronously handles authentication request and issues access token using the 
 
 * * *
 ### *Parameters:*
-- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
+- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. Baasic is in Beta version at the moment, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -27,10 +26,10 @@ Asynchronously handles authentication request and issues access token using the 
 
 - ***400  Bad Request*** 
 
- For error
-              invalid_grant: Invalid resource owner password credential.
-              invalid_grant_lock: Resource owner is locked.
-              unsupported_grant_type: Unsupported grant type. 
+ For error:
+              `invalid_grant`: Invalid resource owner password credential.
+              `invalid_grant_lock`: Resource owner is locked.
+              `unsupported_grant_type`: Unsupported grant type. 
 
 - ***403  Forbidden*** 
 

@@ -1,13 +1,12 @@
 
 ## GET : {version}/{apiKey}/articles/{articleId}/tags 
-
 ### *Description:* 
-Asynchronously retrieves article tag resources by specified search criteria. 
+Asynchronously retrieves article tag resources that match the specified search criteria. 
 
 
 * * *
 ### *Parameters:*
-- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
+- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. Baasic is in Beta version at the moment, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -25,7 +24,7 @@ Asynchronously retrieves article tag resources by specified search criteria.
 - ***page*** - Optional (integer). A value used to set the page number, i.e. to retrieve certain article tag subset from the storage. 
 
 
-- ***searchQuery*** - Optional (string). A string value used to identify article tag resources using the phrase search. 
+- ***searchQuery*** - Optional (string). A string value used to identify article tag resources using the phrase search. Multiple tag keywords must be comma separated. 
 
 
 - ***articleId*** - Required (string). Article slug or id which uniquely identifies article whose tag resources need to be retrieved. 
@@ -40,6 +39,7 @@ Asynchronously retrieves article tag resources by specified search criteria.
  Article tag resource subset is successfully retrieved from the system. 
 Response contains result of the action. 
  ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on expected structure of objects contained in the response!*** 
+
 ```
  {
   "required": [],

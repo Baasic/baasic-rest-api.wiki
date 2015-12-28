@@ -1,6 +1,5 @@
 
 ## PUT : {version}/{apiKey}/users/{username}/lock 
-
 ### *Description:* 
 Asynchronously updates user&#39;s activity status to &quot;Locked&quot;, i.e. prevents the specified user from accessing
             the application. 
@@ -8,7 +7,7 @@ Asynchronously updates user&#39;s activity status to &quot;Locked&quot;, i.e. pr
 
 * * *
 ### *Parameters:*
-- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
+- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. Baasic is in Beta version at the moment, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 

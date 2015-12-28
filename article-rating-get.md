@@ -1,13 +1,12 @@
 
 ## GET : {version}/{apiKey}/article-ratings/{id} 
-
 ### *Description:* 
 Asynchronously retrieves previously created article rating resource by specified article rating identifier. 
 
 
 * * *
 ### *Parameters:*
-- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
+- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. Baasic is in Beta version at the moment, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -27,6 +26,7 @@ Asynchronously retrieves previously created article rating resource by specified
  Article rating resource is successfully retrieved from the system. 
 Response contains result of the action. 
  ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on expected structure of objects contained in the response!*** 
+
 ```
  {
   "required": [
@@ -107,7 +107,7 @@ Response contains result of the action.
    -H Accept:application/json 
    -X GET 
    -v 
-   https://api.baasic.com/<version>/<api-key>/article-ratings/<article-id>/
+   https://api.baasic.com/<version>/<api-key>/article-ratings/<rating-id>/
   ```   
 
 * * *

@@ -1,13 +1,12 @@
 
-## DELETE : {version}/{apiKey}/roles/{id} 
-
+## DELETE : {version}/{apiKey}/lookups/roles/{id} 
 ### *Description:* 
 Asynchronously deletes previously created role resource from the system. 
 
 
 * * *
 ### *Parameters:*
-- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
+- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. Baasic is in Beta version at the moment, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -55,7 +54,7 @@ Asynchronously deletes previously created role resource from the system.
    -H Authorization:"bearer <token>"
    -X DELETE 
    -v 
-   https://api.baasic.com/<version>/<api-key>/roles/<role-id>/
+   https://api.baasic.com/<version>/<api-key>/lookups/roles/<role-id>/
   ```   
 
 * * *

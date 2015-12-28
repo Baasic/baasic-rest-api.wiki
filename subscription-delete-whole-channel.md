@@ -1,13 +1,12 @@
 
 ## DELETE : {version}/{apiKey}/subscriptions/{channel} 
-
 ### *Description:* 
 Asynchronously unsubscribe the current user from a whole channel. 
 
 
 * * *
 ### *Parameters:*
-- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
+- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. Baasic is in Beta version at the moment, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -16,6 +15,9 @@ Asynchronously unsubscribe the current user from a whole channel.
             value will uniquely identify channel from which the current user needs to be unsubscribed.  Supported values are:  
 	- &quot;article&quot;
 	- &quot;article/archive&quot;
+	- &quot;article/comment-posted&quot;
+	- &quot;article/comment-reported&quot;
+	- &quot;article/comment-requires-moderation&quot;
 	- &quot;article/publish&quot;
 	- &quot;article/publish/tag&quot;
 	- &quot;articletag&quot;

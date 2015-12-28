@@ -1,13 +1,12 @@
 
 ## GET : {version}/{apiKey}/permissions/sections/{sectionAbrv} 
-
 ### *Description:* 
 Asynchronously retrieves access policy resources that match the specified search criteria. 
 
 
 * * *
 ### *Parameters:*
-- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. At the moment Baasic is in Beta version, so "beta" option should be specified.
+- ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. Baasic is in Beta version at the moment, so "beta" option should be specified.
 
 - ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
 
@@ -35,6 +34,7 @@ Asynchronously retrieves access policy resources that match the specified search
  Access policy resource subset is successfully retrieved from the system. 
 Response contains result of the action. 
  ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on expected structure of objects contained in the response!*** 
+
 ```
  {
   "required": [],
@@ -187,8 +187,11 @@ Response contains result of the action.
 - sectionAbrv  
 	- &quot;ApplicationSettings&quot;
 	- &quot;ArticleArchiveModule&quot;
+	- &quot;ArticleCommentModule&quot;
 	- &quot;ArticleModule&quot;
 	- &quot;ArticleRatingModule&quot;
+	- &quot;ArticleSubscriptionModule&quot;
+	- &quot;Files&quot;
 	- &quot;KeyValueStore&quot;
 	- &quot;ResourceSchema&quot;
 	- &quot;Roles&quot;
