@@ -66,4 +66,5 @@ Asynchronously deletes previously created organization resources from the system
 
 
 ### *Notes:* 
+-  The maximum organization collection size is 50 ids. 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
