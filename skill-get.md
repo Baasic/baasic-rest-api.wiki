@@ -84,12 +84,12 @@ Response contains result of the action.
 ***CURL***
   
  ```
-    curl 
-     -H Accept:application/json 
-     -X GET 
-     -v 
-     https://api.baasic.com/<version>/<api-key>/profile/lookups/skills/<id>/
-    ```   
+  curl 
+   -H Accept:application/json 
+   -X GET 
+   -v 
+   https://api.baasic.com/<version>/<api-key>/profile/lookups/skills/<id>/
+  ```   
 
 * * *
 

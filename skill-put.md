@@ -86,17 +86,17 @@ Asynchronously updates previously created skill resource.
 ***CURL***
   
  ```
-    curl 
-     -H Authorization:"bearer <token>"
-     -H Content-Type:application/json  
-     -X PUT 
-     -d '{
-    	"name": "<name>",
-        "description": "<description>"
-     }' 
-     -v 
-     https://api.baasic.com/<version>/<api-key>/profile/lookups/skills/<id>/
-    ```   
+  curl 
+   -H Authorization:"bearer <token>"
+   -H Content-Type:application/json  
+   -X PUT 
+   -d '{
+  	"name": "<name>",
+      "description": "<description>"
+   }' 
+   -v 
+   https://api.baasic.com/<version>/<api-key>/profile/lookups/skills/<id>/
+  ```   
 
 * * *
 

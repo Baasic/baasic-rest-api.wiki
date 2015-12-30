@@ -366,16 +366,6 @@
     * [PUT] (skill-put-batch)
 
 * **lookups**
-  * **lookups-skills**
-    * [DELETE] (skill-delete)
-    * [GET] (skill-get)
-    * [GET (By Search Criteria)] (skill-get-by-search-criteria)
-    * [POST] (skill-post)
-    * [PUT] (skill-put)
-    * **batch**
-	  * [DELETE] (skill-delete-batch)
-	  * [POST] (skill-post-batch)
-	  * [PUT] (skill-put-batch)
   * **organizations**
     * [DELETE] (organization-delete)
     * [GET] (organization-get)

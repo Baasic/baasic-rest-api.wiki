@@ -110,17 +110,17 @@ Response contains result of the action.
 ***CURL***
   
  ```
-    curl 
-     -H Authorization:"bearer <token>"
-     -H Content-Type:application/json  
-     -X POST 
-     -d '{
-    	"name": "<name>",
-        "description": "<description>"
-     }' 
-     -v 
-     https://api.baasic.com/<version>/<api-key>/profile/lookups/skills/
-    ```   
+  curl 
+   -H Authorization:"bearer <token>"
+   -H Content-Type:application/json  
+   -X POST 
+   -d '{
+  	"name": "<name>",
+      "description": "<description>"
+   }' 
+   -v 
+   https://api.baasic.com/<version>/<api-key>/profile/lookups/skills/
+  ```   
 
 * * *
 
