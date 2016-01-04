@@ -13,6 +13,7 @@ Baasic back-end contains various built-in modules that can be easily consumed th
 * Article Module
 * Dynamic Resources Module
 * Subscription System
+* User Profile Module
 
 ## Supported features
 
