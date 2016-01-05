@@ -36,7 +36,7 @@ Asynchronously deletes all article comment resources that have been created for 
 
 - ***404  Not Found*** 
 
- Specified article resource does not exist in the system. 
+ Specified article resources do not exist in the system. 
 
 - ***500  Internal Server Error*** 
 

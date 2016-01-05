@@ -73,7 +73,7 @@ Asynchronously deletes an access policy assigned to the specified role and secti
 ### *Notes:* 
 -  To manage ACL permissions “Full” access action should be granted. "Full" access action overrides the
   object-level ACL permissions granting you unrestricted access to end-point and object-level resources. 
-- sectionAbrv  
+- Access sections supported by the system:  
 	- &quot;ApplicationSettings&quot;
 	- &quot;ArticleArchiveModule&quot;
 	- &quot;ArticleCommentModule&quot;

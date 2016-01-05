@@ -39,7 +39,7 @@ Asynchronously deletes all article comment reply resources that have been create
 
 - ***404  Not Found*** 
 
- Specified article or comment resource does not exist in the system. 
+ Specified article or comment resources do not exist in the system. 
 
 - ***500  Internal Server Error*** 
 

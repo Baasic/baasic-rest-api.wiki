@@ -26,10 +26,7 @@ Asynchronously handles authentication request and issues access token using the 
 
 - ***400  Bad Request*** 
 
- For error:
-              `invalid_grant`: Invalid resource owner password credential.
-              `invalid_grant_lock`: Resource owner is locked.
-              `unsupported_grant_type`: Unsupported grant type. 
+ Potential error types: `invalid_grant`: Invalid resource owner password credential; `invalid_grant_lock`: Resource owner is locked; `unsupported_grant_type`: Unsupported grant type. 
 
 - ***403  Forbidden*** 
 
@@ -64,7 +61,7 @@ Asynchronously handles authentication request and issues access token using the 
 
 
 ### *Notes:* 
--  *** Login Options:***
+-  ***Login Options:***
   
   1. **Session** - creates token with token session id and sets cookie with same token session id. If request
      is missing token session id cookie, a request token will be considered as invalid. This option is mostly

@@ -121,7 +121,7 @@
   * **comments**
     * [DELETE] (article-comments-delete)
     * [GET] (article-comments-get)
-    * [GET] (article-comments-get-by-search-criteria)
+    * [GET (By Search Criteria)] (article-comments-get-by-search-criteria)
     * [POST] (article-comments-post)
     * [PUT] (article-comments-put)
     * **approve**
@@ -152,11 +152,11 @@
     * [PUT] (article-rating-put)
   * **subscribers**
     * [GET] (article-subscriber-replies-get)
-    * [GET] (article-subscriber-get-by-search-criteria)
+    * [GET (By Search Criteria)] (article-subscriber-get-by-search-criteria)
   * **comment-replies**
     * [DELETE] (article-comment-replies-delete)
     * [GET] (article-comment-replies-get)
-    * [GET] (article-comment-replies-get-by-search-criteria)
+    * [GET (By Search Criteria)] (article-comment-replies-get-by-search-criteria)
     * [POST] (article-comment-replies-post)
     * [PUT] (article-comment-replies-put)
     * **approve**
@@ -190,15 +190,15 @@
   * [PUT] (article-put)
   * **comments**
     * [DELETE] (articlecomments-delete)
-    * [DELETE] (articlecomments-delete-by-article)
+    * [DELETE (All)] (articlecomments-delete-by-article)
     * [GET] (articlecomments-get)
-    * [GET] (articlecomments-get-by-article-search-criteria)
+    * [GET (By Search Criteria)] (articlecomments-get-by-article-search-criteria)
     * [POST] (articlecomments-post)
     * [PUT] (articlecomments-put)
     * **replies**
 	  * [DELETE] (articlecomment-replies-delete)
-	  * [DELETE] (articlecomment-replies-delete-by-article-comment)
-	  * [GET] (articlecomment-replies-get-by-article-comment-search-criteria)
+	  * [DELETE (All)] (articlecomment-replies-delete-by-article-comment)
+	  * [GET (By Search Criteria)] (articlecomment-replies-get-by-article-comment-search-criteria)
 	  * [GET] (articlecomment-replies-get)
 	  * [POST] (articlecomment-replies-post)
 	  * [PUT] (articlecomment-replies-put)
@@ -254,9 +254,9 @@
     * [PUT] (article-put-unpublish)
   * **ratings**
     * [DELETE] (articlerating-delete)
-    * [DELETE] (articlerating-delete-by-article)
+    * [DELETE (All)] (articlerating-delete-by-article)
     * [GET] (articlerating-get)
-    * [GET] (articlerating-get-by-article-search-criteria)
+    * [GET (By Search Criteria)] (articlerating-get-by-article-search-criteria)
     * [POST] (articlerating-post)
     * [PUT] (articlerating-put)
   * **users-ratings**
