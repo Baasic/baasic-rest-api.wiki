@@ -8,7 +8,7 @@ Asynchronously activates user account using the activation token.
 ### *Parameters:*
 - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. Baasic is in Beta version at the moment, so "beta" option should be specified.
 
-- ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
+- ***apiKey*** - required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
 - ***activationToken*** - Required (string). Security code which uniquely identifies user account that needs to be activated. 
@@ -68,5 +68,8 @@ Asynchronously activates user account using the activation token.
 
 
 ### *Notes:* 
--  Activation token doesn't have absolute expiration time. With each successful request system will slide token expiration time. Instead of "expires_in", response will contain "sliding_window" field indicating sliding delta in seconds. Once the token has expired or is invalid all API requests will result in a response code 401, even calls to public API. 
+-  Activation token doesn't have absolute expiration time. With each successful request system will slide token
+  expiration time. Instead of "expires_in", response will contain "sliding_window" field indicating sliding
+  delta in seconds. Once the token has expired or is invalid all API requests will result in a response code
+  401, even calls to public API. 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 

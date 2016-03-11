@@ -8,7 +8,7 @@ Asynchronously subscribes the current user to a particular channel&#39;s resourc
 ### *Parameters:*
 - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. Baasic is in Beta version at the moment, so "beta" option should be specified.
 
-- ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
+- ***apiKey*** - required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
 - ***id*** - Required (string). Id which uniquely identifies resource to which the current user needs to be subscribed. 
@@ -24,6 +24,7 @@ Asynchronously subscribes the current user to a particular channel&#39;s resourc
 	- &quot;article/publish&quot;
 	- &quot;article/publish/tag&quot;
 	- &quot;articletag&quot;
+	- &quot;media-vault/storage/delete&quot;
 
 
 

@@ -8,7 +8,7 @@ Asynchronously deletes all article rating resources that have been created for t
 ### *Parameters:*
 - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. Baasic is in Beta version at the moment, so "beta" option should be specified.
 
-- ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
+- ***apiKey*** - required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
 - ***articleId*** - Required (string). Article slug or id which uniquely identifies article whose rating resources need to be deleted. 

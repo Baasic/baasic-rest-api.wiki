@@ -8,7 +8,7 @@ Asynchronously updates user&#39;s account status to &quot;Disapproved&quot;, i.e
 ### *Parameters:*
 - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. Baasic is in Beta version at the moment, so "beta" option should be specified.
 
-- ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
+- ***apiKey*** - required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
 - ***username*** - Required (string). A username which uniquely identifies an application user whose account needs to be verified. 

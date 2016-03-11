@@ -8,7 +8,7 @@ Asynchronously inserts new access policy into the system.
 ### *Parameters:*
 - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. Baasic is in Beta version at the moment, so "beta" option should be specified.
 
-- ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
+- ***apiKey*** - required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
 - ***policy*** - Required (object). An access policy object that needs to be inserted into the system. This object specifies parameters
@@ -228,16 +228,6 @@ Response contains result of the action.
 ### *Notes:* 
 -  To manage ACL permissions “Full” access action should be granted. "Full" access action overrides the
   object-level ACL permissions granting you unrestricted access to end-point and object-level resources. 
-- Default roles which are established upon application creation:  
-	- &quot;Administrators&quot;
-	- &quot;Anonymous&quot;
-	- &quot;Users&quot;
-- Access actions supported by the system:  
-	- &quot;Create&quot;
-	- &quot;Delete&quot;
-	- &quot;Full&quot;
-	- &quot;Read&quot;
-	- &quot;Update&quot;
 - Access sections supported by the system:  
 	- &quot;ApplicationSettings&quot;
 	- &quot;ArticleArchiveModule&quot;
@@ -251,4 +241,14 @@ Response contains result of the action.
 	- &quot;Roles&quot;
 	- &quot;Users&quot;
 	- &quot;ValueSetStore&quot;
+- Default roles which are established upon application creation:  
+	- &quot;Administrators&quot;
+	- &quot;Anonymous&quot;
+	- &quot;Users&quot;
+- Access actions supported by the system:  
+	- &quot;Create&quot;
+	- &quot;Delete&quot;
+	- &quot;Full&quot;
+	- &quot;Read&quot;
+	- &quot;Update&quot;
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 

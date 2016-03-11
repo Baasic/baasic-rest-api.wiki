@@ -1,14 +1,15 @@
 
 ## POST : {version}/{apiKey}/login/social/{provider} 
 ### *Description:* 
-Asynchronously handles authentication request and issues access token via social login providers. New users will be added to the default user roles set in the application settings. 
+Asynchronously handles authentication request and issues access token via social login providers. New users
+            will be added to the default user roles set in the application settings. 
 
 
 * * *
 ### *Parameters:*
 - ***version*** - Required (string). A value used to indicate which version of the Baasic API to use. Baasic is in Beta version at the moment, so "beta" option should be specified.
 
-- ***apiKey*** - Required (string). A value that uniquely identifies user&#39;s application on the system. 
+- ***apiKey*** - required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
 - ***socialLogin*** - Required (object). Object used to identify social login information. 

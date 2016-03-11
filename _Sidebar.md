@@ -23,6 +23,60 @@
 
 
 
+### Media Vault
+
+* **media**
+  * **vault**
+    * **streams**
+	  * [GET] (mediavaultstream-get)
+	  * [POST] (mediavaultstream-post)
+	  * [PUT] (mediavaultstream-put)
+    * **preprocessing-settings**
+	  * [GET] (mediavaultpreprocessingprovidersetting-get)
+	  * [GET (By Search Criteria)] (mediavaultpreprocessingprovidersetting-get-by-search-criteria)
+	  * [PUT] (mediavaultpreprocessingprovidersetting-put)
+    * **settings**
+	  * [GET] (mediavaultsetting-get)
+	  * [PUT] (mediavaultsetting-put)
+  * **vaults**
+    * [DELETE] (mediavault-delete)
+    * [GET] (mediavault-get)
+    * [GET (By Search Criteria)] (mediavault-get-by-search-criteria)
+    * [PUT] (mediavault-put)
+    * **batch**
+	  * [DELETE] (mediavault-delete-batch)
+	  * [PUT] (mediavault-put-batch)
+
+
+
+### Files
+
+* **file-streams**
+  * [GET] (filestream-get)
+  * [POST] (filestream-post)
+  * [PUT] (filestream-put)
+
+* **files**
+  * [DELETE] (file-delete)
+  * [GET] (file-get)
+  * [GET (By Search Criteria)] (file-get-by-search-criteria)
+  * [PUT] (file-put)
+  * **batch**
+    * [DELETE] (file-delete-batch)
+    * [PUT] (file-put-batch)
+    * **link**
+	  * [POST] (file-post-link-batch)
+  * **acl**
+    * [GET] (file-acl-get)
+    * [PUT] (file-acl-put)
+    * **actions**
+      * **roles**
+	    * [DELETE] (file-acl-delete-by-role)
+      * **users**
+	    * [DELETE] (file-acl-delete-by-user)
+
+
+
 ### Membership
 
 * **login**
