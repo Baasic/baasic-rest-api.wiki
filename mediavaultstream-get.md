@@ -58,7 +58,7 @@ Asynchronously retrieves previously created media stream from the system.
   -X GET 
   -H Authorization:"bearer <token>"   
   -v
-  https://api.baasic.com/<version>/<api-key>/media-vault-streams/images/<media-id>
+  https://api.baasic.com/<version>/<api-key>/media-vault-streams/<media-id>
   ```   
 
 * * *

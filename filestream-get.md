@@ -58,7 +58,7 @@ Asynchronously retrieves previously created file stream from the system.
   -X GET 
   -H Authorization:"bearer <token>
   -d
-  https://api.baasic.com/<version>/<api-key>/file-streams/file-images/<file-id>
+  https://api.baasic.com/<version>/<api-key>/file-streams/<file-id>
   
   ```   
 
