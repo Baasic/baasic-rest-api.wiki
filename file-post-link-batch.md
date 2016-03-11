@@ -132,7 +132,7 @@ Asynchronously inserts new file resources into the system.
        }
   ]' 
   -v
-  https://api.baasic.com/<version>/baasic/files/batch/link
+  https://api.baasic.com/<version>/<api-key>/baasic/files/batch/link
   ```   
 
 * * *

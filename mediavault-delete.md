@@ -54,7 +54,7 @@ Asynchronously deletes one or many media resources from the system.
   -X DELETE 
   -H Authorization:"bearer <token>"   
   -v
-  https://api.baasic.com/<version>/baasic/media-vaults/<media-id>
+  https://api.baasic.com/<version>/<api-key>/media-vaults/<media-id>
   
   ```   
 

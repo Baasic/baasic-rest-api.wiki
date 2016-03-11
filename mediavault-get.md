@@ -120,7 +120,7 @@ Response contains result of the action.
   -H Content-Type: application/json 
   -H Authorization:"bearer <token>"   
   -v 
-  https://api.baasic.com/<version>/baasic/media-vaults/<media-id>?embed=<embed>
+  https://api.baasic.com/<version>/<api-key>/media-vaults/<media-id>?embed=ownerUser,derivedEntries
   ```   
 
 * * *

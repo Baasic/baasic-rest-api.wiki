@@ -127,7 +127,7 @@ Response contains result of the action.
   -H Content-Type: application/json 
   -H Authorization:"bearer <token>"   
   -v
-  https://api.baasic.com/<version>/baasic/media-vault-preprocessing-settings/?searchQuery=<search-phrase>
+  https://api.baasic.com/<version>/<api-key>/media-vault-preprocessing-settings/?searchQuery=<search-phrase>page=1&rpp=10&sort=dateUpdated|desc
   ```   
 
 * * *

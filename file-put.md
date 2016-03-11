@@ -134,7 +134,7 @@ Asynchronously updates previously created file resource.
       "ownerUserName": "<ownerUserName>" 
    }' 
   -v
-  https://api.baasic.com/<version>/files/<file-id>
+  https://api.baasic.com/<version>/<api-key>/files/<file-id>
    
   ```   
 

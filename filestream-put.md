@@ -60,7 +60,7 @@ Asynchronously updates previously created file stream.
   -H Content-Type: multipart/form-data 
   -F File=@[object Object]
   -d
-  https://api.baasic.com/<version>/file-streams/file-images/<file-id>
+  https://api.baasic.com/<version>/<api-key>/file-streams/file-images/<file-id>
   ```   
 
 * * *

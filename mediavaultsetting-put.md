@@ -85,7 +85,7 @@ Asynchronously updates previously defined media vault settings.
       "uploadAllowedExtensions": ".jpg,.png,.doc"
  }' 
   -v
-  https://api.baasic.com/<version>/baasic/media-vault-settings/
+  https://api.baasic.com/<version>/<api-key>/media-vault-settings/
   ```   
 
 * * *

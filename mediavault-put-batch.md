@@ -126,7 +126,7 @@ Asynchronously updates previously created media resources.
       }
   ]' 
   -v
-  https://api.baasic.com/<version>/baasic/media-vaults/batch
+  https://api.baasic.com/<version>/<api-key>/media-vaults/batch
   
   ```   
 

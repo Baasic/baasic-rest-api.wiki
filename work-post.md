@@ -60,7 +60,8 @@ Asynchronously inserts new user work resource into the system.
 
 ```
 
-- ***userId*** - Required (string). User profile id or display name which uniquely identifies user profile that needs to be updated with new work resource. 
+- ***userId*** - Required (string). User profile id or display name which uniquely identifies user profile that needs to be updated with new
+            work resource. 
 
 
 * * *

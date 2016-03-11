@@ -168,7 +168,7 @@ Response contains result of the action.
   -H Content-Type:application/json 
   -H Authorization:"bearer <token>" 
   -v
-  https://api.baasic.com/<version>/files/?searchQuery=<search-phrase>&page=1&embed=<embed>
+  https://api.baasic.com/<version>/<api-key>/files/?searchQuery=<search-phrase>&page=1&rpp=10&sort=dateUpdated|asc%embed=ownerUser
   ```   
 
 * * *

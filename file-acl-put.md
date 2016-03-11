@@ -133,7 +133,7 @@ Response contains result of the action.
       }
   ]' 
   -v
-  https://api.baasic.com/<version>/files/<file-id>/acl
+  https://api.baasic.com/<version>/<api-key>/files/<file-id>/acl
   ```   
 
 * * *

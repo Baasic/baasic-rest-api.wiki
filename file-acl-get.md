@@ -89,7 +89,7 @@ Response contains result of the action.
   -H Content-Type:application/json 
   -H Authorization:"bearer <token>" 
   -v  
-  https://api.baasic.com/<version>/files/<file-id>/acl
+  https://api.baasic.com/<version>/<api-key>/files/<file-id>/acl
   ```   
 
 * * *

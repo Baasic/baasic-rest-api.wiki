@@ -60,7 +60,7 @@ Asynchronously updates previously created media stream.
   -H Content-Type: multipart/form-data
   -F File=@[object Object] 
   -v
-  https://api.baasic.com/<version>/media-vault-streams/file-images/image.jpg
+  https://api.baasic.com/<version>/<api-key>/media-vault-streams/file-images/<media-id>
   ```   
 
 * * *

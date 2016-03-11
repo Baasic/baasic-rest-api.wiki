@@ -98,7 +98,7 @@ Asynchronously updates previously defined media vault preprocessing provider set
       }
  }' 
   -v
-  https://api.baasic.com/<version>/baasic/media-vault-preprocessing-settings/<settings-id>
+  https://api.baasic.com/<version>/<api-key>/media-vault-preprocessing-settings/<preprocessing-settings-id>
   ```   
 
 * * *
@@ -108,6 +108,6 @@ Asynchronously updates previously defined media vault preprocessing provider set
 ### *Notes:* 
 -  The request provides the means to setup configuration of preprocessing providers when manipulating media
   resources. For example, supported image preprocessing configuration can be defined as follows:
-  - "cropMode": ["fill", "fit", "scale"],
-  - "faceDetection": [true, false] 
+  - "cropMode": ["fill", "fit", "scale"];
+  - "faceDetection": [true, false]. 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 

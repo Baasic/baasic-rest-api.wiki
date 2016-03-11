@@ -127,7 +127,7 @@ Response contains result of the action.
   -H Content-Type:application/json 
   -H Authorization:"bearer <token>" 
   -v
-  https://api.baasic.com/<version>/files/<file-id>/?embed=<embed>
+  https://api.baasic.com/<version>/<api-key>/files/<file-id>/?embed=derivedEntries,ownerUser,policies
   ```   
 
 * * *

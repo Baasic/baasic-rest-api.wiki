@@ -120,7 +120,7 @@ Response contains result of the action.
   -H Authorization:"bearer <token>" 
   -H Content-Type: multipart/form-data
   -F File=@[object Object]
-  https://api.baasic.com/<version>/media-vault-streams/file-images/image.jpg
+  https://api.baasic.com/<version>/<api-key>/media-vault-streams/file-images/<media-path>
   
   ```   
 

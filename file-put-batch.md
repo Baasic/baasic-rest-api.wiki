@@ -132,7 +132,7 @@ Asynchronously updates previously created file resources.
        }
   ]' 
   -d
-  https://api.baasic.com/<version>/files/batch
+  https://api.baasic.com/<version>/<api-key>/files/batch
   ```   
 
 * * *

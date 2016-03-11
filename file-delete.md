@@ -54,7 +54,7 @@ Asynchronously deletes one or many file resources from the system.
   -X DELETE 
   -H Authorization:"bearer <token>" 
   -v
-  https://api.baasic.com/<version>/files/<file-id>/
+  https://api.baasic.com/<version>/<api-key>/<api-key>/files/<file-id>/
   
   ```   
 

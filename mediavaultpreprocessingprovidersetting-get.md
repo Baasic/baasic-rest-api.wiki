@@ -84,7 +84,7 @@ Response contains result of the action.
   -H Content-Type: application/json 
   -H Authorization:"bearer <token>"   
   -v
-  https://api.baasic.com/<version>/baasic/media-vault-preprocessing-settings/<settings-id>
+  https://api.baasic.com/<version>/<api-key>/media-vault-preprocessing-settings/<preprocessing-settings-id>
   ```   
 
 * * *

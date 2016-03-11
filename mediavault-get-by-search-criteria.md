@@ -161,7 +161,7 @@ Response contains result of the action.
   -H Content-Type: application/json 
   -H Authorization:"bearer <token>"   
   -v
-  https://api.baasic.com/<version>/baasic/media-vaults/?searchQuery=<search-phrase>&page=1&embed=<embed>
+  https://api.baasic.com/<version>/<api-key>/media-vaults/?searchQuery=<search-phrase>page=1&rpp=10&sort=dateUpdated|desc&embed=ownerUser
   ```   
 
 * * *

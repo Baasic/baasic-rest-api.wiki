@@ -77,7 +77,7 @@ Response contains result of the action.
   -H Authorization:"bearer <token>"  
   -H Content-Type: application/json  
   -v
-  https://api.baasic.com/<version>/baasic/media-vault-settings/
+  https://api.baasic.com/<version>/<api-key>/media-vault-settings/
   ```   
 
 * * *

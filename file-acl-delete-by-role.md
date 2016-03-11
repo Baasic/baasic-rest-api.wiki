@@ -65,7 +65,7 @@ Asynchronously deletes ACL policy assigned to the specified role and file resour
   -X DELETE 
   -H Authorization:"bearer <token>" 
   -v
-  https://api.baasic.com/<version>/files/<file-id>/acl/actions/<access-action>/roles/<role>
+  https://api.baasic.com/<version>/<api-key>/files/<file-id>/acl/actions/<access-action>/roles/<role>
   
   ```   
 

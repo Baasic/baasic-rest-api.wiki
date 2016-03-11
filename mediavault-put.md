@@ -127,7 +127,7 @@ Asynchronously updates previously created media resource.
       "ownerUserId": "<ownerUserId>"
    }' 
    -v
-   https://api.baasic.com/<version>/baasic/media-vaults/<media-id>
+   https://api.baasic.com/<version>/<api-key>/media-vaults/<media-id>
   
   ```   
 
