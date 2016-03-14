@@ -1,7 +1,7 @@
 
 ## GET : {version}/{apiKey}/media-vaults/{id} 
 ### *Description:* 
-Asynchronously retrieves previously created media resource from the system. 
+Asynchronously retrieves previously created media vault resource from the system. 
 
 
 * * *
@@ -14,7 +14,7 @@ Asynchronously retrieves previously created media resource from the system.
 - ***embed*** - Optional (string). Comma separated list of resources to be contained within the current representation. 
 
 
-- ***id*** - Required (string). Media id which uniquely identifies media resource that needs to be retrieved. 
+- ***id*** - Required (string). Media vault id which uniquely identifies media vault resource that needs to be retrieved. 
 
 
 * * *
@@ -23,7 +23,7 @@ Asynchronously retrieves previously created media resource from the system.
 
 - ***200  OK*** 
 
- Media resource is successfully retrieved from the system. 
+ Media vault resource is successfully retrieved from the system. 
 Response contains result of the action. 
  ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on expected structure of objects contained in the response!*** 
 
@@ -101,7 +101,7 @@ Response contains result of the action.
 
 - ***404  Not Found*** 
 
- Specified media resource does not exist in the system. 
+ Specified media vault resource does not exist in the system. 
 
 - ***500  Internal Server Error*** 
 
@@ -120,7 +120,7 @@ Response contains result of the action.
   -H Content-Type: application/json 
   -H Authorization:"bearer <token>"   
   -v 
-  https://api.baasic.com/<version>/<api-key>/media-vaults/<media-id>?embed=ownerUser,derivedEntries
+  https://api.baasic.com/<version>/<api-key>/media-vaults/<media-vault-id>?embed=ownerUser,derivedEntries
   ```   
 
 * * *

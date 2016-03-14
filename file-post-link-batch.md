@@ -252,4 +252,6 @@ Asynchronously inserts new file resources into the system.
 
 
 ### *Notes:* 
+-  This action links file resources from other modules into the Files module (For example: file resources from
+  the Media Vault module can be linked directly into the Files module). 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 

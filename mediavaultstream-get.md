@@ -1,7 +1,7 @@
 
 ## GET : {version}/{apiKey}/media-vault-streams/{id} 
 ### *Description:* 
-Asynchronously retrieves previously created media stream from the system. 
+Asynchronously retrieves previously created media vault stream from the system. 
 
 
 * * *
@@ -11,7 +11,7 @@ Asynchronously retrieves previously created media stream from the system.
 - ***apiKey*** - required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***id*** - Required (string). Media id of the original media resource used to identify stream that needs to be retrieved from the system. 
+- ***id*** - Required (string). Media vault id of the original media vault resource used to identify stream that needs to be retrieved from the system. 
 
 
 * * *
@@ -20,7 +20,7 @@ Asynchronously retrieves previously created media stream from the system.
 
 - ***200  OK*** 
 
- Media stream is successfully retrieved from the system. 
+ Media vault stream is successfully retrieved from the system. 
 
 - ***206  Partial Content*** 
 
@@ -40,7 +40,7 @@ Asynchronously retrieves previously created media stream from the system.
 
 - ***404  Not Found*** 
 
- Specified media resource does not exist in the system. 
+ Specified media vault resource does not exist in the system. 
 
 - ***500  Internal Server Error*** 
 
@@ -58,7 +58,7 @@ Asynchronously retrieves previously created media stream from the system.
   -X GET 
   -H Authorization:"bearer <token>"   
   -v
-  https://api.baasic.com/<version>/<api-key>/media-vault-streams/<media-id>
+  https://api.baasic.com/<version>/<api-key>/media-vault-streams/<media-vault-id>
   ```   
 
 * * *
@@ -66,8 +66,8 @@ Asynchronously retrieves previously created media stream from the system.
 
 
 ### *Notes:* 
--  If derived resource's format is passed, such as "width" and "height" for the image type of media resource,
-   the operation will return stream of the derived resource. Otherwise, stream of the original media resource
+-  If derived resource's format is passed, such as "width" and "height" for the image type of media vault resource,
+   the operation will return a stream of the derived resource. Otherwise, stream of the original media vault resource
    will be retrieved.
   
    The request must include a Range header in order to retrieve the desired range from a stream. For more

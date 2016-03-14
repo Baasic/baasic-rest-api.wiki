@@ -1,7 +1,7 @@
 
 ## PUT : {version}/{apiKey}/media-vault-streams/{id} 
 ### *Description:* 
-Asynchronously updates previously created media stream. 
+Asynchronously updates previously created media vault stream. 
 
 
 * * *
@@ -11,7 +11,7 @@ Asynchronously updates previously created media stream.
 - ***apiKey*** - required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***id*** - Required (string). Media id of the original media resource used to identify stream that needs to be updated. 
+- ***id*** - Required (string). Media vault id of the original media vault resource used to identify stream that needs to be updated. 
 
 
 * * *
@@ -20,7 +20,7 @@ Asynchronously updates previously created media stream.
 
 - ***204  No Content*** 
 
- Media stream has been successfully updated or created in the system. 
+ Media vault stream has been successfully updated or created in the system. 
 
 - ***400  Bad Request*** 
 
@@ -36,7 +36,7 @@ Asynchronously updates previously created media stream.
 
 - ***404  Not Found*** 
 
- Specified media resource does not exist in the system. 
+ Specified media vault resource does not exist in the system. 
 
 - ***415  Unsupported Media Type*** 
 
@@ -60,7 +60,7 @@ Asynchronously updates previously created media stream.
   -H Content-Type: multipart/form-data
   -F File=@[object Object] 
   -v
-  https://api.baasic.com/<version>/<api-key>/media-vault-streams/<media-id>
+  https://api.baasic.com/<version>/<api-key>/media-vault-streams/<media-vault-id>
   ```   
 
 * * *
@@ -70,5 +70,6 @@ Asynchronously updates previously created media stream.
 ### *Notes:* 
 -  This action will replace the existing stream with a new one. Alternatively if a derived resource is being
   updated it will either create a new derived resource or replace the existing one. In order to update a
-  derived resource format needs to be passed (For example: "width" and "height" for the image type of media resource). 
+  derived resource stream, format needs to be passed (For example: "width" and "height" for the image type of
+  media vault resource). 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 

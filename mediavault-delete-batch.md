@@ -1,7 +1,7 @@
 
 ## DELETE : {version}/{apiKey}/media-vaults/batch 
 ### *Description:* 
-Asynchronously deletes previously created media resources from the system. 
+Asynchronously deletes previously created media vault resources from the system. 
 
 
 * * *
@@ -11,7 +11,7 @@ Asynchronously deletes previously created media resources from the system.
 - ***apiKey*** - required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***deleteRequests*** - Required (array). Collection of media delete requests which uniquely identifies media resources that need to be deleted. 
+- ***deleteRequests*** - Required (array). Collection of media vault delete requests which uniquely identifies media vault resources that need to be deleted. 
 
 ```
  {
@@ -34,11 +34,11 @@ Asynchronously deletes previously created media resources from the system.
 
 - ***200  OK*** 
 
- Media resources have been partially deleted from the system. 
+ Media vault resources have been partially deleted from the system. 
 
 - ***204  No Content*** 
 
- Media resources have been successfully deleted from the system. 
+ Media vault resources have been successfully deleted from the system. 
 
 - ***400  Bad Request*** 
 
@@ -90,7 +90,7 @@ Asynchronously deletes previously created media resources from the system.
 
 
 ### *Notes:* 
--  If derived resource's format is passed, such as "width" and "height" for the image type of media resource,
-  the operation will remove requested derived resource. Otherwise, specified media and all its accompanying
-  derived resources will be removed from the system. 
+-  If derived resource's format is passed, such as "width" and "height" for the image type of media vault
+  resource, the operation will remove just requested derived resource. Otherwise, specified media vault
+  resource and all its accompanying derived resources will be removed from the system. 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 

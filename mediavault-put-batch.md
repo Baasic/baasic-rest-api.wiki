@@ -1,7 +1,7 @@
 
 ## PUT : {version}/{apiKey}/media-vaults/batch 
 ### *Description:* 
-Asynchronously updates previously created media resources. 
+Asynchronously updates previously created media vault resources. 
 
 
 * * *
@@ -11,7 +11,7 @@ Asynchronously updates previously created media resources.
 - ***apiKey*** - required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***mediaEntries*** - Required (array). A collection of media objects used to update specified media resources. 
+- ***mediaEntries*** - Required (array). A collection of media vault objects used to update specified media vault resources. 
 ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on expected structure of objects referred by the current parameter!***
 
 ```
@@ -75,11 +75,11 @@ Asynchronously updates previously created media resources.
 
 - ***200  OK*** 
 
- Media resources have been partially updated in the system. 
+ Media vault resources have been partially updated in the system. 
 
 - ***204  No Content*** 
 
- Media resources have been successfully updated in the system. 
+ Media vault resources have been successfully updated in the system. 
 
 - ***400  Bad Request*** 
 
@@ -95,7 +95,7 @@ Asynchronously updates previously created media resources.
 
 - ***404  Not Found*** 
 
- Some of the specified media resources cannot be found in the system. 
+ Some of the specified media vault resources cannot be found in the system. 
 
 - ***500  Internal Server Error*** 
 

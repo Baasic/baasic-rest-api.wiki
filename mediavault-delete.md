@@ -1,7 +1,7 @@
 
 ## DELETE : {version}/{apiKey}/media-vaults/{id} 
 ### *Description:* 
-Asynchronously deletes one or many media resources from the system. 
+Asynchronously deletes one or many media vault resources from the system. 
 
 
 * * *
@@ -11,7 +11,8 @@ Asynchronously deletes one or many media resources from the system.
 - ***apiKey*** - required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***id*** - Required (string). Media id of the original media resource used to identify media resources on which delete action should be performed. 
+- ***id*** - Required (string). Media vault id of the original media vault resource used to identify media vault resources on which delete
+            action should be performed. 
 
 
 * * *
@@ -20,7 +21,7 @@ Asynchronously deletes one or many media resources from the system.
 
 - ***204  No Content*** 
 
- Media resource has been successfully deleted from the system. 
+ Media vault resource has been successfully deleted from the system. 
 
 - ***400  Bad Request*** 
 
@@ -36,7 +37,7 @@ Asynchronously deletes one or many media resources from the system.
 
 - ***404  Not Found*** 
 
- Specified media resource does not exist in the system. 
+ Specified media vault resource does not exist in the system. 
 
 - ***500  Internal Server Error*** 
 
@@ -54,7 +55,7 @@ Asynchronously deletes one or many media resources from the system.
   -X DELETE 
   -H Authorization:"bearer <token>"   
   -v
-  https://api.baasic.com/<version>/<api-key>/media-vaults/<media-id>
+  https://api.baasic.com/<version>/<api-key>/media-vaults/<media-vault-id>
   
   ```   
 
@@ -63,7 +64,7 @@ Asynchronously deletes one or many media resources from the system.
 
 
 ### *Notes:* 
--  If derived resource's format is passed, such as "width" and "height" for the image type of media resource,
-  the operation will remove just requested derived resource. Otherwise, specified media and all its
-  accompanying derived resources will be removed from the system. 
+-  If derived resource's format is passed, such as "width" and "height" for the image type of media vault
+  resource, the operation will remove just requested derived resource. Otherwise, specified media vault
+  resource and all its accompanying derived resources will be removed from the system. 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 

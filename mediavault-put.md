@@ -1,7 +1,7 @@
 
 ## PUT : {version}/{apiKey}/media-vaults/{id} 
 ### *Description:* 
-Asynchronously updates previously created media resource. 
+Asynchronously updates previously created media vault resource. 
 
 
 * * *
@@ -11,7 +11,7 @@ Asynchronously updates previously created media resource.
 - ***apiKey*** - required (string). A value that uniquely identifies user&#39;s application on the system. 
 
 
-- ***mediaEntry*** - Required (object). A media object used to update specified media resource. 
+- ***mediaEntry*** - Required (object). A media vault object used to update specified media vault resource. 
 ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on expected structure of objects referred by the current parameter!***
 
 ```
@@ -74,7 +74,7 @@ Asynchronously updates previously created media resource.
 
 ```
 
-- ***id*** - Required (string). Media id which uniquely identifies media resource that needs to be updated. 
+- ***id*** - Required (string). Media vault id which uniquely identifies media vault resource that needs to be updated. 
 
 
 * * *
@@ -83,7 +83,7 @@ Asynchronously updates previously created media resource.
 
 - ***204  No Content*** 
 
- Media resource has been successfully updated in the system. 
+ Media vault resource has been successfully updated in the system. 
 
 - ***400  Bad Request*** 
 
@@ -99,7 +99,7 @@ Asynchronously updates previously created media resource.
 
 - ***404  Not Found*** 
 
- Specified media resource does not exist in the system. 
+ Specified media vault resource does not exist in the system. 
 
 - ***409  Conflict*** 
 
@@ -127,7 +127,7 @@ Asynchronously updates previously created media resource.
       "ownerUserId": "<ownerUserId>"
    }' 
    -v
-   https://api.baasic.com/<version>/<api-key>/media-vaults/<media-id>
+   https://api.baasic.com/<version>/<api-key>/media-vaults/<media-vault-id>
   
   ```   
 

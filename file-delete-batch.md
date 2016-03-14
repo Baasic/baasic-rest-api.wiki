@@ -91,6 +91,6 @@ Asynchronously deletes previously created file resources from the system.
 
 ### *Notes:* 
 -  If derived resource's format is passed, such as "width" and "height" for the image type of file resource,
-  the operation will remove requested derived resource. Otherwise, specified file and all its accompanying
-  derived resources will be removed from the system. 
+  the operation will remove just requested derived resource. Otherwise, specified file and all its
+  accompanying derived resources will be removed from the system. 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 

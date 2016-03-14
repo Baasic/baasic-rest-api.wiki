@@ -68,7 +68,7 @@ Asynchronously retrieves previously created file stream from the system.
 
 ### *Notes:* 
 -  If derived resource's format is passed, such as "width" and "height" for the image type of file resource,
-   the operation will return stream of the derived resource. Otherwise, stream of the original file resource
+   the operation will return a stream of the derived resource. Otherwise, stream of the original file resource
    will be retrieved.
   
    The request must include a Range header in order to retrieve the desired range from a stream. For more

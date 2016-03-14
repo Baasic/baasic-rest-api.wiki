@@ -1,7 +1,7 @@
 
 ## GET : {version}/{apiKey}/media-vaults 
 ### *Description:* 
-Asynchronously retrieves media resources that match the specified criteria. 
+Asynchronously retrieves media vault resources that match the specified criteria. 
 
 
 * * *
@@ -14,17 +14,17 @@ Asynchronously retrieves media resources that match the specified criteria.
 - ***embed*** - Optional (string). Comma separated list of resources to be contained within the current representation. 
 
 
-- ***sort*** - Optional (string). A string used to set the media property to sort the result collection by. For complete list of available
-            properties, see the JSON representation of media object under the Response Codes section. 
+- ***sort*** - Optional (string). A string used to set the media vault property to sort the result collection by. For complete list of
+            available properties, see the JSON representation of media vault object under the Response Codes section. 
 
 
 - ***rpp*** - Optional (integer). A value used to limit the size of result set per page. 
 
 
-- ***page*** - Optional (integer). A value used to set the page number, i.e. to retrieve certain media subset from the storage. 
+- ***page*** - Optional (integer). A value used to set the page number, i.e. to retrieve certain media vault subset from the storage. 
 
 
-- ***searchQuery*** - Optional (string). A string value used to identify media resources using the phrase search. 
+- ***searchQuery*** - Optional (string). A string value used to identify media vault resources using the phrase search. 
 
 
 * * *
@@ -33,7 +33,7 @@ Asynchronously retrieves media resources that match the specified criteria.
 
 - ***200  OK*** 
 
- Media subset is successfully retrieved from the system. 
+ Media vault subset is successfully retrieved from the system. 
 Response contains result of the action. 
  ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on expected structure of objects contained in the response!*** 
 

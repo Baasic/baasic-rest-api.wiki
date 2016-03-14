@@ -1,7 +1,7 @@
 
 ## POST : {version}/{apiKey}/media-vault-streams/{path} 
 ### *Description:* 
-Asynchronously uploads a new media resource into the system. 
+Asynchronously uploads a new media vault resource into the system. 
 
 
 * * *
@@ -14,7 +14,7 @@ Asynchronously uploads a new media resource into the system.
 - ***embed*** - Optional (string). Comma separated list of resources to be contained within the current representation. 
 
 
-- ***path*** - Required (string). Media path of the media resource that needs to be saved into the system. 
+- ***path*** - Required (string). Media vault path of the media vault resource that needs to be saved into the system. 
 
 
 * * *
@@ -23,7 +23,7 @@ Asynchronously uploads a new media resource into the system.
 
 - ***201  Created*** 
 
- New media resource and its stream have been successfully saved into the system. 
+ New media vault resource and its stream have been successfully saved into the system. 
 Response contains result of the action. 
  ***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on expected structure of objects contained in the response!*** 
 
@@ -120,7 +120,7 @@ Response contains result of the action.
   -H Authorization:"bearer <token>" 
   -H Content-Type: multipart/form-data
   -F File=@[object Object]
-  https://api.baasic.com/<version>/<api-key>/media-vault-streams/<media-path>
+  https://api.baasic.com/<version>/<api-key>/media-vault-streams/<media-vault-path>
   
   ```   
 
