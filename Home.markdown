@@ -122,4 +122,4 @@ Before you create a new issue, please make sure it hasn't already been reported.
 ## Other
 
 * Help us write the documentation
-* Looking for something else to do? Get in Get in [touch](https://groups.google.com/forum/#!forum/baasic-baas)..
+* Looking for something else to do? Get in [touch](https://groups.google.com/forum/#!forum/baasic-baas)..
