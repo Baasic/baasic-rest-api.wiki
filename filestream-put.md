@@ -68,8 +68,7 @@ Asynchronously updates previously created file stream.
 
 
 ### *Notes:* 
--  This action will replace the existing stream with a new one. Alternatively if a derived resource is being
-  updated it will either create a new derived resource or replace the existing one. In order to update a
-  derived resource stream, format needs to be passed (For example: "width" and "height" for the image type of
-  file resource). 
+-  This action will replace the existing stream with a new one. Alternatively, if a derived stream is being
+  updated it will either create a new derived stream or replace the existing one. In order to update a derived
+  stream, format needs to be passed (For example: "width" and "height" for the image type of file stream data type). 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
