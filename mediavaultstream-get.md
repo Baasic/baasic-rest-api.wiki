@@ -71,5 +71,6 @@ Asynchronously retrieves previously created media vault stream from the system.
    will be retrieved.
   
    The request must include a Range header in order to retrieve the desired range from a stream. For more
-   information please see: [https://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html#sec10.2.7](https://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html#sec10.2.7). 
+   information please see [Partial Content Response Definition][].
+   [Partial Content Response Definition]: https://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html#sec10.2.7 
 - JSON and HAL+JSON http formats are supported for this resource. For more details on the HAL+JSON conventions please visit one of the following resources [JSON Schema Hypermedia](http://json-schema.org/latest/json-schema-hypermedia.html) or [HAL Specification](http://stateless.co/hal_specification.html). 
